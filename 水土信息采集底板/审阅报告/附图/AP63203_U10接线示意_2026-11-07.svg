@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="940" viewBox="0 0 1900 940"><rect width="100%" height="100%" fill="white" />
+<text x="65" y="37" font-family="Microsoft YaHei, sans-serif" font-size="40" font-weight="700" text-anchor="start" dominant-baseline="hanging" fill="#202a35">U10：BASE_5V → 固定3.3V接线示意</text>
+<text x="65" y="99" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" text-anchor="start" dominant-baseline="hanging" fill="#566373">U11另做相同一套，器件对应见文档表；两路3.3V输出不相连。</text>
+<rect x="500" y="270" width="250" height="235" fill="#f8fbfe" stroke="#9b3434" stroke-width="3" />
+<text x="625" y="213" font-family="Microsoft YaHei, sans-serif" font-size="32" font-weight="700" text-anchor="middle" dominant-baseline="hanging" fill="#164b91">U10</text>
+<text x="625" y="471" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="700" text-anchor="middle" dominant-baseline="hanging" fill="#164b91">AP63203WU-7</text>
+<text x="512" y="296" font-family="Microsoft YaHei, sans-serif" font-size="25" font-weight="400" text-anchor="start" dominant-baseline="hanging" fill="#164b91">1  FB</text>
+<text x="738" y="296" font-family="Microsoft YaHei, sans-serif" font-size="25" font-weight="400" text-anchor="end" dominant-baseline="hanging" fill="#164b91">BST  6</text>
+<text x="512" y="366" font-family="Microsoft YaHei, sans-serif" font-size="25" font-weight="400" text-anchor="start" dominant-baseline="hanging" fill="#164b91">2  EN</text>
+<text x="738" y="366" font-family="Microsoft YaHei, sans-serif" font-size="25" font-weight="400" text-anchor="end" dominant-baseline="hanging" fill="#164b91">SW  5</text>
+<text x="512" y="436" font-family="Microsoft YaHei, sans-serif" font-size="25" font-weight="400" text-anchor="start" dominant-baseline="hanging" fill="#164b91">3  VIN</text>
+<text x="738" y="436" font-family="Microsoft YaHei, sans-serif" font-size="25" font-weight="400" text-anchor="end" dominant-baseline="hanging" fill="#164b91">GND  4</text>
+<polyline points="95,450 500,450" fill="none" stroke="#197244" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="410,450 410,380 500,380" fill="none" stroke="#197244" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="95" y="393" font-family="Microsoft YaHei, sans-serif" font-size="30" font-weight="700" text-anchor="start" dominant-baseline="hanging" fill="#164b91">BASE_5V</text>
+<circle cx="170" cy="450" r="6" fill="#197244" />
+<circle cx="330" cy="450" r="6" fill="#197244" />
+<circle cx="410" cy="450" r="6" fill="#197244" />
+<polyline points="170,450 170,549" fill="none" stroke="#197244" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="146,549 194,549" fill="none" stroke="#9b3434" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="146,561 194,561" fill="none" stroke="#9b3434" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="170,561 170,720" fill="none" stroke="#197244" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="330,450 330,549" fill="none" stroke="#197244" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="306,549 354,549" fill="none" stroke="#9b3434" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="306,561 354,561" fill="none" stroke="#9b3434" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="330,561 330,720" fill="none" stroke="#197244" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="130" y="531" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" text-anchor="end" dominant-baseline="hanging" fill="#164b91">C10</text>
+<text x="130" y="577" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" text-anchor="end" dominant-baseline="hanging" fill="#202a35">22µF</text>
+<text x="365" y="531" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" text-anchor="start" dominant-baseline="hanging" fill="#164b91">C11</text>
+<text x="365" y="577" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" text-anchor="start" dominant-baseline="hanging" fill="#202a35">100nF</text>
+<polyline points="750,310 850,310" fill="none" stroke="#197244" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="850,310 850,339" fill="none" stroke="#197244" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="826,339 874,339" fill="none" stroke="#9b3434" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="826,351 874,351" fill="none" stroke="#9b3434" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="850,351 850,380" fill="none" stroke="#197244" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="750,380 930,380" fill="none" stroke="#197244" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="850" cy="380" r="6" fill="#197244" />
+<text x="852" y="223" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" text-anchor="middle" dominant-baseline="hanging" fill="#164b91">C13</text>
+<text x="852" y="260" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" text-anchor="middle" dominant-baseline="hanging" fill="#202a35">100nF</text>
+<polyline points="930.0,380.0 930.0821715694759,378.0139591979146 930.3277859889929,376.0496778744626 930.7341522555727,374.128677106876 931.296818135361,372.2720037815598 932.0096189432334,370.5 932.8647450843758,368.83208020644304 933.8528276178391,367.2865184791817 934.9630409046172,365.8802483159295 936.1832212156129,364.628677106876 937.5,363.5455173280957 938.898950353863,362.6426363047906 940.3647450843758,361.9299261903921 941.8813246377337,361.4151955860577 943.4320730509852,361.1040839880028 945.0,361.0 946.5679269490148,361.1040839880028 948.1186753622663,361.4151955860577 949.6352549156242,361.92992619039205 951.101049646137,362.6426363047906 952.5,363.5455173280957 953.8167787843871,364.628677106876 955.0369590953828,365.8802483159295 956.1471723821609,367.28651847918167 957.1352549156242,368.832080206443 957.9903810567666,370.5 958.703181864639,372.2720037815598 959.2658477444273,374.128677106876 959.6722140110071,376.0496778744626 959.9178284305241,378.0139591979146 960.0,380.0 960.0,380.0 960.0821715694759,378.0139591979146 960.3277859889929,376.0496778744626 960.7341522555727,374.128677106876 961.296818135361,372.2720037815598 962.0096189432334,370.5 962.8647450843758,368.83208020644304 963.8528276178391,367.2865184791817 964.9630409046172,365.8802483159295 966.1832212156129,364.628677106876 967.5,363.5455173280957 968.898950353863,362.6426363047906 970.3647450843758,361.9299261903921 971.8813246377337,361.4151955860577 973.4320730509852,361.1040839880028 975.0,361.0 976.5679269490148,361.1040839880028 978.1186753622663,361.4151955860577 979.6352549156242,361.92992619039205 981.101049646137,362.6426363047906 982.5,363.5455173280957 983.8167787843871,364.628677106876 985.0369590953828,365.8802483159295 986.1471723821609,367.28651847918167 987.1352549156242,368.832080206443 987.9903810567666,370.5 988.703181864639,372.2720037815598 989.2658477444273,374.128677106876 989.6722140110071,376.0496778744626 989.9178284305241,378.0139591979146 990.0,380.0 990.0,380.0 990.0821715694759,378.0139591979146 990.3277859889929,376.0496778744626 990.7341522555727,374.128677106876 991.296818135361,372.2720037815598 992.0096189432334,370.5 992.8647450843758,368.83208020644304 993.8528276178391,367.2865184791817 994.9630409046172,365.8802483159295 996.1832212156129,364.628677106876 997.5,363.5455173280957 998.898950353863,362.6426363047906 1000.3647450843758,361.9299261903921 1001.8813246377337,361.4151955860577 1003.4320730509852,361.1040839880028 1005.0,361.0 1006.5679269490148,361.1040839880028 1008.1186753622663,361.4151955860577 1009.6352549156242,361.92992619039205 1011.101049646137,362.6426363047906 1012.5,363.5455173280957 1013.8167787843871,364.628677106876 1015.0369590953828,365.8802483159295 1016.1471723821609,367.28651847918167 1017.1352549156242,368.832080206443 1017.9903810567666,370.5 1018.703181864639,372.2720037815598 1019.2658477444273,374.128677106876 1019.6722140110071,376.0496778744626 1019.9178284305241,378.0139591979146 1020.0,380.0 1020.0,380.0 1020.0821715694759,378.0139591979146 1020.3277859889929,376.0496778744626 1020.7341522555727,374.128677106876 1021.296818135361,372.2720037815598 1022.0096189432334,370.5 1022.8647450843758,368.83208020644304 1023.8528276178391,367.2865184791817 1024.9630409046172,365.8802483159295 1026.183221215613,364.628677106876 1027.5,363.5455173280957 1028.898950353863,362.6426363047906 1030.3647450843757,361.9299261903921 1031.8813246377335,361.4151955860577 1033.4320730509853,361.1040839880028 1035.0,361.0 1036.5679269490147,361.1040839880028 1038.1186753622665,361.4151955860577 1039.6352549156243,361.92992619039205 1041.101049646137,362.6426363047906 1042.5,363.5455173280957 1043.816778784387,364.628677106876 1045.0369590953828,365.8802483159295 1046.147172382161,367.28651847918167 1047.1352549156243,368.832080206443 1047.9903810567666,370.5 1048.703181864639,372.2720037815598 1049.2658477444272,374.128677106876 1049.672214011007,376.0496778744626 1049.9178284305242,378.0139591979146 1050.0,380.0" fill="none" stroke="#9b3434" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="1050,380 1770,380" fill="none" stroke="#197244" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="1770,380 1757,372" fill="none" stroke="#197244" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="1770,380 1757,388" fill="none" stroke="#197244" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="990" y="290" font-family="Microsoft YaHei, sans-serif" font-size="29" font-weight="700" text-anchor="middle" dominant-baseline="hanging" fill="#164b91">L3</text>
+<text x="990" y="329" font-family="Microsoft YaHei, sans-serif" font-size="25" font-weight="400" text-anchor="middle" dominant-baseline="hanging" fill="#202a35">3.9µH</text>
+<text x="795" y="411" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400" text-anchor="start" dominant-baseline="hanging" fill="#9b3434">SW脉冲节点</text>
+<polyline points="500,310 465,310 465,164 1160,164 1160,380" fill="none" stroke="#7b3e99" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="1160" cy="380" r="6" fill="#197244" />
+<text x="785" y="178" font-family="Microsoft YaHei, sans-serif" font-size="25" font-weight="700" text-anchor="middle" dominant-baseline="hanging" fill="#7b3e99">FB从输出电容正端单独取样</text>
+<polyline points="1160,380 1160,549" fill="none" stroke="#197244" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="1136,549 1184,549" fill="none" stroke="#9b3434" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="1136,561 1184,561" fill="none" stroke="#9b3434" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="1160,561 1160,720" fill="none" stroke="#197244" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="1340,380 1340,549" fill="none" stroke="#197244" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="1316,549 1364,549" fill="none" stroke="#9b3434" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="1316,561 1364,561" fill="none" stroke="#9b3434" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="1340,561 1340,720" fill="none" stroke="#197244" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="1340" cy="380" r="6" fill="#197244" />
+<text x="1122" y="531" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" text-anchor="end" dominant-baseline="hanging" fill="#164b91">C12</text>
+<text x="1122" y="577" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" text-anchor="end" dominant-baseline="hanging" fill="#202a35">22µF</text>
+<text x="1380" y="531" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" text-anchor="start" dominant-baseline="hanging" fill="#164b91">新增C63</text>
+<text x="1380" y="577" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" text-anchor="start" dominant-baseline="hanging" fill="#202a35">22µF</text>
+<polyline points="750,450 790,450 790,720" fill="none" stroke="#197244" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="130,720 1400,720" fill="none" stroke="#197244" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="170" cy="720" r="6" fill="#197244" />
+<circle cx="330" cy="720" r="6" fill="#197244" />
+<circle cx="790" cy="720" r="6" fill="#197244" />
+<circle cx="1160" cy="720" r="6" fill="#197244" />
+<circle cx="1340" cy="720" r="6" fill="#197244" />
+<polyline points="790,720 790,735" fill="none" stroke="#197244" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="769.0,735 811.0,735" fill="none" stroke="#566373" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="776.0,744 804.0,744" fill="none" stroke="#566373" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="783.5,753 796.5,753" fill="none" stroke="#566373" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="790" y="778" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" text-anchor="middle" dominant-baseline="hanging" fill="#566373">系统GND</text>
+<polyline points="1480,380 1480,332" fill="none" stroke="#197244" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="1480" cy="323" r="9" fill="white" stroke="#9b3434" stroke-width="3" />
+<circle cx="1480" cy="380" r="6" fill="#197244" />
+<text x="1480" y="278" font-family="Microsoft YaHei, sans-serif" font-size="25" font-weight="400" text-anchor="middle" dominant-baseline="hanging" fill="#164b91">TP2</text>
+<text x="1560" y="200" font-family="Microsoft YaHei, sans-serif" font-size="25" font-weight="700" text-anchor="middle" dominant-baseline="hanging" fill="#164b91">BUCK_ONBOARD_3V3</text>
+<text x="1560" y="240" font-family="Microsoft YaHei, sans-serif" font-size="25" font-weight="400" text-anchor="middle" dominant-baseline="hanging" fill="#164b91">电感后、U13前</text>
+<text x="1540" y="426" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" text-anchor="start" dominant-baseline="hanging" fill="#202a35">接 U13-5（VIN）</text>
+<text x="1540" y="468" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" text-anchor="start" dominant-baseline="hanging" fill="#202a35">及 U13-4（EN）</text>
+<polyline points="65,827 1835,827" fill="none" stroke="#cdd6df" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="65" y="857" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="700" text-anchor="start" dominant-baseline="hanging" fill="#9b3434">注意：C13必须跨BST与SW，旧的对地接线需断开；本图是功能接线图，不是PCB布局。</text>
+<text x="130" y="616" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" text-anchor="end" dominant-baseline="hanging" fill="#202a35">25V</text><text x="1122" y="616" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" text-anchor="end" dominant-baseline="hanging" fill="#202a35">25V</text><text x="1380" y="616" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" text-anchor="start" dominant-baseline="hanging" fill="#202a35">25V</text></svg>

@@ -1,0 +1,91 @@
+« 
+[BOOT] F407_Camera_J1_Validation J1 r2 640x480 JPEG, rotate 180; v=read-only verify
+[CLOCK] HSI PLL SYS=144MHz APB1=36MHz; PA8 MCO1=HSI/1 16MHz nominal
+[J1] UART4 PA0/TX PA1/RX 115200 8N1; PB8/PB9 I2C1 100kHz addr7=0x3C; PE7 RESET released
+[ID] n=1 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=2 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=3 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=4 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=5 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=6 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=7 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=8 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=9 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=10 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID_GATE] PASS ok=10/10 reg_errors=0 mismatch=0
+[RB] reg=3008 expect=02 actual=0x02 OK
+[RB] reg=3103 expect=03 actual=0x03 OK
+[RB] reg=3017 expect=7F actual=0x7F OK
+[RB] reg=3018 expect=F0 actual=0xF0 OK
+[RB] reg=300E expect=58 actual=0x58 OK
+[RB] reg=3034 expect=18 actual=0x18 OK
+[RB] reg=3035 expect=81 actual=0x81 OK
+[RB] reg=3036 expect=40 actual=0x40 OK
+[RB] reg=3037 expect=12 actual=0x12 OK
+[RB] reg=3108 expect=01 actual=0x01 OK
+[RB] reg=460C expect=23 actual=0x23 OK
+[RB] reg=3824 expect=04 actual=0x04 OK
+[RB] reg=4740 expect=22 actual=0x22 OK
+[RB] reg=3808 expect=02 actual=0x02 OK
+[RB] reg=3809 expect=80 actual=0x80 OK
+[RB] reg=380A expect=01 actual=0x01 OK
+[RB] reg=380B expect=E0 actual=0xE0 OK
+[RB] reg=380C expect=07 actual=0x07 OK
+[RB] reg=380D expect=68 actual=0x68 OK
+[RB] reg=380E expect=03 actual=0x03 OK
+[RB] reg=380F expect=D8 actual=0xD8 OK
+[RB] reg=4300 expect=30 actual=0x30 OK
+[RB] reg=501F expect=00 actual=0x00 OK
+[RB] reg=503D expect=00 actual=0x00 OK
+[RB] reg=4713 expect=03 actual=0x03 OK
+[RB] reg=4407 expect=0C actual=0x0C OK
+[RB] reg=3002 expect=00 actual=0x00 OK
+[RB] reg=3006 expect=EB actual=0xEB OK
+[RB] reg=3820 expect=06 actual=0x06 OK
+[RB] reg=3821 expect=20 actual=0x20 OK
+[RB] reg=3503 mask=03 expect=00 actual=0x00 AEC_AGC_auto OK
+[RB] reg=3406 mask=01 expect=00 actual=0x00 AWB_gain_auto OK
+[RB] reg=5001 mask=01 expect=01 actual=0xA3 AWB_enable OK
+[RB] reg=4741 mask=04 expect=00 actual=0x00 DVP_pattern_off OK
+[ORIENT] J1 rotate 180: C4 3820=00 3821=06 -> 3820[2:1]=11 vflip on, 3821[2:1]=00 mirror off; judge on PC
+[CONFIG_OK] 640x480 JPEG mode3 QS=0x0C; AEC/AGC/AWB auto; DCMI JPEG; PCLK rising; VBLANK=high HBLANK=high
+[DMA] SRAM addr=0x20000064 bytes=98304 DMA2 S1 CH1 normal snapshot, length from NDTR
+[SETTLE] stream_on_to_ready_ms=3002 min=3000; sensor streaming, AE/AWB free-running
+[READY] c=one 640x480 snapshot+new JPG (0/30 used); v=read-only verify IMG*.JPG+CAM*.BMP
+» c
+« [SHOT] n=1/30 start since_stream_ms=26345
+[SD] FAIL init hal=0x00000004 io_errors=1
+[SHOT] n=1/30 file=------------ jpeg_bytes=-- jpeg_crc=-------- file_crc=-------- stage=sd-mount unmount_FR=0 io_errors=1 hal=0x00000004 write_refused=0 RESULT=FAIL
+[READY] c=one 640x480 snapshot+new JPG (1/30 used); v=read-only verify IMG*.JPG+CAM*.BMP
+» c
+« [SHOT] n=2/30 start since_stream_ms=59749
+[MOUNT] SDIO 1-bit 4MHz FR=0
+[AE] n=2 exposure=0x03D40 gain=0x0E8 read-only diagnostic
+[CAP] n=2 640x480 JPEG received=20176 buf=98304 used_pct=21 ndtr=19532 frame=1 overflow=0 dc=0x19 dm=0x0000 fifo_nonempty=0 capture=0 dma_stopped=1 guards=OK ms=390 timeout=0 jpeg=OK soi_at=0 jpeg_bytes=20175 jpeg_crc=6D7E0732 OK
+[JPG] n=2 file=IMG00000.JPG bytes=20175 read_bytes=20175 expected_crc=6D7E0732 read_crc=6D7E0732 ms=199 stage=verified FR=0 cleanup_FR=0 io_errors=1 hal=0x00000000 OK
+[SHOT] n=2/30 file=IMG00000.JPG jpeg_bytes=20175 jpeg_crc=6D7E0732 file_crc=6D7E0732 stage=verified unmount_FR=0 io_errors=1 hal=0x00000000 write_refused=0 RESULT=OK
+[READY] c=one 640x480 snapshot+new JPG (2/30 used); v=read-only verify IMG*.JPG+CAM*.BMP
+» c
+« [SHOT] n=3/30 start since_stream_ms=329956
+[MOUNT] SDIO 1-bit 4MHz FR=0
+[AE] n=3 exposure=0x03D40 gain=0x03C read-only diagnostic
+[CAP] n=3 640x480 JPEG received=10560 buf=98304 used_pct=11 ndtr=21936 frame=1 overflow=0 dc=0x19 dm=0x0000 fifo_nonempty=0 capture=0 dma_stopped=1 guards=OK ms=247 timeout=0 jpeg=OK soi_at=0 jpeg_bytes=10555 jpeg_crc=29279DD6 OK
+[JPG] n=3 file=IMG00001.JPG bytes=10555 read_bytes=10555 expected_crc=29279DD6 read_crc=29279DD6 ms=137 stage=verified FR=0 cleanup_FR=0 io_errors=1 hal=0x00000000 OK
+[SHOT] n=3/30 file=IMG00001.JPG jpeg_bytes=10555 jpeg_crc=29279DD6 file_crc=29279DD6 stage=verified unmount_FR=0 io_errors=1 hal=0x00000000 write_refused=0 RESULT=OK
+[READY] c=one 640x480 snapshot+new JPG (3/30 used); v=read-only verify IMG*.JPG+CAM*.BMP
+» c
+« [SHOT] n=4/30 start since_stream_ms=350813
+[MOUNT] SDIO 1-bit 4MHz FR=0
+[AE] n=4 exposure=0x03D40 gain=0x0F8 read-only diagnostic
+[CAP] n=4 640x480 JPEG received=22176 buf=98304 used_pct=23 ndtr=19032 frame=1 overflow=0 dc=0x19 dm=0x0000 fifo_nonempty=0 capture=0 dma_stopped=1 guards=OK ms=378 timeout=0 jpeg=OK soi_at=0 jpeg_bytes=22176 jpeg_crc=EA94BCB1 OK
+[JPG] n=4 file=IMG00002.JPG bytes=22176 read_bytes=22176 expected_crc=EA94BCB1 read_crc=EA94BCB1 ms=239 stage=verified FR=0 cleanup_FR=0 io_errors=1 hal=0x00000000 OK
+[SHOT] n=4/30 file=IMG00002.JPG jpeg_bytes=22176 jpeg_crc=EA94BCB1 file_crc=EA94BCB1 stage=verified unmount_FR=0 io_errors=1 hal=0x00000000 write_refused=0 RESULT=OK
+[READY] c=one 640x480 snapshot+new JPG (4/30 used); v=read-only verify IMG*.JPG+CAM*.BMP
+» c
+« [SHOT] n=5/30 start since_stream_ms=369429
+[MOUNT] SDIO 1-bit 4MHz FR=0
+[AE] n=5 exposure=0x03D40 gain=0x064 read-only diagnostic
+[CAP] n=5 640x480 JPEG received=16848 buf=98304 used_pct=18 ndtr=20364 frame=1 overflow=0 dc=0x19 dm=0x0000 fifo_nonempty=0 capture=0 dma_stopped=1 guards=OK ms=420 timeout=0 jpeg=OK soi_at=0 jpeg_bytes=16841 jpeg_crc=16EEAA0B OK
+[JPG] n=5 file=IMG00003.JPG bytes=16841 read_bytes=16841 expected_crc=16EEAA0B read_crc=16EEAA0B ms=175 stage=verified FR=0 cleanup_FR=0 io_errors=1 hal=0x00000000 OK
+[SHOT] n=5/30 file=IMG00003.JPG jpeg_bytes=16841 jpeg_crc=16EEAA0B file_crc=16EEAA0B stage=verified unmount_FR=0 io_errors=1 hal=0x00000000 write_refused=0 RESULT=OK
+[READY] c=one 640x480 snapshot+new JPG (5/30 used); v=read-only verify IMG*.JPG+CAM*.BMP

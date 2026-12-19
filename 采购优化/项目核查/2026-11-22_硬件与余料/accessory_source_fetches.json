@@ -1,0 +1,42 @@
+[
+  {
+    "name": "ebyte_TX4G_FPC_8226",
+    "url": "https://www.ebyte.com/product/1792.html",
+    "verified_at": "2026-11-22T13:42:01.216998+08:00",
+    "http_status": 200,
+    "final_url": "https://www.ebyte.com/product/1792.html",
+    "sha256": "510261e63fc225ce816b55a4c27b150e79836dd877f7064a6343261a04542513",
+    "saved_path": "C:\\Users\\17922\\Documents\\PROJECT\\水土信息检测系统\\项目核查\\2026-11-22_硬件与余料\\ebyte_TX4G_FPC_8226.html",
+    "text_path": "C:\\Users\\17922\\Documents\\PROJECT\\水土信息检测系统\\项目核查\\2026-11-22_硬件与余料\\ebyte_TX4G_FPC_8226.txt",
+    "bytes": 197293
+  },
+  {
+    "name": "JST_XA",
+    "url": "https://www.jst.com/wp-content/uploads/2021/01/eXA-WB-new.pdf",
+    "verified_at": "2026-11-22T13:42:01.216998+08:00",
+    "error": "URLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)'))"
+  },
+  {
+    "name": "BWIPX_1_001E",
+    "url": "https://atta.szlcsc.com/upload/public/pdf/source/20201223/C496552_05E5A9956EAE1A8819C5051D085B1DED.pdf",
+    "verified_at": "2026-11-22T13:42:01.217996+08:00",
+    "http_status": 200,
+    "final_url": "https://atta.szlcsc.com/upload/public/pdf/source/20201223/C496552_05E5A9956EAE1A8819C5051D085B1DED.pdf",
+    "sha256": "4752212c19cd4bd177062ca6a0481e62a6e2d4ccd0c94cd68f0a3195345fce52",
+    "saved_path": "C:\\Users\\17922\\Documents\\PROJECT\\水土信息检测系统\\项目核查\\2026-11-22_硬件与余料\\BWIPX_1_001E.pdf",
+    "text_path": "C:\\Users\\17922\\Documents\\PROJECT\\水土信息检测系统\\项目核查\\2026-11-22_硬件与余料\\BWIPX_1_001E.txt",
+    "bytes": 1010868
+  },
+  {
+    "name": "SD_Association_capacity",
+    "url": "https://www.sdcard.org/developers/sd-standard-overview/capacity-sd-sdhc-sdxc-sduc/",
+    "verified_at": "2026-11-22T13:42:01.217996+08:00",
+    "error": "URLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)'))"
+  },
+  {
+    "name": "Air780EG_product",
+    "url": "https://docs.openluat.com/air780eg/product/",
+    "verified_at": "2026-11-22T13:42:01.217996+08:00",
+    "error": "URLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)'))"
+  }
+]

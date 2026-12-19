@@ -1,0 +1,19 @@
+核对日期：2026-11-23（Asia/Shanghai）
+用途：底板 CN1 至 Air780EG 信号板 CN2 的 6 芯线束。
+
+立创官方商品页实际 HTTP 读取结果：
+https://www.lcsc.com/product-detail/C264027.html
+页面标题：XAP-06V-1 | Rectangular Connector Housings | JST | LCSC
+
+https://www.lcsc.com/product-detail/C246759.html
+页面标题：SXA-001T-P0.6 | Rectangular Connector Contacts | JST | LCSC
+
+制造商原始规格书：同文件夹 JST_XA_LCSC.pdf，第 2 页。
+XAP-06V-1 为 XA 系列 6P 胶壳，2.5 mm 间距。
+SXA-001T-P0.6 适用 AWG28–22，绝缘外径 0.8–1.9 mm；24AWG 位于范围内。
+板端 B06B-XASK-1(LF)(SN)，立创 C264995。
+
+本项目连接：1对1、2对2、3对3、4对4、5对5、6对6。
+1/2：5V；3/4：GND；5：核心板 TX 到信号板 RX；6：信号板 TX 到核心板 RX。
+针表依据：antenna_tf_connectors_findings.json 与 baseboard_interfaces_findings.json 中的本地设计核查。
+注意：本记录是资料与页面核对，不代表用户实物线束已经制作或验收。

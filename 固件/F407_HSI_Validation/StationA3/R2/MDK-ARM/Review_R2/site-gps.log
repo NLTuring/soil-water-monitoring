@@ -1,0 +1,130 @@
+site_mount.c
+store.c
+gps.c
+invariants.c
+flash_anchor.c
+site_camera.c
+Tests/Next/site_camera.c(12): error C2220: 以下警告被视为错误
+Tests/Next/site_camera.c(12): warning C4013: “A3_Put32”未定义；假设外部返回 int
+Tests/Next/site_camera.c(12): error C2065: “BASE”: 未声明的标识符
+Tests/Next/site_camera.c(15): error C2065: “ctrl”: 未声明的标识符
+Tests/Next/site_camera.c(15): error C2224: “.down”的左侧必须具有结构/联合类型
+Tests/Next/site_camera.c(16): warning C4013: “TEST”未定义；假设外部返回 int
+Tests/Next/site_camera.c(16): warning C4013: “A3_Encode”未定义；假设外部返回 int
+Tests/Next/site_camera.c(16): error C2065: “ctrl”: 未声明的标识符
+Tests/Next/site_camera.c(16): error C2224: “.salt”的左侧必须具有结构/联合类型
+Tests/Next/site_camera.c(16): warning C4013: “A3Link_Input”未定义；假设外部返回 int
+Tests/Next/site_camera.c(18): error C2065: “journal”: 未声明的标识符
+Tests/Next/site_camera.c(18): error C2224: “.permit”的左侧必须具有结构/联合类型
+Tests/Next/site_camera.c(18): error C2065: “R2_WAIT”: 未声明的标识符
+Tests/Next/site_camera.c(19): error C2065: “epoch”: 未声明的标识符
+Tests/Next/site_camera.c(19): warning C4022: “memcpy”: 指针与实参 2 不匹配
+Tests/Next/site_camera.c(19): error C2065: “ctrl”: 未声明的标识符
+Tests/Next/site_camera.c(19): error C2224: “.u”的左侧必须具有结构/联合类型
+Tests/Next/site_camera.c(20): warning C4013: “down”未定义；假设外部返回 int
+Tests/Next/site_camera.c(20): error C2065: “ctrl”: 未声明的标识符
+Tests/Next/site_camera.c(20): error C2224: “.p”的左侧必须具有结构/联合类型
+Tests/Next/site_camera.c(21): error C2065: “ctrl”: 未声明的标识符
+Tests/Next/site_camera.c(21): error C2224: “.installed”的左侧必须具有结构/联合类型
+Tests/Next/site_camera.c(22): warning C4013: “A3_Poll”未定义；假设外部返回 int
+Tests/Next/site_camera.c(22): error C2065: “tick”: 未声明的标识符
+Tests/Next/site_camera.c(22): error C2065: “ctrl”: 未声明的标识符
+Tests/Next/site_camera.c(22): error C2224: “.op”的左侧必须具有结构/联合类型
+Tests/Next/site_camera.c(24): error C2065: “journal”: 未声明的标识符
+Tests/Next/site_camera.c(24): error C2224: “.permit”的左侧必须具有结构/联合类型
+Tests/Next/site_camera.c(25): error C2065: “ctrl”: 未声明的标识符
+Tests/Next/site_camera.c(25): error C2224: “.op_seq”的左侧必须具有结构/联合类型
+Tests/Next/site_camera.c(26): error C2065: “journal”: 未声明的标识符
+Tests/Next/site_camera.c(26): error C2224: “.permit”的左侧必须具有结构/联合类型
+Tests/Next/site_camera.c(26): error C2065: “R2_RESERVED”: 未声明的标识符
+Tests/Next/site_camera.c(27): error C2065: “ctrl”: 未声明的标识符
+Tests/Next/site_camera.c(27): error C2224: “.planned”的左侧必须具有结构/联合类型
+Tests/Next/site_camera.c(27): error C2065: “CONFIRM”: 未声明的标识符
+Tests/Next/site_camera.c(27): error C2065: “tick”: 未声明的标识符
+Tests/Next/site_camera.c(27): error C2065: “ctrl”: 未声明的标识符
+Tests/Next/site_camera.c(27): error C2224: “.op”的左侧必须具有结构/联合类型
+Tests/Next/site_camera.c(27): error C2065: “CONFIRM”: 未声明的标识符
+Tests/Next/site_camera.c(28): error C2065: “CONFIRM”: 未声明的标识符
+Tests/Next/site_camera.c(28): error C2065: “ctrl”: 未声明的标识符
+Tests/Next/site_camera.c(28): error C2224: “.op_seq”的左侧必须具有结构/联合类型
+Tests/Next/site_camera.c(29): error C2065: “journal”: 未声明的标识符
+Tests/Next/site_camera.c(29): error C2224: “.permit”的左侧必须具有结构/联合类型
+Tests/Next/site_camera.c(29): error C2065: “R2_BOUND”: 未声明的标识符
+Tests/Next/site_camera.c(31): warning C4013: “R2_Admit”未定义；假设外部返回 int
+Tests/Next/site_camera.c(31): error C2065: “anchor”: 未声明的标识符
+Tests/Next/site_camera.c(31): error C2224: “.high”的左侧必须具有结构/联合类型
+Tests/Next/site_camera.c(31): warning C4013: “R2_CurrentObs”未定义；假设外部返回 int
+Tests/Next/site_camera.c(31): error C2223: “->cmd”的左侧必须指向结构/联合
+Tests/Next/site_camera.c(33): warning C4013: “G2_CommandResult”未定义；假设外部返回 int
+Tests/Next/site_camera.c(33): error C2065: “G2_POWER_ON”: 未声明的标识符
+Tests/Next/site_camera.c(33): error C2065: “tick”: 未声明的标识符
+Tests/Next/site_camera.c(34): warning C4013: “G2_Tick”未定义；假设外部返回 int
+Tests/Next/site_camera.c(34): error C2065: “tick”: 未声明的标识符
+Tests/Next/site_camera.c(34): error C2065: “tick”: 未声明的标识符
+Tests/Next/site_camera.c(34): error C2065: “tick”: 未声明的标识符
+Tests/Next/site_camera.c(35): error C2065: “journal”: 未声明的标识符
+Tests/Next/site_camera.c(35): error C2224: “.permit”的左侧必须具有结构/联合类型
+Tests/Next/site_camera.c(35): error C2065: “R2_FINAL”: 未声明的标识符
+Tests/Next/site_camera.c(35): error C2065: “journal”: 未声明的标识符
+Tests/Next/site_camera.c(35): error C2224: “.recent”的左侧必须具有结构/联合类型
+Tests/Next/site_camera.c(35): error C2065: “FAILED”: 未声明的标识符
+Tests/Next/site_camera.c(38): error C2065: “G2_POWER_ON”: 未声明的标识符
+Tests/Next/site_camera.c(38): error C2065: “tick”: 未声明的标识符
+Tests/Next/site_camera.c(39): error C2065: “G2_ENABLE_URC”: 未声明的标识符
+Tests/Next/site_camera.c(39): error C2065: “tick”: 未声明的标识符
+Tests/Next/site_camera.c(40): warning C4013: “G2_Observe”未定义；假设外部返回 int
+Tests/Next/site_camera.c(40): error C2065: “BASE”: 未声明的标识符
+Tests/Next/site_camera.c(41): error C2065: “BASE”: 未声明的标识符
+Tests/Next/site_camera.c(42): error C2065: “tick”: 未声明的标识符
+Tests/Next/site_camera.c(43): warning C4013: “A3GPS_Result”未定义；假设外部返回 int
+Tests/Next/site_camera.c(43): error C2223: “->tag”的左侧必须指向结构/联合
+Tests/Next/site_camera.c(43): error C2065: “R2_OBS_FIX”: 未声明的标识符
+Tests/Next/site_camera.c(43): error C2065: “journal”: 未声明的标识符
+Tests/Next/site_camera.c(43): error C2224: “.permit”的左侧必须具有结构/联合类型
+Tests/Next/site_camera.c(43): error C2065: “R2_FINAL”: 未声明的标识符
+Tests/Next/site_camera.c(44): error C2223: “->closed”的左侧必须指向结构/联合
+Tests/Next/site_camera.c(45): warning C4013: “A3GPS_Next”未定义；假设外部返回 int
+Tests/Next/site_camera.c(45): error C2065: “tick”: 未声明的标识符
+Tests/Next/site_camera.c(46): warning C4013: “A3GPS_Sent”未定义；假设外部返回 int
+Tests/Next/site_camera.c(46): error C2065: “tick”: 未声明的标识符
+Tests/Next/site_camera.c(47): error C2223: “->closed”的左侧必须指向结构/联合
+Tests/Next/site_camera.c(48): error C2223: “->n”的左侧必须指向结构/联合
+Tests/Next/site_camera.c(48): warning C4473: “snprintf”: 没有为格式字符串传递足够的参数
+Tests/Next/site_camera.c(48): note: 占位符和其参数预计 2 可变参数，但提供的却是 1 参数
+Tests/Next/site_camera.c(48): note: 缺失的可变参数 2 为格式字符串“%u”所需
+Tests/Next/site_camera.c(50): error C2223: “->n”的左侧必须指向结构/联合
+Tests/Next/site_camera.c(50): warning C4473: “snprintf”: 没有为格式字符串传递足够的参数
+Tests/Next/site_camera.c(50): note: 占位符和其参数预计 3 可变参数，但提供的却是 2 参数
+Tests/Next/site_camera.c(50): note: 缺失的可变参数 3 为格式字符串“%u”所需
+Tests/Next/site_camera.c(51): warning C4013: “A3GPS_Ack”未定义；假设外部返回 int
+Tests/Next/site_camera.c(51): warning C4013: “A3GPS_Tick”未定义；假设外部返回 int
+Tests/Next/site_camera.c(51): error C2065: “tick”: 未声明的标识符
+Tests/Next/site_camera.c(45): warning C4047: “初始化”:“const char *”与“int”的间接级别不同
+Tests/Next/site_camera.c(56): error C2065: “journal”: 未声明的标识符
+Tests/Next/site_camera.c(56): error C2224: “.permit”的左侧必须具有结构/联合类型
+Tests/Next/site_camera.c(56): error C2065: “R2_FINAL”: 未声明的标识符
+Tests/Next/site_camera.c(56): error C2065: “journal”: 未声明的标识符
+Tests/Next/site_camera.c(56): error C2224: “.recent”的左侧必须具有结构/联合类型
+Tests/Next/site_camera.c(57): error C2065: “journal”: 未声明的标识符
+Tests/Next/site_camera.c(57): error C2224: “.recent”的左侧必须具有结构/联合类型
+Tests/Next/site_camera.c(57): error C2065: “DONE”: 未声明的标识符
+Tests/Next/site_camera.c(57): error C2065: “journal”: 未声明的标识符
+Tests/Next/site_camera.c(57): error C2224: “.obs”的左侧必须具有结构/联合类型
+Tests/Next/site_camera.c(57): error C2065: “R2_OBS_FIX”: 未声明的标识符
+Tests/Next/site_camera.c(58): error C2065: “journal”: 未声明的标识符
+Tests/Next/site_camera.c(58): error C2224: “.obs”的左侧必须具有结构/联合类型
+Tests/Next/site_camera.c(58): error C2065: “journal”: 未声明的标识符
+Tests/Next/site_camera.c(58): error C2224: “.obs”的左侧必须具有结构/联合类型
+Tests/Next/site_camera.c(56): warning C4033: “site_gps_terminal”必须返回值
+jpeg_find.c
+a3_codec.c
+monocypher.c
+tf_logic.c
+ff.c
+正在生成代码...
+Traceback (most recent call last):
+  File "C:\Users\17922\Documents\PROJECT\水土信息检测系统\固件\F407_HSI_Validation\StationA3\Tests\Next\control.py", line 38, in <module>
+    subprocess.run(build,check=True,cwd=root,env=env,timeout=90)
+  File "C:\Users\17922\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command 'cmd.exe /d /c call "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Auxiliary\Build\vcvars64.bat" >nul && cl.exe /nologo /std:c11 /O2 /W3 /WX /TC /I"C:\Users\17922\AppData\Local\Temp\a3s3-9yy18bnu" /ITests /DA3_R2_SITE /DA3_FLASH_BOARD=1 /UNDEBUG /D_CRT_SECURE_NO_WARNINGS /FIhal_host_stub.h /IR2/Next /IR2 /IInc /IVendor /I../StationA2/Inc /I../Station/Inc /I../Station/Tests /I../Tests/Cloud_R8_host /I../Core/Inc /I../../F407_TF_Validation/Core/Inc /I../../F407_TF_Validation/Middlewares/FatFs Tests/Next/site_mount.c R2/Next/store.c R2/Next/gps.c R2/Next/invariants.c R2/Next/flash_anchor.c Tests/Next/site_camera.c ../../F407_Camera_J2_Validation/Src/jpeg_find.c Src/a3_codec.c Vendor/monocypher.c ../../F407_TF_Validation/Core/Src/tf_logic.c ../../F407_TF_Validation/Middlewares/FatFs/ff.c /Fo"C:\Users\17922\AppData\Local\Temp\a3s3-9yy18bnu\\" /Fe"C:\Users\17922\AppData\Local\Temp\a3s3-9yy18bnu\run.exe" /link /WX /INCREMENTAL:NO' returned non-zero exit status 2.

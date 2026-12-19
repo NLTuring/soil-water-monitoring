@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一言虚拟仿真水土监测器</title>
+<link rel="stylesheet" href="/styles.css">
+<script type="importmap">
+{ "imports": { "three": "/vendor/three/build/three.module.js", "three/addons/": "/vendor/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<header id="top">
+  <div class="brand">
+    <span class="logo" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 21c4-5 8-5 12 0s8 5 12 0" stroke="#4c9a45" stroke-width="2.4"/>
+        <path d="M4 26c4-4 8-4 12 0s8 4 12 0" stroke="#9cc97a" stroke-width="2.4"/>
+        <path d="M16 4c3.2 3.6 5 6.4 5 8.6a5 5 0 0 1-10 0C11 10.4 12.8 7.6 16 4z" fill="#dcefc9" stroke="#4c9a45" stroke-width="1.8"/>
+        <circle cx="24" cy="7" r="3" fill="#e8862e"/>
+      </svg>
+    </span>
+    <span>一言虚拟仿真水土监测器</span>
+    <span id="devId" class="dim"></span>
+  </div>
+  <nav id="tabs">
+    <button data-tab="run" class="on">运行</button><button data-tab="comms">通信</button><button data-tab="lcd">屏幕</button>
+    <button data-tab="fault">故障注入</button><button data-tab="env">场景</button><button data-tab="cfg">设置</button>
+  </nav>
+  <div class="actions">
+    <span class="status" id="statusMain" title="设备与监测网站的连接状态"><i class="dot"></i><span id="statusText">正在连接…</span></span>
+    <div class="seg" id="timeScaleSeg" title="只压缩流程计时；设备时钟仍跟随真实时间">
+      <button data-scale="1">1×</button><button data-scale="2">2×</button><button data-scale="5">5×</button>
+      <button data-scale="10">10×</button><button data-scale="20">20×</button><button data-scale="60">60×</button>
+    </div>
+    <button id="btnPower" class="btn danger">12 V 断电</button>
+    <button id="btnReset" class="btn" title="只复位 MCU，不复位 Air780EG；RAM 队列丢失">核心板复位</button>
+  </div>
+</header>
+
+<main>
+  <section id="left">
+    <div class="card stage">
+      <div id="view3d"></div>
+      <div id="viewBar">
+        <div class="group">
+          <span class="dim">视角</span>
+          <button data-view="iso">默认</button><button data-view="top">俯视</button><button data-view="front">前沿</button>
+          <button data-view="camera">相机侧</button><button data-view="screen">屏幕</button><button data-view="rear">后壁</button><button data-view="probe">探针</button>
+        </div>
+        <div class="group">
+          <button id="btnExplode">分层展开</button>
+          <label class="inline">上盖 <input type="range" id="lidAlpha" min="0" max="100" value="32"><span id="lidAlphaText">32%</span></label>
+          <label class="inline" title="显示主要器件位号"><input type="checkbox" id="chkLabels"> 标注</label>
+          <label class="inline" title="拍照时用三维场景的镜头取景帧"><input type="checkbox" id="chkLens" checked> 三维取景</label>
+          <button id="btnLens" title="立即渲染一帧镜头取景并回传">镜头取景</button>
+        </div>
+        <div class="group layers" id="layers"></div>
+      </div>
+      <div id="hint3d">拖动旋转 · 滚轮缩放 · 右键平移 · 点击屏幕或三键可操作设备</div>
+      <div id="labels"></div>
+    </div>
+
+    <div class="card strip">
+      <div class="strip-id">
+        <b id="stripName">—</b>
+        <div class="meta"><span class="pill" id="stripState">—</span><span id="stripTime"></span></div>
+      </div>
+      <div class="metric" id="mTemp">
+        <div class="m-label"><svg viewBox="0 0 16 16" fill="none" stroke="#e8862e" stroke-width="1.5" stroke-linecap="round"><path d="M8 2.5v7.2a2.3 2.3 0 1 1-2 0V2.5a1 1 0 0 1 2 0z"/><circle cx="7" cy="11.6" r="1" fill="#e8862e" stroke="none"/></svg>土壤温度</div>
+        <div class="m-value"><b id="rTemp">--</b><span>℃</span><svg id="spTemp" viewBox="0 0 64 22" preserveAspectRatio="none"></svg></div>
+      </div>
+      <div class="metric" id="mWater">
+        <div class="m-label"><svg viewBox="0 0 16 16" fill="none" stroke="#4c9a45" stroke-width="1.5" stroke-linejoin="round"><path d="M8 2.2c2.6 3 4 5.2 4 7.3a4 4 0 0 1-8 0c0-2.1 1.4-4.3 4-7.3z"/></svg>体积含水率</div>
+        <div class="m-value"><b id="rWater">--</b><span>%</span><svg id="spWater" viewBox="0 0 64 22" preserveAspectRatio="none"></svg></div>
+      </div>
+      <div class="metric" id="mEc">
+        <div class="m-label"><svg viewBox="0 0 16 16" fill="none" stroke="#e8862e" stroke-width="1.5" stroke-linejoin="round"><path d="M9.2 1.8 3.8 9h3.6l-.8 5.2L12.2 7H8.6z"/></svg>电导率 EC</div>
+        <div class="m-value"><b id="rEc">--</b><span>µS/cm</span><svg id="spEc" viewBox="0 0 64 22" preserveAspectRatio="none"></svg></div>
+      </div>
+      <div class="metric" id="mPh">
+        <div class="m-label"><svg viewBox="0 0 16 16" fill="none" stroke="#4c9a45" stroke-width="1.5" stroke-linecap="round"><circle cx="8" cy="8" r="5.6"/><path d="M5.2 8h5.6M8 5.2v5.6"/></svg>酸碱度 pH</div>
+        <div class="m-value"><b id="rPh">--</b><span></span><svg id="spPh" viewBox="0 0 64 22" preserveAspectRatio="none"></svg></div>
+      </div>
+      <div class="strip-actions">
+        <button class="btn primary" data-cmd="photo1">拍一张</button>
+        <button class="btn" data-cmd="photo4">拍四张</button>
+        <button class="btn" data-cmd="locate">定位</button>
+        <button class="btn" data-cmd="upload">上传</button>
+      </div>
+    </div>
+
+    <div class="card" id="logbar">
+      <div class="loghead">
+        <h3>运行日志</h3>
+        <div id="logFilters"></div>
+        <span class="grow"></span>
+        <label class="inline"><input type="checkbox" id="logPause"> 暂停</label>
+        <button class="btn small" id="logTall">加高</button>
+        <button class="btn small" id="logClear">清空</button>
+      </div>
+      <div id="log"></div>
+    </div>
+  </section>
+
+  <aside id="side">
+    <div class="card pad">
+      <div class="chips">
+        <span class="chip" id="chipPower" title="12 V 输入与 INA226 读数">电源</span>
+        <span class="chip" id="chipNet" title="Air780EG 网络阶段">网络</span>
+        <span class="chip" id="chipLink" title="MQTT 会话">链路</span>
+        <span class="chip" id="chipUpload" title="S1 批次上传状态">上传</span>
+        <span class="chip" id="chipClock" title="设备时钟来源与北京时间">时钟</span>
+        <span class="chip" id="chipTf" title="仿真存储卡">存储卡</span>
+        <span class="chip" id="chipCtl" title="R2 控制握手与命令水位">R2 控制</span>
+      </div>
+    </div>
+
+    <div class="panel on" data-panel="run">
+      <div class="card pad">
+        <div class="card-head"><h3>设备状态</h3><span class="grow"></span><button class="btn small" data-cmd="drop">受控掉线</button><button class="btn small" data-cmd="reconnect">模组重连</button></div>
+        <table class="kv" id="kvDevice"></table>
+      </div>
+      <div class="card pad">
+        <div class="card-head"><h3>上传队列</h3><span class="dim" id="uploadHint"></span></div>
+        <table class="grid" id="tblBatches"><thead><tr><th>批号</th><th>总数</th><th>已收</th><th>有效</th><th>状态</th></tr></thead><tbody></tbody></table>
+      </div>
+      <div class="card pad">
+        <div class="card-head"><h3>R2 控制</h3></div>
+        <table class="kv" id="kvControl"></table>
+      </div>
+      <div class="card pad">
+        <div class="card-head"><h3>最近照片</h3><span class="dim" id="albumHint"></span></div>
+        <div id="album" class="album"></div>
+        <div class="row" style="margin-top:10px"><button class="btn small" data-cmd="unblock" id="btnUnblock" hidden>换一组编号并恢复上传</button></div>
+      </div>
+    </div>
+
+    <div class="panel" data-panel="comms">
+      <div class="card pad">
+        <div class="card-head"><h3>链路配置</h3><span class="dim">修改后点“应用并重连”</span></div>
+        <div class="form">
+          <label>模式<select id="lMode"><option value="r2">r2（A3 控制 + 照片上传）</option><option value="r1">r1（仅 S1 / GNSS / pong）</option></select></label>
+          <label>MQTT 地址<input id="lUrl" placeholder="mqtt://127.0.0.1:1883"></label>
+          <label>设备 ID<input id="lDevice"></label>
+          <label>用户名<input id="lUser"></label>
+          <label>ClientID<input id="lClient"></label>
+          <label>密码<input id="lPass" type="password"></label>
+          <label>控制密钥（64 位十六进制）<input id="lKey"></label>
+          <label>照片端点<input id="lPhoto" placeholder="http://127.0.0.1:端口/lab/photos"></label>
+          <label>照片令牌<input id="lToken" type="password"></label>
+          <label>照片鉴权<select id="lPhotoAuth"><option value="bearer">Bearer（回环实验站）</option><option value="a3photo">A3Photo-v1（正式 HTTPS）</option></select></label>
+          <label>发布间隔（毫秒）<input id="lInterval" type="number" min="200" max="5000"></label>
+        </div>
+        <div class="row" style="margin-top:12px">
+          <button id="btnLinkApply" class="btn primary">应用并重连</button>
+          <button id="btnLinkSave" class="btn">保存到本地配置</button>
+          <button id="btnLinkLab" class="btn">载入实验站配置</button>
+        </div>
+        <p class="note" id="linkNote"></p>
+      </div>
+      <div class="card pad">
+        <div class="card-head"><h3>通信统计</h3></div>
+        <table class="kv" id="kvComm"></table>
+      </div>
+      <div class="card pad">
+        <div class="card-head"><h3>连接本地监测网站</h3></div>
+        <p class="note">运行 <code>启动本地实验站.cmd</code>（调用项目自带的 <code>ws-monitor/tools/r2-lab.mjs</code> 回环实验站，虚构站 <code>ws_dev_demo</code>），终端会打印 MQTT 地址、密码、网页地址与照片令牌；点“载入实验站配置”即可填入。<b>不要</b>填生产服务器地址与真实设备凭据。</p>
+      </div>
+    </div>
+
+    <div class="panel" data-panel="lcd">
+      <div class="card pad">
+        <div class="lcdwrap">
+          <canvas id="lcd2d" width="240" height="320"></canvas>
+          <div>
+            <div class="keys"><button class="btn" data-key="K1">K1 返回</button><button class="btn" data-key="K2">K2 下一项</button><button class="btn" data-key="K3">K3 确认</button><button class="btn" data-key="K3L">K3 长按</button></div>
+            <table class="kv" id="kvScreen"></table>
+          </div>
+        </div>
+        <p class="note">屏幕与三维模型里的屏幕同步；可直接点三维模型上的屏幕或三键。标题栏点击=返回；主页点时间区、数据区、网络区分别进入设置、历史记录、电源与同步；主页按 K2 进菜单。</p>
+      </div>
+    </div>
+
+    <div class="panel" data-panel="fault">
+      <div class="card pad">
+        <div class="card-head"><h3>故障注入</h3><span class="dim">用于验证设备与网站的容错</span></div>
+        <div class="form" id="faultForm"></div>
+        <div class="row" style="margin-top:12px"><button id="btnFaultClear" class="btn">全部恢复正常</button></div>
+        <p class="note">探针：8 类错误码对应固件 <code>station_probe.h</code>；模组：天线碰底板、无卡、下载键等对应 AT 无应答或注册失败；存储卡：未插卡会每 15 秒重试挂载；GNSS：定位结束后关机失败会给出 OFF WARN。</p>
+      </div>
+    </div>
+
+    <div class="panel" data-panel="env">
+      <div class="card pad">
+        <div class="card-head"><h3>现场场景</h3></div>
+        <div class="scen" id="scenarios"></div>
+        <h3 style="margin-top:14px">手动锁定 <span class="dim">留空表示随模型变化</span></h3>
+        <div class="form" style="margin-top:10px">
+          <label>气温 ℃<input type="number" step="0.5" id="eTemp" placeholder="自动"></label>
+          <label>含水率 %<input type="number" step="0.5" id="eWater" placeholder="自动"></label>
+          <label>EC µS/cm<input type="number" step="10" id="eEc" placeholder="自动"></label>
+          <label>pH<input type="number" step="0.1" id="ePh" placeholder="自动"></label>
+          <label>降雨 mm/h<input type="number" step="1" id="eRain" min="0" max="150"></label>
+          <label>灌溉<input type="checkbox" id="eIrrig"></label>
+          <label>GNSS 可见天空<input type="range" id="eSky" min="0" max="1" step="0.05" value="1"><span id="eSkyText" class="dim">1.00</span></label>
+          <label>蜂窝信号<input type="range" id="eSignal" min="0" max="1" step="0.05" value="0.9"><span id="eSignalText" class="dim">0.90</span></label>
+          <label>站点移动<input type="checkbox" id="eMoving"></label>
+          <label>移动速度 m/s<input type="number" id="eSpeed" step="0.1" value="1.2"></label>
+        </div>
+        <div class="row" style="margin-top:12px"><button id="btnEnvReset" class="btn">解除锁定并恢复默认</button></div>
+      </div>
+      <div class="card pad">
+        <div class="card-head"><h3>当前环境</h3></div>
+        <table class="kv" id="kvEnv"></table>
+      </div>
+    </div>
+
+    <div class="panel" data-panel="cfg">
+      <div class="card pad">
+        <div class="card-head"><h3>设备配置</h3><span class="dim">写入 W3STATE，版本号递增</span></div>
+        <div class="form">
+          <label>采样间隔（10–3600 秒）<input type="number" id="cSample" min="10" max="3600"></label>
+          <label>上传间隔（1–120 分钟）<input type="number" id="cUpload" min="1" max="120"></label>
+          <label>息屏延时（15–3600 秒）<input type="number" id="cDark" min="15" max="3600"></label>
+          <label>亮度（5–100 %）<input type="number" id="cBright" min="5" max="100"></label>
+          <label class="full">定时拍照时刻（HH:MM，逗号分隔，最多 4 个）<input id="cTimes" placeholder="08:00,16:00"></label>
+        </div>
+        <div class="row" style="margin-top:12px"><button id="btnCfgSave" class="btn primary">保存配置</button><button id="btnClockNow" class="btn">按真实时间校时</button><button id="btnClockUnset" class="btn">模拟掉电失时</button></div>
+      </div>
+      <div class="card pad">
+        <div class="card-head"><h3>仿真设置</h3></div>
+        <div class="form">
+          <label>上电自动校时<input type="checkbox" id="sAutoClock"></label>
+          <label>屏幕常亮（不按息屏延时熄灭）<input type="checkbox" id="sAlwaysOn"></label>
+          <label>照片补齐到字节数（0=不补齐）<input type="number" id="sPad" min="0" max="110528"></label>
+          <label>相机取景来源<select id="sCamPref"><option value="1">三维镜头取景（界面在线时）</option><option value="0">程序化场景</option></select></label>
+        </div>
+      </div>
+      <div class="card pad">
+        <div class="card-head"><h3>存储卡与数据</h3></div>
+        <table class="kv" id="kvTf"></table>
+        <p class="note">TF 卡内容落在 <code>data/tf/</code>（W2LOG / W2ACK / W3STATE / W3PHOTO），可直接用项目里的审计脚本核对。</p>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<div id="toasts"></div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

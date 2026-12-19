@@ -1,0 +1,19 @@
+﻿rs485_probe_test.c SHA256: 4CBBD0436FB9D3CBF5C6B42F4C55F009D4C3AD5B634D7DBE55B93FC04F779D88
+air780_at_test.c SHA256: F506C1D5FAA28ED3A1B7AD68E876E13C067472883FAFB47DA0B21FF97BC47F45
+probe_air_chain.c SHA256: FBB1B980FEB05CE16CE894806F3662CA7A6216B9BB7B17B097EEE765BB4D1DCE
+rs485_probe_test.c
+air780_at_test.c
+probe_air_chain.c
+integration_host.c
+正在生成代码...
+PASS complete_chain: actual RS485 + Air AT + probe-chain modules, probe=14 payload=13 roundtrips=13
+PASS absent_probe: actual RS485 + Air AT + probe-chain modules, probe=14 payload=0 roundtrips=0
+PASS bad_probe_crc: actual RS485 + Air AT + probe-chain modules, probe=14 payload=0 roundtrips=0
+PASS absent_modem: actual RS485 + Air AT + probe-chain modules, probe=14 payload=0 roundtrips=0
+PASS wire_corruption: actual RS485 + Air AT + probe-chain modules, probe=14 payload=1 roundtrips=0
+PASS echo_without_end: actual RS485 + Air AT + probe-chain modules, probe=14 payload=1 roundtrips=0
+PASS end_without_echo: actual RS485 + Air AT + probe-chain modules, probe=14 payload=1 roundtrips=0
+PASS wire_rdy: actual RS485 + Air AT + probe-chain modules, probe=14 payload=5 roundtrips=0
+PASS cme_end: actual RS485 + Air AT + probe-chain modules, probe=14 payload=13 roundtrips=13
+PASS text_cme_end: actual RS485 + Air AT + probe-chain modules, probe=14 payload=13 roundtrips=13
+PASS: 10 combined-source integration scenarios; physical hardware is not exercised.

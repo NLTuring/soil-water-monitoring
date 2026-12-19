@@ -1,0 +1,5 @@
+#include "history7.h"
+#include <string.h>
+uint32_t H7_ModelSeal(const H7Page *p){const uint8_t *b=(const uint8_t *)p;uint32_t h=2166136261U;unsigned i;for(i=0;i<(unsigned)sizeof(*p)-sizeof(p->seal);++i)h=(h^b[i])*16777619U;return h;}
+static int same_tuple(const H7Context *a,const H7Context *b){return !memcmp(a->site,b->site,H7_SITE)&&!memcmp(a->epoch,b->epoch,H7_EPOCH)&&!memcmp(a->volume,b->volume,H7_EPOCH)&&a->command_high==b->command_high&&a->permit_high==b->permit_high&&a->authority_page==b->authority_page&&a->generation==b->generation&&!memcmp(a->predecessor,b->predecessor,H7_DIGEST)&&!memcmp(a->digest,b->digest,H7_DIGEST);}
+int H7_VerifySlice(H7Context *c,const H7Context *t,uint32_t target,uint32_t budget,H7ReadRecord read_record,H7Yield yield,void *ctx){uint8_t d[H7_DIGEST];uint32_t n=0;if(!c||!t||!read_record||!budget||t->generation>target||c->generation!=t->generation||!same_tuple(c,t))return -1;while(c->generation<target&&n<budget){if(!read_record(c->generation+1,c,d,ctx))return -2;memcpy(c->predecessor,c->digest,H7_DIGEST);memcpy(c->digest,d,H7_DIGEST);++c->generation;++n;if(yield&&!yield(n,budget,ctx))return -3;}return c->generation==target?1:0;}

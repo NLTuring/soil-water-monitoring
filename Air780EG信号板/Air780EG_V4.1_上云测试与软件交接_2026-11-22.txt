@@ -1,0 +1,318 @@
+水土信息检测系统：Air780EG V4.1 上云测试与软件交接
+整理日期：2026-11-22，Asia/Shanghai
+用途：转交软件同学，先完成临时 MQTT 收发，再接入 STM32 的真实探针数据。
+性质：测试与开发交接资料；不是已完成上云的验收报告，也不是新固件发布。
+
+一、先读：当前能做什么、还缺什么
+
+目标链路：
+RS485 土壤探针 → 底板第一路 RS485 → STM32F407 → UART4 → Air780EG → 4G → MQTT 服务器 → 电脑接收。
+
+1. 按 2026-11-21 本地记录，实物 Air 固件是 AirM2M_780EG_V1182_LTE_AT。
+   本次沿用 AT 固件，由 STM32 控制联网；不需要为首轮测试改刷 LuatOS/Lua。
+2. R6 已有真实 STM32 UART4 与 Air 主串口 AT/身份/心跳通过记录。
+   第一通道探针通信另有通过记录；不能把分开通过等同于整机上云通过。
+3. 当前工程为 R7：真实探针样本送往 Air 做 ATE1 字符回显，核对回传、序号和 CRC。
+   R7 的本机编译与软件测试通过；现有记录未证明 R7 三板加探针实测通过。
+4. R7 启动会发送 AT+CFUN=4，关闭射频，之后有自动 AT/回显事务。
+   R7 没有实现网络注册、MQTT 发布或云端接收；本地 PASS 不是上云 PASS。
+5. 核心板 CH340 日志口只接收单字母诊断命令，不是原始 AT 透传。
+   不要把本资料中的完整 AT 指令直接粘贴到该入口。
+6. 实板 USB 曾报告只有一个 Type-C 插入方向能枚举，不能记为正反插完整通过。
+   首轮可绕开 USB，使用已验证的主串口。
+
+特别重要：
+手工测试时必须让电脑独占 Air 的 AT 控制，不能让 R7 同时发命令。
+软件集成时须暂停/替换 R7 的本地测试引擎，而不是在旁边再加一个联网任务争抢 UART4。
+
+二、接口和电源：以 V4.1 为准，勿沿用旧版漏接主串口的记录
+
+底板 CN1 → 信号板 CN2，按引脚号码同号连接：
+  1、2 → 1、2：BASE_5V，信号板输入 5V
+  3、4 → 3、4：GND
+  5 → 5：STM32 PA0 / UART4_TX → Air MAIN_RXD → R10 1kΩ → U1-17
+  6 → 6：STM32 PA1 / UART4_RX ← Air MAIN_TXD ← R11 1kΩ ← U1-18
+
+UART4：115200 bit/s，8 数据位，无校验，1 停止位，无硬件流控。
+两块板的连接器上已定义为同号连；不要额外凭 TX/RX 名称再次交叉线束。
+UART TX/RX 是普通单端串口，不是差分对。
+
+电源注意：
+  - 整机底板使用原已验证的 12V 输入；信号板 CN2 只能接底板输出的 5V。
+  - 不把 12V 接信号板 CN2，不把 5V 直接接 Air 模块 VBAT。
+  - 首轮保持一种明确的供电来源；主串口测试时可拔掉信号板 USB。
+  - 核查联网发射时的 5V/VBAT 跌落和整机复位，不以空载电压正常替代带载验收。
+  - 信号板设计把 IO_1833_SEL 接地，目标为 3.3V IO；接外部串口前仍核实实际电平。
+
+三、首测准备
+
+必需：
+  A. 已焊接并完成基本供电检查的 V4.1 信号板。
+  B. 已开通移动数据、可访问公网的 NanoSIM；如有 SIM PIN，先明确正确处理方式。
+  C. 与 RF1 实装座匹配的 4G/LTE 天线，不能用背面 GNSS 陶瓷天线 L1 替代。
+  D. 稳定供电，电脑、真正 3.3V TTL 的 USB 转串口、串口助手、MQTTX 桌面版。
+
+插卡、插拔板间线和调整天线前先断电；装好 LTE 天线后再开启射频。
+不使用 RS232 电平适配器；CH340 的 VCC 不接板子。
+部分 USB 转串口的 3.3V 跳帽只改变供电输出，不保证 TX 电平，须确认实物。
+
+首轮不以 GNSS、相机、屏幕、TF、Flash、太阳能或正式云平台采购为前提。
+当前没有实现可靠断网缓存，不承诺断网期间所有样本均可补传。
+
+四、阶段 A：电脑直接控制信号板，先排除 STM32 程序影响
+
+全部断电后：
+  1. 保留信号板所需 5V/GND，但断开底板 CN1 与 Air CN2 之间的 5、6 两根信号线。
+  2. CH340 TXD → 信号板 CN2-5（MAIN_RXD）
+     CH340 RXD ← 信号板 CN2-6（MAIN_TXD）
+     CH340 GND → 信号板 CN2-3 或 4
+     CH340 VCC 不连接。
+  3. 确认 STM32 PA0 和 CH340 TX 没有同时驱动 Air RX。
+  4. 开串口助手：115200、8N1、无流控；文本发送，命令结尾 CRLF，本地回显关闭。
+     不用 HEX 模式；下文说明文字和“预期”行都不发送。
+
+接下来只操作该直连 Air 的串口，不是核心板 CH340 日志入口。
+每条指令收到本条完整结果后再发下一条；不要整段无间隔粘贴。
+
+五、临时服务器及电脑 MQTTX 设置
+
+本资料统一使用合宙 Air780EG 官方教程给出的这一组测试参数：
+  Host：airtest.openluat.com
+  Port：1883
+  协议：普通 MQTT/TCP，首轮不启用 TLS
+  Username：root
+  Password：luat123456
+  MQTT 版本：3.1.1
+
+这是公开、免费、不可商用的测试服务；本次核对了官方文档，未实际登录服务器验证可用性。
+公开测试不发送手机号、真实位置、账号口令或敏感业务数据，不给下行开放真实执行控制。
+测试服务收到消息不等于已有正式数据库、历史记录和业务后台。
+
+示例唯一标识（正式测试请把 a7c42 换成自己的随机后缀，并同步修改以下所有位置）：
+  Air Client ID：ws_air_a7c42
+  电脑 Client ID：ws_pc_a7c42
+  上行 Topic：ws/test/a7c42/up
+  下行 Topic：ws/test/a7c42/down
+两端 Client ID 必须不同，主题则必须按对应关系完全一致。
+
+MQTTX 桌面版：
+  1. 新建连接，Host 选 mqtt://，填上述地址、端口、用户名和密码。
+  2. Client ID 填 ws_pc_a7c42；高级设置把默认 MQTT 5.0 改为 3.1.1。
+  3. 连接后订阅 ws/test/a7c42/up，QoS 1，先开始等待上行。
+  4. 下行测试发布到 ws/test/a7c42/down，内容 ping_seq_1，QoS 1，Retain 关闭。
+不要用只支持 WebSocket 的网页客户端去直连普通 TCP 1883。
+若以后采用其他服务器，Host/Port/TLS/认证必须整组替换，不混搭。
+旧资料的 lbsmqtt.airm2m.com:1884 属于另一官方测试入口，不与本组参数混用。
+
+六、SIM、射频与入网检查：发送到 Air
+
+按顺序逐条执行：
+  AT
+  ATE0
+  ATI
+  AT+CGMR
+  AT+CMEE=2
+  AT+CFUN=1
+  AT+CFUN?
+  AT+CPIN?
+  AT+CSQ
+  AT+CEREG?
+  AT+CGATT?
+
+检查点：
+  - AT 应返回 OK；ATI/CGMR 保存实际型号和固件内容，不是只认一个 OK。
+  - CFUN 查询应为 1。CFUN=4 是飞行模式，无法按本流程正常联网。
+  - CPIN 应为 READY；SIM PIN/PUK 不要乱猜反复输入。
+  - CEREG 查询为 +CEREG: <n>,<stat>，看 stat，不把第一个 n 当注册结果。
+    stat=1 为本地网已注册，5 为漫游已注册；2 为搜网，3 为拒绝。
+  - CGATT 应为 1。CSQ 只是信号诊断，不能单凭 CSQ 就判定已经可以上网。
+  - 入网需要时间，保存中间状态，间隔查询，不要毫秒级反复重启模块。
+  - 普通公网 SIM 优先按默认自动 APN 尝试；专网卡/物联网卡向发卡方核对 APN、
+    认证及服务器白名单，按官方 CPNETAPN 文档配置，不盲抄其他厂商指令和 APN。
+
+七、MQTT 最小收发：发送到 Air
+
+先在电脑 MQTTX 完成订阅，再按以下步骤执行：
+
+1. 配置客户端和公开测试账号：
+   AT+MCONFIG="ws_air_a7c42","root","luat123456"
+   预期：OK。
+
+2. 建立 TCP：
+   AT+MIPSTART="airtest.openluat.com","1883"
+   预期先 OK，随后 CONNECT OK。
+   单独一个 OK 仅表示指令被接受，不能算连接成功。
+
+3. 收到 CONNECT OK 后立即发送下面的 MQTT 会话命令，不提前发，也不要停很久：
+   AT+MCONNECT=1,60
+   预期：OK，随后 CONNACK OK。
+   建议在串口工具预先保存该命令按钮，避免连接后才开始打字。
+
+4. 订阅下行：
+   AT+MSUB="ws/test/a7c42/down",1
+   预期：OK，随后 SUBACK。
+
+5. 发布第一条简单上行：
+   AT+MPUB="ws/test/a7c42/up",1,0,"hello_seq_1"
+   预期：OK，随后 PUBACK；电脑 MQTTX 在 up 主题实际收到 hello_seq_1。
+   QoS 1 的 PUBACK 表示 MQTT 协议层确认，不代表业务数据库已经存储。
+
+6. 电脑 MQTTX 发布 ping_seq_1 到 down 主题：
+   Air 串口应出现 +MSUB 主动通知，内含正确主题和 ping_seq_1。
+   这是下行接收测试，不要求首轮执行任何真实设备控制。
+
+7. 可查询状态：
+   AT+MQTTSTATU
+   预期 state=1；0 为离线，2 表示还需 MQTT 会话认证。
+   注意该执行命令没有尾部问号；最终仍以两端实际收发验收。
+
+正常结束时：
+   AT+MDISCONNECT
+   收到结果后再发 AT+MIPCLOSE。
+失败重试也要整理旧连接状态，不在半连接上无序重复整段指令。
+
+八、阶段 B：由软件同学接入 STM32
+
+不要只把 R7 的 CFUN=4 改成 CFUN=1 就宣称完成上云。
+在现有采集工程里增加真正的联网业务，并与本地回显测试模式互斥：
+
+  模块就绪 → AT/身份确认 → 开启射频 → SIM 就绪 → 注册/附着
+  → MQTT TCP → MQTT 会话 → 下行订阅 → 周期发布 → 故障恢复。
+
+实现要求（项目建议，不是厂商强制参数）：
+  1. UART4 只有一个命令调度者；一次只允许一个未结束的 AT 事务。
+     保留异步接收，正确处理分包、粘包、提示符和插入其间的 URC 主动通知。
+  2. 暂停/替换 R7 的自动 CFUN=4、定期 AT 和 AT+R7ECHO 事务；
+     不让回显样本命令混入 MQTT AT 序列，也不直接把采集文本裸发到 Air。
+  3. 各阶段设置独立超时与有限重试；断网重连可从 10、20、40 秒递增并设上限。
+     实际数值由现场网络调整，不靠一次固定长延时猜连接是否成功。
+  4. 网络任务不能阻塞 INA226 和 RS485 采样；掉线仍输出本地日志。
+     重连后重新检查会话和订阅，不能假设上次订阅仍然存在。
+  5. 初步建议每 10 秒发布一次；采样周期和上报周期分开。
+     队列满/跳过/重发应有计数，不偷偷把旧样本当新样本。
+  6. 错误结果分清 ERROR、CME ERROR、超时、TCP 断开和 MQTT 未确认。
+     R7 回显阶段预期的 ERROR 仅是本地测试行为，不能沿用为 MQTT 发布成功条件。
+  7. 下行先只做 ping/回执；公开测试主题不能直接触发电源、执行器等动作。
+  8. 稳定后再做正式 TLS、设备级认证、数据持久化与应用界面。
+     切换 TLS 不能只换端口，还须采用对应 SSL 命令与证书校验配置。
+
+九、上报数据约定：先固定字符串，再真实探针，再扩展
+
+第一步：STM32 自动上报 hello_seq_1、hello_seq_2……，验证其 AT 状态机。
+第二步：替换成真实 RS485 样本，不把下面的演示数值冒充实测值。
+
+建议 JSON（仅格式示例，数值为演示）：
+{"v":1,"device_id":"ws_demo_a7c42","boot_id":"test001","seq":1,"uptime_ms":10000,"valid":true,"temperature_c":25.1,"moisture_pct":34.5,"ec_us_cm":160,"ph":6.8}
+
+字段约定：
+  v：数据结构版本。
+  device_id：项目自定义设备号，不必公开上传 IMEI/ICCID。
+  boot_id：区分每次启动；test001 是人工示例，自动程序须实现其更新策略。
+  seq：真实样本序号，本地日志与上行保持对应；同一包重发保留同一序号。
+  uptime_ms：本次开机运行毫秒，不是北京时间或 UTC 时间戳。
+  valid：本次样本是否有效；可增加 error 字段说明超时/CRC/异常响应。
+  temperature_c：摄氏度；moisture_pct：百分数；ec_us_cm：µS/cm；ph：无量纲。
+
+解析依据为用户 SN-3002-TR-*-N01 Ver2.0 系列手册：
+出厂常用地址 1、4800、8N1；03 读取起始 0x0000 连续 4 个寄存器。
+请求为 01 03 00 00 00 04 44 09。
+水分÷10；温度先解释为有符号 int16 再÷10；EC 保留原值；pH÷10。
+须核实实物型号确实支持这些字段；通用手册不证明每款都具备所有测量功能。
+不把该系列的 N/P/K 暂存/派生字段作为三项独立实测浓度上报。
+
+无效样本：valid=false，对应值用 null 或不提供，并给错误原因；
+不能把超时、CRC 错误或不支持字段改成正常的 0，也不能不断重复旧值充当新采集。
+QoS 1 可能重复，接收端按 device_id + boot_id + seq 去重。
+首轮没有离线缓存，只验收联网期间可追溯的真实数据；断网丢失须如实统计。
+
+JSON 发送方式：
+  - AT+MPUB 的 message 内部双引号，模块要求按官方规则用 \22 表示；
+    不把一般 JSON 的 \" 规则直接当作该模块 AT 转义规则。
+    C 源码里还要再处理一层反斜杠转义，例如生成串口字节 \22 通常写成 "\\22"。
+  - 更适合程序发送 JSON 的候选是定长 AT+MPUBEX。先在实物执行 AT+MPUBEX=?
+    确认当前固件支持，再实现：
+       AT+MPUBEX="ws/test/a7c42/up",1,0,<实际字节数>
+    等待 > 后发送恰好指定长度的原始负载，再等 OK 和 PUBACK。
+    长度按实际 UTF-8 字节计算，不是中文字符个数；定长负载不额外追加 CRLF/结束符。
+    若不支持或未验证，先用 MPUB 官方转义路径，不宣称本板已经验证 MPUBEX。
+
+十、验收标准：每一阶段单独记录
+
+A. 电脑直连信号板：
+  SIM READY、注册/附着正常、CONNACK OK；
+  MQTTX 实际收到 hello_seq_1；Air 实际收到 ping_seq_1。
+
+B. STM32 固定消息：
+  移除直连 Air 的 CH340 TX/RX，断电恢复 CN1/CN2-5/6；
+  CH340 改接核心板日志口（RX 接 PB6，TX 接 PB7，GND 共地，VCC 不接）。
+  使用软件同学实现的联网固件，不继续拿原 R7 当上云固件。
+  连续消息序号可在核心板日志与 MQTTX 对上。
+
+C. 真实探针数据：
+  建议先连续验收 100 条有效上报；这是本项目建议，不是厂商认证门槛。
+  将本地解析值、样本序号和远端消息逐条核对，并统计重复/缺失/失败。
+  探针断开测试在断电后操作，重上电后验证超时被标为无效而非正常零值。
+
+D. 恢复与带载：
+  整机断电重启后可重新注册、连接、订阅、继续发送。
+  软件可用受控断会话/恢复方式测试重连；不要用带电拔天线来模拟掉线。
+  联网发射时无掉电复位，采集不被长时间阻塞。
+
+请保留：
+  固件版本/工程提交或发布包、接线照片、测试日期、脱敏后的 AT 全日志、
+  核心板采样/发布日志、MQTTX 接收记录、故障与恢复时间、丢包/重复统计。
+最终通过应写“远端实际收到真实探针数据”，不能只写“串口 OK”或“编译成功”。
+
+十一、常见问题定位
+
+AT 无响应：先查电源、TX/RX、电平、共地、端口、波特率和 R7 是否仍占用。
+CPIN 不为 READY：查卡方向/接触/SIM 电源/PIN 状态，勿盲输 PIN/PUK。
+一直搜网：查 CFUN 是否为 1、LTE 天线、现场覆盖、SIM 套餐/限制和发射电源。
+TCP 无 CONNECT OK：查域名、端口、SIM 公网/APN/白名单及网络状态。
+TCP 成功但无 CONNACK OK：查是否及时发 MCONNECT、账号与 Client ID 是否正确/唯一。
+只有 PUBACK，电脑收不到：查是否连同一服务器、是否已订阅正确 up 主题及客户端是否在线。
+只有 TCP 状态而无 MQTT 会话：不能发布，先完成 MCONNECT。
+JSON 乱码/截断：查字节长度、模块 AT 转义、串口接收缓冲与分包处理。
+STM32 接回后异常：先停用 R7 测试事务，排除多个 AT 发送者，不先猜 PCB 要返工。
+发射时全机重启：优先量测动态供电与接线压降，不能仅靠延长软件延时掩盖。
+
+十二、官方资料与本地工程位置
+
+以下官方网页于 2026-11-22 核对；具体指令以当前实物返回和对应 AT 手册为准。
+
+[1] Air780EG MQTT 完整应用示例（本资料最小收发流程依据）
+https://docs.openluat.com/air780eg/at/app/command/mqtt/
+[2] Air780EG 软件环境/测试服务器参数
+https://docs.openluat.com/air780eg/at/common/swenv/
+[3] Air780EG AT 指令总入口（含完整 PDF、SIM、注册、APN 与 MQTT）
+https://docs.openluat.com/air780eg/at/app/at_command/
+[4] MPUB：发布与字符串转义
+https://docs.openluat.com/air780eg/at/app/Command_List/MQTT/MPUB/
+[5] MPUBEX：定长发布
+https://docs.openluat.com/air780eg/at/app/Command_List/MQTT/MPUBEX/
+[6] MQTTSTATU：连接状态
+https://docs.openluat.com/air780eg/at/app/Command_List/MQTT/MQTTSTATU/
+[7] CFUN：全部功能与飞行模式
+https://docs.openluat.com/air780eg/at/app/Command_List/Device_control/CFUN/
+[8] CEREG：网络注册状态
+https://docs.openluat.com/air780eg/at/app/Command_List/Network_service/CEREG/
+[9] CPIN：SIM 就绪与 PIN
+https://docs.openluat.com/air780eg/at/app/Command_List/Device_control/CPIN/
+[10] MQTTX 桌面版使用说明/官网下载入口
+https://mqttx.app/zh/docs/get-started
+[11] 另一官方测试服务说明（若切换，参数须整组确认）
+https://docs.openluat.com/common/tools/mqtt-server/
+
+本地采集工程根目录：
+C:\Users\17922\Documents\STUDY\STM32\STM32_F407_VET6_Project\F407_HSI_Validation
+Keil 工程：上述目录\MDK-ARM\F407_HSI_Validation.uvprojx
+R7 回显逻辑：上述目录\Core\Src\air780_at_test.c
+UART4 初始化：上述目录\Core\Src\usart.c
+最新范围：上述目录\README_核心采集上云验证与准备.md
+R6 接线和已知 USB 问题：上述目录\README_Air780验证.md
+R7 本地回传说明：上述目录\README_整链路回传验证.md
+R7 已发布备份：上述目录\Validation_Releases\Probe_Air_R7_20261121
+R6 已发布备份：上述目录\Validation_Releases\Air780_R6_20261121
+
+外发时请实际复制工程和说明，接收方电脑不会自动拥有上述本地路径。
+本轮只整理资料，没有修改固件、没有下载到板子，也没有代替实物完成联网测试。

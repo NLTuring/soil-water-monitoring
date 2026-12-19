@@ -1,0 +1,25 @@
+[
+  {
+    "file": "C:\\Users\\17922\\Documents\\PROJECT\\水土信息检测系统\\水土信息采集底板\\参考工程_2026-10-30\\TI_TIDA-00731\\TIDA-00731-Cadence-source.zip",
+    "bytes": 393221,
+    "sha256": "8de5df0c1c3eb3f43557bd6f46c8ccb980f159db4ee7a9b132855cf3f4e454bc",
+    "source_url": "https://www.ti.com/lit/zip/TIDRHI3",
+    "members": [
+      "TIDA-00731 IEC_EFT_Srge Protected RS-485 CAD Files/RS-485 Half Duplex ESD Surge 062415.brd",
+      "TIDA-00731 IEC_EFT_Srge Protected RS-485 CAD Files/RS-485 Half-Duplex ESD - Surge 060415.DSN",
+      "IMP NOTICE FOR REF DESIGNS.pdf"
+    ]
+  },
+  {
+    "file": "C:\\Users\\17922\\Documents\\PROJECT\\水土信息检测系统\\水土信息采集底板\\参考工程_2026-10-30\\TI_TIDA-00731\\TIDA-00731-schematic.pdf",
+    "bytes": 80133,
+    "sha256": "50d01a71445ea65be1b212766a5b006fd71af2158910f762a176005d994cbfbd",
+    "source_url": "https://www.ti.com/lit/df/tidrhh9a/tidrhh9a.pdf"
+  },
+  {
+    "file": "C:\\Users\\17922\\Documents\\PROJECT\\水土信息检测系统\\水土信息采集底板\\参考工程_2026-10-30\\TI_TIDA-00731\\TIDA-00731-design-guide.pdf",
+    "bytes": 6311640,
+    "sha256": "c2b7da3999ef9a4f4608f218abcacfcd39d00cd676d0b1fd4a8b1349e77654da",
+    "source_url": "https://www.ti.com.cn/cn/lit/ug/tiduas1b/tiduas1b.pdf"
+  }
+]

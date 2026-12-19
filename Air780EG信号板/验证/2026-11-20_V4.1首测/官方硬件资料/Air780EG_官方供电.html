@@ -1,0 +1,1500 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://docs.openluat.com/air780eg/at/hardware/design/power/">
+      
+      
+        <link rel="prev" href="../poweron/">
+      
+      
+        <link rel="next" href="../uart/">
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.34">
+    
+    
+
+   
+       
+   
+   
+       
+         
+         <title>供电设计及选型推荐 - at@air780eg - 合宙文档中心</title>
+         
+       
+   
+
+
+    
+
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.35f28582.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+<style>
+  /* ===== 侧边栏配色变量：浅色为默认值，深色方案在下方覆盖 ===== */
+  :root {
+    --md-sidebar-width: 15rem;   /* 左侧菜单默认宽度（JS 会按当前页标题长度再调整） */
+    --sb-card-bg: #ffffff;       /* 一级菜单项卡片底色 */
+    --sb-card-border: #e2e8f0;   /* 卡片边框 */
+    --sb-hover-bg: #f5f8fc;      /* 悬停底色 */
+    --sb-active-bg: #f0f6ff;     /* 当前页底色 */
+    --sb-accent: #0066cc;        /* 强调色：当前页文字、左侧标记竖线 */
+    --sb-nested-line: #dce3ec;   /* 子项层级竖线 */
+    --sb-section-fg: #2c3e4e;    /* 分组标题文字 */
+    --sb-icon-fg: #9aaebf;       /* 折叠箭头 */
+  }
+
+  /* 深色方案：Material 把 data-md-color-scheme 挂在 html 或 body 上，两个选择器都覆盖 */
+  :root[data-md-color-scheme="slate"],
+  body[data-md-color-scheme="slate"] {
+    --sb-card-bg: #252932;
+    --sb-card-border: #363b47;
+    --sb-hover-bg: #2f3543;
+    --sb-active-bg: #2c3a55;
+    --sb-accent: #7aa2f7;
+    --sb-nested-line: #3d434f;
+    --sb-section-fg: #c2cbd8;
+    --sb-icon-fg: #7b8494;
+  }
+
+  /* ===== 全局侧边栏文字大小 ===== */
+  .md-sidebar--primary .md-nav {
+    font-size: 0.7rem;           /* 菜单栏所有文字的基础字号 */
+  }
+
+  /* ===== 一级导航项（最外层菜单条目） ===== */
+  .md-sidebar--primary .md-nav__item {
+    border: 1px solid var(--sb-card-border);  /* 每个菜单项四周加浅灰边框，形成卡片效果 */
+    border-radius: 3px;          /* 边框圆角，3px 轻微圆角让卡片看起来柔和 */
+    margin: 1px 0;               /* 上下1px间距，左右为0，让卡片之间有微小间隔 */
+    padding: 0;                  /* 内边距归零，由内部的 link 控制 */
+    background: var(--sb-card-bg);  /* 卡片底色，与页面底色区分 */
+  }
+
+  /* ===== 菜单链接（每条可点击的文字区域） ===== */
+  .md-sidebar--primary .md-nav__link {
+    padding: 0.05rem 0.04rem 0.05rem 0.03rem;  /* 内边距：上 右 下 左，控制文字到边框的距离 */
+    border-radius: 3px;          /* 圆角 */
+    transition: all 0.15s ease;  /* hover 时颜色变化有150ms过渡动画 */
+  }
+
+  /* ===== 菜单链接鼠标悬停 ===== */
+  .md-sidebar--primary .md-nav__link:hover {
+    background-color: var(--sb-hover-bg);  /* 悬停时浅蓝背景 */
+    color: var(--sb-accent);               /* 悬停时文字变蓝 */
+  }
+
+  /* ===== 当前激活的菜单项（用户正在浏览的页面） ===== */
+  .md-sidebar--primary .md-nav__item--active > .md-nav__link {
+    background-color: var(--sb-active-bg);  /* 激活项底色，比 hover 更深一点 */
+    color: var(--sb-accent);                /* 激活项强调色文字 */
+    font-weight: 500;            /* 加粗，突出当前页面 */
+    border-left: 3px solid var(--sb-accent);  /* 左侧粗竖线，标记"你在这里" */
+    border-radius: 3px 0 0 3px;              /* 圆角：左上 右上 右下 左下，左边圆角配合蓝线 */
+    padding-left: calc(0.1rem - 3px);         /* 左侧内边距减去蓝线宽度，保持文字位置不变 */
+  }
+
+  /* ===== 嵌套子项（二级、三级菜单） ===== */
+  .md-sidebar--primary .md-nav__item .md-nav__item {
+    border: none;                /* 去掉四周边框，子项不需要卡片效果 */
+    border-left: 1px solid var(--sb-nested-line);  /* 只用左侧竖线区分层级 */
+    margin: 1px 0 1px 0;         /* 上下各1px间距 */
+    padding-left: 0;             /* 无左内边距，缩进由外层 margin 控制 */
+    border-radius: 0;            /* 无圆角，避免与一级卡片风格冲突 */
+  }
+
+  /* ===== 嵌套子项的链接 ===== */
+  .md-sidebar--primary .md-nav__item .md-nav__link {
+    padding: 0.05rem 0.06rem 0.05rem 0.02rem;  /* 内边距：上 右 下 左，右边稍大给箭头留空间 */
+    font-size: 0.7rem;           /* 字号与一级保持一致 */
+  }
+
+  /* ===== 更深层级（三级及以上）的左缩进 ===== */
+  .md-sidebar--primary .md-nav__item .md-nav__item .md-nav__item {
+    margin-left: 0.1rem;         /* 三级菜单整体向右缩进，靠左竖线区分层级 */
+  }
+
+  /* ===== 分组标题（可展开/折叠的父级菜单） ===== */
+  .md-sidebar--primary .md-nav__item--section {
+    border: none;                /* 分组标题不需要卡片边框 */
+    background: transparent;     /* 透明背景，融入侧边栏 */
+    margin: 1px 0 0 0;          /* 上方1px间距 */
+  }
+
+  /* ===== 分组标题的链接文字 ===== */
+  .md-sidebar--primary .md-nav__item--section > .md-nav__link {
+    display: flex;               /* flex 布局，让文字和箭头可以在水平方向排列 */
+    justify-content: space-between;  /* 文字靠左，箭头推到最右边，两端对齐 */
+    align-items: center;         /* 文字和箭头垂直居中 */
+    font-weight: 700;            /* 加粗，突出分组标题 */
+    font-size: 0.7rem;           /* 字号 */
+    text-transform: uppercase;   /* 字母转大写 */
+    letter-spacing: 0.2px;       /* 字母间距微调，让大写字母不挤 */
+    color: var(--sb-section-fg);  /* 分组标题色，与普通链接区分 */
+    padding-left: 0;             /* 无左内边距 */
+    border-left: none;           /* 无左侧蓝线（激活时才有） */
+  }
+
+  /* ===== 分组标题悬停：保持原色不变 ===== */
+  .md-sidebar--primary .md-nav__item--section > .md-nav__link:hover {
+    background: transparent;     /* 悬停时不改变背景 */
+    color: var(--sb-section-fg); /* 悬停时保持原色 */
+  }
+
+  /* ===== 分组标题被激活（当前页面属于该分组） ===== */
+  .md-sidebar--primary .md-nav__item--section.md-nav__item--active > .md-nav__link {
+    color: var(--sb-accent);     /* 激活时文字变强调色 */
+    border-left: 3px solid var(--sb-accent);   /* 左侧竖线 */
+    padding-left: calc(0.1rem - 3px);          /* 左内边距减去竖线宽度 */
+  }
+
+  /* ===== 展开/折叠箭头图标 ===== */
+  .md-nav__icon {
+    color: var(--sb-icon-fg);    /* 箭头颜色，浅灰蓝 */
+    font-size: 0.6rem;           /* 箭头大小 */
+    margin-left: 0.5rem;         /* 箭头与文字之间的间距 */
+    margin-right: 0;             /* 箭头右边距为0，紧贴右侧边框 */
+    order: 1;                    /* flex子项排序，值越大越靠后，确保箭头排在最右边 */
+  }
+    /* ===== 新增：缩小文字与箭头之间的空隙 ===== */
+  .md-sidebar--primary .md-nav__icon {
+      margin-left: 0.2rem;   /* 调小文字与箭头的距离 */
+  }
+  .md-sidebar--primary .md-nav__link {
+      padding-right: 0.1rem; /* 调小箭头与右边框的距离 */
+  }
+
+  /* ===== 侧边栏拖拽调宽 =====
+     注意：线上 Material 版本的 .md-sidebar 是硬编码 width:12.1rem，
+     并不消费 --md-sidebar-width（该变量原本是死代码）。
+     这里对主侧边栏显式应用变量，拖拽/默认值才能真正生效。 */
+  @media screen and (min-width: 76.25em) {   /* 仅桌面布局，移动端侧边栏是抽屉 */
+    .md-sidebar--primary {
+      width: fit-content(var(--md-sidebar-width));  /* 首屏贴合最长菜单行，无空白 */
+      min-width: 12.1rem;                           /* 不小于 Material 原始宽度，防止过窄 */
+      /* 必须是 sticky，不能改成 relative：
+         Material 给 sidebar 写了 top:4.8rem（配 sticky 用的「粘在页眉下方」），
+         若改成 relative，这条 top 会变成固定向下偏移，侧栏整体被压下约 77px，
+         正文与侧栏顶部错位、且滚动时侧栏不再跟随。sticky 同样是定位上下文，
+         下面的拖拽把手（absolute 定位）不受影响。 */
+      position: sticky;                 /* 作为拖拽把手的定位基准 */
+      transition: width 0.18s ease;     /* 宽度变化时平滑过渡，避免生硬跳动 */
+    }
+    body.sidebar-fixed .md-sidebar--primary {
+      width: var(--md-sidebar-width);   /* JS 按当前页面可见标题测量后的精确宽度 */
+    }
+    /* 测量瞬间：让标题不换行，才能取到「放下一行」所需的真实宽度 */
+    html.sidebar-measuring .md-sidebar--primary .md-nav__link {
+      white-space: nowrap;
+    }
+    .sidebar-resize-handle {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      right: -3px;                      /* 跨在侧边栏与内容的交界处 */
+      width: 7px;
+      cursor: col-resize;
+      z-index: 6;
+    }
+    .sidebar-resize-handle::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 2px;
+      width: 3px;
+      border-radius: 2px;
+      background: transparent;
+      transition: background 0.15s ease;
+    }
+    .sidebar-resize-handle:hover::after,
+    .sidebar-resize-handle.dragging::after {
+      background: var(--sb-accent);     /* 悬停/拖拽时显示强调色竖线 */
+    }
+    body.sidebar-resizing {
+      cursor: col-resize;
+      user-select: none;                /* 拖拽中禁止选中文字 */
+    }
+    body.sidebar-resizing iframe {
+      pointer-events: none;             /* 防止拖拽经过 iframe 时鼠标事件被吞 */
+    }
+  }
+</style>
+<link rel="stylesheet" href="../../../assets/stylesheets/rag-search.css?v=14">
+<link rel="stylesheet" href="../../../assets/stylesheets/ux.css?v=7">
+<link rel="stylesheet" href="../../../assets/stylesheets/chat.css?v=2">
+
+    
+      
+    
+    
+<style>
+  :root {
+    --md-text-font: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --md-code-font: "SF Mono", Monaco, "Cascadia Code", "Roboto Mono", Consolas, "Courier New", monospace;
+  }
+</style>
+
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../../.." title="合宙文档中心" class="md-header__button md-logo" aria-label="合宙文档中心" data-md-component="logo">
+      
+  <img src="https://docs.openluat.com/image/luat-logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            <a href="/">合宙资料中心</a>
+
+    
+        
+    
+    
+    
+        
+            
+            <a href="/air780eg/">/Air780EG </a>
+        
+    
+    
+        
+            
+                <a href="/air780eg/at/">/AT</a>
+            
+            
+            
+        
+    
+
+
+<script src="/cdn/translate.js"></script>
+<script>
+    var _hmt = _hmt || [];
+    (function() {
+      var hm = document.createElement("script");
+      hm.src = "https://hm.baidu.com/hm.js?59ab0b4bbc7abdd9bc16dc9b24d69838";
+      var s = document.getElementsByTagName("script")[0]; 
+      s.parentNode.insertBefore(hm, s);
+    })();
+    function change_a_target(){
+        const aTags = document.querySelectorAll('a');
+        let a_counter = 0;
+        let a_counter2 = 0;
+        aTags.forEach(a => {
+            const href = a.getAttribute('href');
+            // console.log("当前链接", href, a.getAttribute('target'))
+            if (href && href.startsWith("https://") && !href.startsWith("https://docs.openluat.com/")) {
+                a.setAttribute("target", "_blank")
+                a_counter++;
+            }
+            else if (href && href.startsWith("http://") && !href.startsWith("http://docs.openluat.com/")) {
+                a.setAttribute("target", "_blank")
+                a_counter++;
+            }
+            a_counter2++;
+        });
+        //console.log("总共修改了多少个链接", a_counter, a_counter2)
+    };
+
+    function add_luatos_png() {
+        var art = document.getElementsByTagName("article")
+        // console.log(art)
+        if (art[0]) {
+            // 统一添加到正文末尾（与其它页面一致，首页不再置顶）
+            let tips = "<h2 id=_17>给读者的话</h2> <blockquote> <p>合宙官方淘宝店铺: <a href=\"https://luat.taobao.com/\" target=\"_blank\">点击进入</a></p><p><img src=\"https://docs.openluat.com/cdn/wxqrcode.jpg\"></p> </blockquote>"
+            art[0].insertAdjacentHTML("beforeend", tips)
+        }
+    }
+
+    function add_translate_js() {
+        translate.language.setLocal('chinese_simplified'); //设置本地语种（当前网页的语种）。如果不设置，默认自动识别当前网页显示文字的语种。 可填写如 'english'、'chinese_simplified' 等，具体参见文档下方关于此的说明。
+        translate.service.use('client.edge'); //设置机器翻译服务通道，直接客户端本身，不依赖服务端 。相关说明参考 http://translate.zvo.cn/43086.html
+        translate.execute();//进行翻译 
+    }
+
+    setTimeout(change_a_target, 1000)
+    setTimeout(add_luatos_png, 1000)
+    setTimeout(add_translate_js, 100)
+
+    // 页眉 AI 问答入口：chat-embed.js 是 defer 加载，点击时可能尚未就绪，
+    // 短暂轮询 LuatosChat；仍不可用则静默放弃（右下角浮标仍可用）。
+    // 必须用事件委托绑到 document 上：按钮渲染在 header.html 的
+    // .md-header__inner 层，位于本脚本之后，直接 getElementById 时
+    // 按钮还不存在，绑不上（且翻译脚本重建 DOM 也会丢绑定）。
+    document.addEventListener('click', function (ev) {
+        var t = ev.target;
+        if (!t || !t.closest || !t.closest('#ux-hdr-ai')) return;
+        if (window.LuatosChat && typeof window.LuatosChat.open === 'function') {
+            window.LuatosChat.open();
+            return;
+        }
+        var tries = 0;
+        var timer = setInterval(function () {
+            tries++;
+            if (window.LuatosChat && typeof window.LuatosChat.open === 'function') {
+                clearInterval(timer);
+                window.LuatosChat.open();
+            } else if (tries >= 24) {
+                clearInterval(timer);
+            }
+        }, 250);
+    });
+</script>
+<style>
+    .md-header__topic{
+        width:100%
+    }
+    .md-ellipsis{
+        display: inline-block;
+        width:100%;
+        position: relative;
+    }
+    .translateSelectLanguage{
+        position: absolute;
+        top: 10px;
+        right:20px;
+        width:240px;
+        z-index: 100;
+        height: 1.4rem;
+        border-radius: 5px;
+        padding:0px 10px 0px 5px;
+    }
+    .md-search{
+        margin-right: 270px;
+    }
+    
+    @media (max-width: 768px) {
+        .translateSelectLanguage{
+            right:5px;
+            width:100px;
+        }
+        .md-search{
+            margin-right: 270px;
+        }
+    }
+
+</style>
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              供电设计及选型推荐
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    <!-- 页眉中间的搜索 / AI 问答双框：必须是 inner 的直接子级。
+         不能放进 title 的 .md-ellipsis 里——滚动后 Material 隐藏站点名
+         topic，按钮会跟着消失；翻译脚本重建 DOM 还会把 JS 搬移的结果
+         打回去。ux.css 相对 .md-header__inner 定位这两个框。 -->
+    <button class="ux-hdr-search" type="button" data-rag-search-trigger aria-label="搜索文档">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"/></svg>
+      <span>搜索文档…</span>
+      <kbd>/</kbd>
+    </button>
+    <button class="ux-hdr-ai" id="ux-hdr-ai" type="button" aria-label="AI 问答">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 11H7V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2z"/></svg>
+      <span>AI 问答</span>
+    </button>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="切换到深色模式"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="切换到深色模式" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="切换到浅色模式"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="切换到浅色模式" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+    
+  
+  
+    
+    
+      
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+    
+  
+  硬件指南
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../app/" class="md-tabs__link">
+          
+  
+    
+  
+  软件指南
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="https://docs.openluat.com/blog/" class="md-tabs__link">
+        
+  
+    
+  
+  技术博客
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="https://crm.luatos.com" class="md-tabs__link">
+        
+  
+    
+  
+  问答中心
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="https://www.openluat.com/" class="md-tabs__link">
+        
+  
+    
+  
+  合宙官网
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="合宙文档中心" class="md-nav__button md-logo" aria-label="合宙文档中心" data-md-component="logo">
+      
+  <img src="https://docs.openluat.com/image/luat-logo.png" alt="logo">
+
+    </a>
+    合宙文档中心
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+      
+        
+        
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="">
+            
+  
+  <span class="md-ellipsis">
+    硬件指南
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            硬件指南
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_1" checked>
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    典型硬件设计指南
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_1_1" id="__nav_1_1_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_1_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_1_1">
+            <span class="md-nav__icon md-icon"></span>
+            典型硬件设计指南
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    典型应用参考设计
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../poweron/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    开机启动及外围电路
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    供电设计及选型推荐
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  <span class="md-ellipsis">
+    供电设计及选型推荐
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#ldo" class="md-nav__link">
+    <span class="md-ellipsis">
+      一. LDO供电方式
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dcdc" class="md-nav__link">
+    <span class="md-ellipsis">
+      二 .DCDC供电方式
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      三 .锂电池供电以及充电方式
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      四 .不可充电锂亚/锂锰电池供电方式
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      总结
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../uart/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    串口电路设计指导
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sim/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    SIM卡电路设计指导
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../4gant/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    4G天线设计指导
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../gnssant/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    GNSS天线设计指导
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../../app/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    软件指南
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://docs.openluat.com/blog/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    技术博客
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://crm.luatos.com" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    问答中心
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://www.openluat.com/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    合宙官网
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#ldo" class="md-nav__link">
+    <span class="md-ellipsis">
+      一. LDO供电方式
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dcdc" class="md-nav__link">
+    <span class="md-ellipsis">
+      二 .DCDC供电方式
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      三 .锂电池供电以及充电方式
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      四 .不可充电锂亚/锂锰电池供电方式
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      总结
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+
+                  
+
+
+<h1 id="_1">常见供电电路</h1>
+<blockquote>
+<p>作者：陆相成　|　最后修改：2026-09-23</p>
+</blockquote>
+<p>常见的物联网应用场景下对Air780EG的供电方式有如下四种：</p>
+<h3 id="ldo">一. LDO供电方式</h3>
+<p>使用LDO电源芯片线性降压的供电方案，原理简单，电路，走线要求都相对较低，而且输出电源干扰小，稳定，对射频，天线等影响较小。</p>
+<p>但是由于Cat.1系统的特色性，对LDO的选型要求较高。如下是一般LDO的电源参考设计</p>
+<p><img alt="img" src="../image/LDO_power.png" /></p>
+<p>对于LDO电源的设计与选型有几点注意事项：</p>
+<ul>
+<li><strong>输入电压和输出电压压差尽量小</strong>。由于LDO常用的是MOS半导通的降压特性，输入电压和输出电压差会加在LDO两端，会导致LDO承受耗散功率，造成发热和能量损失。而Cat.1的工作特性，在射频工作时，最大平均电流(FDD最大发射功率情况下）会达到600~700mA，使得LDO承受的耗散功率尤为严重。为了最小化电压差，建议LDO输出电压设置为接近4.2V，而输入电压建议不要超过5V，否则不建议采用LDO电源方案。</li>
+<li><strong>LDO器件封装选择。</strong></li>
+</ul>
+<p>不少人选择LDO器件，只看器件的最大输出电流是否满足模块的要求电流，这种做法是错误的。LDO选型最重要的参数是热阻ϕ JA，表示芯片内部热结点到周围环境的热阻。通常芯片内部的结温的计算公式为：</p>
+<p><img alt="img" src="../image/%E7%BB%93%E6%B8%A9%E8%AE%A1%E7%AE%97%E5%85%AC%E5%BC%8F.png" /></p>
+<p>其中： Tj为芯片结温；Rϕ JA 为热阻；TA为室温；PD为LDO芯片的耗散功率；</p>
+<p>对于芯片结温Tj，通常规格书会给出当前芯片的最大允许的工作温度，比如如下：</p>
+<p><img alt="img" src="../image/Operating_temperature.png" /></p>
+<p>也就是计算出来的LDO结温度不能超过125°C。而通常Rϕ JA 热阻与LDO的封装形式高度相关，具体可以查阅相关LDO芯片规格书，如下：</p>
+<p><img alt="img" src="../image/LDO%E8%8A%AF%E7%89%87%E8%A7%84%E6%A0%BC%E4%B9%A6.png" /></p>
+<p>例如：从上图规格书中我们可以得知SO-8封装的热阻为160°C/W，按照780E最大平均功率700mA, LDO压差1V计算，室温25°下，SO-8封装的LDO结温为0.7x1x160+25 = 137 °C  就高于了规格书要求的125的最大工作结温，所以SO-8的封装不满足Cat.1应用要求。</p>
+<p>所以通常推荐选择封装为TO-252,SOT-223等这些带大面积散热PAD的封装，同时在PCB布局的时候要在空间允许的情况下尽量增加散热PAD的铺铜面积以及尽量多的过孔导热到PCB对面层增加散热面积。</p>
+<ul>
+<li><strong>LDO布局远离热敏感器件。</strong>Cat.1模块供电LDO由于是比较大的热源，在热敏感的功能区域要尤其注意要远离，比如GPS，晶体振荡器，热敏感传感器。</li>
+<li><strong>LDO的输出电容的选择</strong>。LDO输出电容容值不是越大越好，不合适的容值会导致输出震荡，计算公式相对复杂，这里不再赘述，感兴趣可以查阅反馈回路设计相关资料。若实际使用中遇到LDO输出震荡问题，调整输出电容即可，一般来说，只要按照LDO规格书推荐的输出电容值就可以。注意靠近LDO输出管脚放置。</li>
+<li><strong>推荐的LDO选型。</strong>LDO选型不限于如下型号。</li>
+<li>MIC29302WU   TO-263-5</li>
+<li>LM317D2T-TR   TO-263-2</li>
+<li>LM317DCYR   SOT-223-3</li>
+</ul>
+<h3 id="dcdc">二 .DCDC供电方式</h3>
+<p>DC to DC开关电源的供电方式是Cat.1模块常用的方式，有其输出电流高，输入电压范围广，而且功耗相对LDO要低，发热小，同时不需如LDO的大面积散热覆铜。但是比较致命的缺点是容易对射频部分和天线部分造成传导或耦合干扰，从而影响模块的接受性能。但是这个问题是可以通过合理的DCDC电源设计以及PCB布局走线来优化解决。</p>
+<p>如下是DCDC参考设计示例：</p>
+<p><img alt="img" src="../image/DCDC%E5%8F%82%E8%80%83%E8%AE%BE%E8%AE%A1.png" /></p>
+<p>上图是以杰华特的JW5359M 开关电源举例，讲解各个部分的功能电路：</p>
+<ul>
+<li>C1和C25构成输入电容，其中C1大电容为可选，主要作用是放置于电源连接器附近，用于消除电源插拔时的尖峰电压；C25 22uf要靠近开关电源的电源输入管脚放置。C25电容选型除了耐压要满足输入电压要求外，还要选用低ESR的电容，建议用陶瓷MLCC电容。</li>
+<li>C16为自举电容，用于在DCDC内部下管关闭后能够迅速将上管栅极的电压提高至上管导通，在选型时要注意C16的耐压要大于输入电压。</li>
+<li>L2为功率电感，电感的感值范围可以由芯片规格书中公式进行计算得出，这里不做赘述。功率电感的选型除了关注感值外还需注意下面的几个参数：</li>
+<li>
+<p><img alt="img" src="../image/FNR252010S-Series.png" /></p>
+</li>
+<li>
+<p>饱和电流（Isat），也就是导致功率电感磁饱和时的最大电流。功率电感进入磁饱和后，此时电流的增大不再转换为磁通量的增加，即立刻失去了电感的特性，导致短路大电流。电感的饱和电流一定要大于DCDC输出的<strong>最大峰值电流。注意，最大峰值电流并不等于输出电流。</strong>而是等于输出电流加上最大纹波电流<strong>，</strong>最大纹波电流可以按照输出电流的50%来估算。比如DCDC的最大输出电流为1A，则最大纹波电流为0.5A，于是最大峰值电流为1.5A，因此选择功率电感的饱和电流要大于1.5A。</p>
+</li>
+<li>温升电流（Irms），功率电感的饱和电流不是固定不变的，通常会随着温度的升高而饱和电流降低。通常Irms是指电感温度在40度时的饱和电流。所以温升电流（Irms）通常会小于额定的饱和电流（Isat）。所以在做电感选型时主要Irms也要高于DCDC的最大峰值电流。</li>
+<li>等效直流阻抗(DCR), 也就是功率电感的内阻，主要影响电感的发热，较大的内阻会使得功率电感温度更容易升高，从而降低功率电感的感值和饱和电流。通常功率电感的内阻通常与封装大小直接相关，相同感值下封装更大的电感往往内阻较小。</li>
+<li>反馈网络（R21，R22，C19)。R21，R22分压构成调整输出电压的反馈，这里不做过多阐述。注意，C19作为前馈电容主要作用是加快DCDC系统的瞬态响应，能够让DCDC在系统负载突然变化时，能够更快的响应，使得输出迅速稳定。通常前馈电容是可选的，但是对于Cat.1系统来说，由于射频脉冲式的工作形式，导致Cat.1系统对供电的瞬态响应要求高，因此前馈电容建议加上。前馈电容的值选择建议对于DCDC芯片规格书推荐值，由于前馈电容会影响DCDC反馈环路的相位，不合适的值会影响环路稳定性，从而引起震荡。</li>
+<li>C34 输出电容。输出电容比较重要，与功率电感一起，影响着DCDC的纹波电压大小。输出电容的计算方法在DCDC芯片规格书里描述得很详细，不做赘述。需要注意的是输出电容要选择ESR较小的MLCC陶瓷电容或者钽电容，且靠近DCDC输出放置。</li>
+</ul>
+<p><strong>DCDC开关电源的布局要求：</strong></p>
+<p>DCDC开关电源的布局很重要，对Cat.1射频灵敏度有很大的影响。如下是典型的布局较差的DCDC输出波形：</p>
+<p><img alt="img" src="../image/DCDC_%E6%B3%A2%E5%BD%A2.png" /></p>
+<p>上图波形能看到两种周期性的波形：呈现三角形，幅度相对较小的电源纹波；和尖峰脉冲幅值较大的低弹噪声。</p>
+<ul>
+<li>电源纹波：是由开关电源的开关特性和功率电感输出电容充放电共同作用的结果，只要纹波电压幅值不大，基本不会对系统产生影响。如上图纹波电压峰峰值在20mv左右，相对较小属于正常范围。调节功率电感值和输出电容值以及开关频率均可以优化纹波电压。</li>
+<li>地弹噪声：由于脉冲时间短频率高而且幅值较大，其高频分量通过电源传导到射频部分很容易对射频造成干扰，造成灵敏度恶化。所以地弹噪声是我们要消除的最大敌人。地弹噪声产生的原因是由于DCDC开关电源在工作时上管和下管分别交替打开而造成的电流环路变化而造成的磁通量变换，从而就会在电流环路上产生感应电动势也就是尖峰电压如下图，所以观察上图波形，可以看到地弹噪声都是出现在上下管切换的时刻。所以地<strong>弹噪声想要通过调节电容和电感值去优化噪声是不可达到的</strong>。</li>
+</ul>
+<p><img alt="img" src="../image/%E8%BE%93%E5%85%A5%E8%BE%93%E5%87%BA%E7%94%B5%E5%AE%B9%E4%B8%8EDCDC%E6%9E%84%E6%88%90%E7%9A%84%E7%94%B5%E6%B5%81%E5%9B%9E%E8%B7%AF.png" /></p>
+<p>输入电容和输出电容与DCDC芯片共同构成电流回路，也就是两者回路面积越大，产生的磁通量变化越大，也就是产生地弹噪声越大。因此想要尽可能的最小化噪声，就要在输出电容和输入电容的办法上做文章。</p>
+<p>​    <strong>DCDC电源布局示例：</strong></p>
+<p><img alt="img" src="../image/DCDC%E7%94%B5%E6%BA%90%E5%B8%83%E5%B1%80.png" /></p>
+<p>上图输入电容和输出电容直接放置在输入输出管脚的近端，同时电容地管脚直接就近连接到芯片的地管脚，从而整个输入输出电流环路面积最小。</p>
+<p>DCDC布局建议：</p>
+<ol>
+<li>优先布局输入输出电容，首先将输入输出电容靠近芯片放置，再考虑其他部分的布局。</li>
+<li>输入输出电容的地管脚和DCDC芯片地管脚直接的回路连接，要尽量在表层连接，最好有一定宽度的覆铜。不建议通过过孔通过其他层连接，效果较差。</li>
+<li>芯片SW管脚与电感连接的走线尽量短，以减小对外的辐射。</li>
+<li>其他的一些通用的设计规则不再赘述。</li>
+</ol>
+<p>总之，由于地弹噪声一旦发生，在已经成型的PCB上就很难通过常规的硬件整改来定位问题和改善。因此在设计的时候就要特别关注DCDC开关电路的布局和走线。</p>
+<h3 id="_2">三 .锂电池供电以及充电方式</h3>
+<p>通过直接用锂电池给模块供电的方式适合运用在便携式物联网的场景，锂电池供电让身边正常工作，充电进行补能。</p>
+<p>锂电池的放电特性具有较高的瞬态放电能力而且内阻较低，对于Cat.1系统是比较理想的供电方式，而且Air780EG模块的供电电压范围3.3V~4.3V是完全按照锂电池的放电特性来设计。下图是由电池直接给模块供电的参考设计。</p>
+<p><img alt="img" src="../image/%E9%94%82%E7%94%B5%E6%B1%A0%E5%8F%82%E8%80%83%E8%AE%BE%E8%AE%A1.png" /></p>
+<ul>
+<li>C49 220uF是补能电容，由于锂电池的低内阻和高放电能力，加上本身应用与便携式产品，空间尺寸优先。因此本不需要较大的电容，但是考虑到实际PCB电源走线长度以及电池连接器接触阻抗和电池引线长度等会引入额外的不确定的阻抗，因此会建议酌情加上220uf电容，建议选用低ESR的钽电容。</li>
+<li>C50 C51 C52 构成旁路电容滤波组，不同容值的电容会有不同的谐振动点，组合起来能够增加滤波的高频带宽，比单一滤波电容有低的高频阻抗。</li>
+<li>TVS1作为电源端的ESD保护器件。建议在设计时要加上，会显著降低售后不良率。参考选型：PTVSHC3D4V5BH 芯导 ；GESDBL4V5Y1 格瑞宝；</li>
+</ul>
+<p><strong>充电电路</strong>：</p>
+<p>对于锂电池的充电有两种方式：线性充电和开关充电，他们的工作原理图类似与LDO和DCDC开关电源的原理。对于500mA以下的充电电流优选线性充电的方式，成本低，电路简单，干扰较小；对于1A以上的充电电流优先选择开关充电的充电方式；在500mA~1A之前，根据产品的空间尺寸，散热情况选择合适的充电方式。</p>
+<p>下图以线性充电方式为例介绍具体参考设计：</p>
+<p><img alt="img" src="../image/%E7%BA%BF%E6%80%A7%E5%85%85%E7%94%B5%E6%96%B9%E5%BC%8F.png" /></p>
+<p><strong>设计注意事项</strong>：</p>
+<ul>
+<li>D2和C18构成输入电源端的保护网络，靠近输入端放置。若是5V USB进行充电的话C1容值不宜太大，否则容易触发电脑USB的供电短路保护。如果是直流电源供电，C18建议采用100UF以上的电解电容，电源浪涌保护。</li>
+<li>充电芯片CHRG管脚为充电指示管脚，通常为开漏输出，需要VBUS输入电源上拉，同时可以通过二极管做隔离同时连接到主控MCU GPIO管脚做充电状态判断，如果采用Air780EG做主控的open 二次开发方式，需要连接到带有中断的GPIO。</li>
+<li>充电芯片PROG管脚用于配置恒压充电下的充电电流，由R5电阻的阻值进行设置，具体参考实际的芯片规格书。建议加上Q4 NPN作为充电控制管脚，可以通过MCU或者Air780EG GPIO进行控制，注意Q4的口控制管脚要用VBUS上拉，同时分压到IO电平对应的电压，达到充电芯片默认开启状态。</li>
+<li>部分锂电池会有温度NTC管脚，用来检测电池温度，这里可以用VDD_EXT做分压，通过ADC检测电池温度，方便做电池安全检测。注意R30的值要根据具体的电池NTC电阻规格来计算，建议分压后的值落在0~1.2V的ADC有效量程之中。</li>
+</ul>
+<p><strong>充电路径管理</strong>：</p>
+<p>由于锂电池的充电特性，在频繁充放电的情况下会导致锂电池寿命下降，因此在外电长供电的应用场景下（比如4G网络摄像头，无线固话，常供电的电瓶车定位器等）建议做充电路径管理，即当外电供电时会切断电池与模块的供电连接，直接用外部电源给模块供电。（上图线性充电参考设计的TP4056就没有路径管理功能，这种情况下，不能在电池不在的情况下用充电口直接给模块供电）。</p>
+<p><img alt="img" src="../image/%E7%94%B5%E6%B1%A0%E5%85%85%E7%94%B5%E6%94%BE%E7%94%B5%E8%B7%AF%E5%BE%84.png" /></p>
+<h3 id="_3">四 .不可充电锂亚/锂锰电池供电方式</h3>
+<p>在需要超长待机（以年计算），且不可拆卸的场景（如表计类应用)。这类应用往往需要待机甚至长至10年。这时普通的可充电锂聚合物电池由于自放电率高的问题，无法适用于超长待机的场景。这时就需要用到不可充电的锂亚/锂锰电池。</p>
+<p><img alt="img" src="/air8000/luatos/hardware/design/image/%E4%B8%8D%E5%8F%AF%E5%85%85%E7%94%B5%E7%9A%84%E9%94%82%E4%BA%9A%E9%94%82%E7%8C%9B%E7%94%B5%E6%B1%A0.png" /></p>
+<ul>
+<li>锂亚硫酰氯(Li/SOCl2)电池 ：能量最高的一种电池，不可充电，比能量可达590W·h/kg和1100（瓦时每立方分米）。锂亚电池在其90%以上的容量上都能保持3.6V左右的放电电压，在功率型锂亚电池瞬时放电能力达到大于1A，放电曲线如下图。能够满足于Cat.1通信模块的供电要求。所以对于使用功率型锂亚电池只需直接给Air780EG模块供电即可，无需做升压设计。</li>
+</ul>
+<p><img alt="img" src="../image/%E9%94%82%E4%BA%9A%E7%A1%AB%E9%85%B0%E6%B0%AF%E7%94%B5%E6%B1%A0.png" />
+<img alt="img" src="../image/%E9%94%82%E4%BA%9A%E7%A1%AB%E9%85%B0%E6%B0%AF%E7%94%B5%E6%B1%A0%E6%94%BE%E7%94%B5%E7%89%B9%E6%80%A7.png" /></p>
+<ul>
+<li>锂二氧化锰电池：能量密度对比锂亚电池要小一些，但是由于其成本低的特点，被广泛应用。锂锰电池工作电压在2.5V~3.0V左右，顺时放低能力在1A左右。由于工作电压较低，因此需要外接升压电路才能给Cat.1通信模块供电。</li>
+</ul>
+<p><img alt="img" src="../image/%E9%94%82%E4%BA%9A%E7%A1%AB%E9%85%B0%E6%B0%AF%E7%94%B5%E6%B1%A0.png" />
+<img alt="img" src="../image/%E9%94%82%E4%BA%9A%E7%A1%AB%E9%85%B0%E6%B0%AF%E7%94%B5%E6%B1%A0%E6%94%BE%E7%94%B5%E7%89%B9%E6%80%A7.png" /></p>
+<ul>
+<li>升压参考方案
+  对于升压方案的选择，低静态功耗是核心，才能满足超长待机的应用要求。这里推荐TI 的 TPS610995升压芯片（固定3.6V输出版本）。TPS61099x 器件是一款具有 1µA 超低静态电流的同步升压转换器。该器件专为由碱性电池、镍氢充电电池、 锂锰电池或锂离子充电电池供电的产品而设计，能够在轻载条件下高效运行，这对延长电池使用寿命至关重要。如下是参考设计。</li>
+</ul>
+<p><img alt="img" src="../image/%E5%8D%87%E5%8E%8B%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88.png" /> </p>
+<p>注意：TPS610995要选择固定升压版本，可以省掉外部的反馈分压电阻，能够最小化反馈分压上的静态电流。</p>
+<p><img alt="img" src="../image/TPS610995.png" /> </p>
+<p>对于布局layout注意事项，同样要遵循输入输出电容的最小路径原则。参考布局如下：</p>
+<p><img alt="img" src="../image/DCDC%E5%B8%83%E5%B1%80.png" /> </p>
+<h3 id="_4">总结</h3>
+<p>文章描述的三种Cat.1模块系统常用的供电方案，其中各有优劣，需要根据具体实际场景进行选择和设计。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+<div id="luatos-comments"></div>
+
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="页脚" >
+        
+          
+          <a href="../poweron/" class="md-footer__link md-footer__link--prev" aria-label="上一页: 开机启动及外围电路">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                上一页
+              </span>
+              <div class="md-ellipsis">
+                开机启动及外围电路
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../uart/" class="md-footer__link md-footer__link--next" aria-label="下一页: 串口电路设计指导">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                下一页
+              </span>
+              <div class="md-ellipsis">
+                串口电路设计指导
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright (c) 2019-2026 openLuat & AirM2M
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+<div class="rag-search-overlay" id="rag-search-overlay" aria-hidden="true"></div>
+<div class="rag-search-panel" id="rag-search-panel" role="dialog" aria-label="搜索文档">
+  <div class="rag-search-header">
+    <svg class="rag-search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/>
+    </svg>
+    <span class="rag-search-title">搜索文档</span>
+    <div class="rag-search-close" id="rag-search-close" role="button" aria-label="关闭面板">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+      </svg>
+    </div>
+  </div><div class="rag-view active" id="rag-search-view">
+    <div class="rag-search-box">
+      <svg class="rag-search-box-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/>
+      </svg>
+      <input
+        class="rag-search-input"
+        id="rag-search-input"
+        type="text"
+        placeholder="搜索文档..."
+        autocomplete="off"
+        spellcheck="false"
+        aria-label="搜索关键词"
+      />
+    </div>
+    <div class="rag-search-status" id="rag-search-status"></div>
+    <div class="rag-search-results" id="rag-search-results"></div>
+  </div>
+</div><div class="rag-fab-group" id="rag-fab-group">
+  <div class="rag-search-fab" id="rag-search-fab" data-rag-search-trigger role="button" tabindex="0" aria-label="搜索文档">
+    <span class="rag-search-fab-ring"></span>
+    <svg class="rag-search-fab-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/>
+    </svg>
+    <span class="rag-search-fab-text">搜索</span>
+  </div>
+</div>
+
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    <script id="__config" type="application/json">{"base": "../../..", "features": ["content.code.annotate", "content.code.copy", "content.code.select", "navigation.footer", "navigation.indexes", "navigation.prune", "navigation.tabs", "navigation.tabs.sticky", "navigation.top", "navigation.tracking", "toc.follow"], "search": "../../../assets/javascripts/workers/search.07f07601.min.js", "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}}</script>
+    
+    
+
+      <script src="../../../assets/javascripts/bundle.56dfad97.min.js"></script>
+      
+    
+<script src="../../../assets/javascripts/rag-search.js?v=14" defer data-fab="0"></script>
+<script src="../../../assets/javascripts/sidebar-resize.js?v=6" defer></script>
+<script src="../../../assets/javascripts/ux.js?v=1" defer></script>
+<script src="../../../assets/javascripts/chat-enhance.js?v=2" defer></script>
+<script src="https://xc.luatos.com/static/widget.js" defer
+        data-api="https://xc.luatos.com"
+        data-site="docs"
+        data-fab="0"
+        ></script>
+<script src="https://chat.ai.luatos.com/static/chat-embed.js" defer
+        data-chat-api="https://chat.ai.luatos.com"
+        data-identity-url="https://xc.luatos.com/api/auth/chat-identity"
+        data-site="docs"
+        data-fab="0"
+        ></script>
+
+  </body>
+</html>

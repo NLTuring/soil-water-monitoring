@@ -1,0 +1,40 @@
+[
+  {
+    "file": "C:\\Users\\17922\\Documents\\PROJECT\\水土信息检测系统\\水土信息采集底板\\参考工程_2026-10-30\\屏幕_立创ST7789\\ProPrj_天空星-2.0寸屏幕扩展板_2026-01-06.epro2",
+    "source": "https://gitee.com/lcsc/fdb/raw/master/3_ext/LCKFB-st7789-2.0inch-screen/ProPrj_%E5%A4%A9%E7%A9%BA%E6%98%9F-2.0%E5%AF%B8%E5%B1%8F%E5%B9%95%E6%89%A9%E5%B1%95%E6%9D%BF_2026-01-06.epro2",
+    "bytes": 1769453,
+    "sha256": "5f508bf09df7544fce51aa88b8bb167d54a0b3f45c018e2f57920362c66d274c",
+    "entries": [
+      "IMAGE/",
+      "IMAGE/7aa8405ef3d14e7eb11335d76f5314c8.webp",
+      "IMAGE/7e84106973bd4f14ac4171dc4df9a820.webp",
+      "IMAGE/85c9833b4d540116.webp",
+      "IMAGE/d51fb54d8df44155896672cc3070886e.webp",
+      "project2.json",
+      "天空星-2.0寸屏幕扩展板.epru"
+    ]
+  },
+  {
+    "name": "天空星-2-0寸屏幕扩展板-原理图_2026-01-06.pdf",
+    "source": "https://gitee.com/lcsc/fdb/raw/master/3_ext/LCKFB-st7789-2.0inch-screen/%E5%A4%A9%E7%A9%BA%E6%98%9F-2-0%E5%AF%B8%E5%B1%8F%E5%B9%95%E6%89%A9%E5%B1%95%E6%9D%BF-%E5%8E%9F%E7%90%86%E5%9B%BE_2026-01-06.pdf",
+    "file": "C:\\Users\\17922\\Documents\\PROJECT\\水土信息检测系统\\水土信息采集底板\\参考工程_2026-10-30\\屏幕_立创ST7789\\天空星-2-0寸屏幕扩展板-原理图_2026-01-06.pdf",
+    "bytes": 914540,
+    "pages": 1,
+    "sha256": "d7b2df42d1e5e92bdb61f7a0f55304da60a71f7afecebbb0dc6213306c14d161"
+  },
+  {
+    "name": "OV5640_Camera_Board_Schematic.pdf",
+    "source": "https://files.waveshare.com/upload/1/1e/OV5640-Camera-Board-Schematic.pdf",
+    "file": "C:\\Users\\17922\\Documents\\PROJECT\\水土信息检测系统\\水土信息采集底板\\参考工程_2026-10-30\\相机_微雪OV5640_DVP参考\\OV5640_Camera_Board_Schematic.pdf",
+    "bytes": 73924,
+    "pages": 1,
+    "sha256": "ed323e47f1bd9b06c9993e13d6cdbfa8a9c4d90c42265ec8de0e04622033b504"
+  },
+  {
+    "file": "C:\\Users\\17922\\Documents\\PROJECT\\水土信息检测系统\\水土信息采集底板\\参考工程_2026-10-30\\相机_微雪OV5640_DVP参考\\OV5640_Camera_Board_A_User_Manual.pdf",
+    "source": "https://files.waveshare.com/upload/b/b8/OV5640_Camera_Board_%28A%29_User_Manual_EN.pdf",
+    "bytes": 760044,
+    "sha256": "4a7441f54ffc59269bbf903fb19fc80d048907a9488b94690637f97d04ca67a2",
+    "pages": 8
+  }
+]

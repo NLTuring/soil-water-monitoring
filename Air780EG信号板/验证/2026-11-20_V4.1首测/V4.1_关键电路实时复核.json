@@ -1,0 +1,478 @@
+{
+  "success": true,
+  "result": [
+    {
+      "ref": "SW1",
+      "pads": [
+        {
+          "pin": "1",
+          "net": "GND"
+        },
+        {
+          "pin": "2",
+          "net": "RESET"
+        }
+      ]
+    },
+    {
+      "ref": "R3",
+      "pads": [
+        {
+          "pin": "2",
+          "net": "PWRKEY"
+        },
+        {
+          "pin": "1",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "ref": "C2",
+      "pads": [
+        {
+          "pin": "1",
+          "net": "MODEM_VBAT"
+        },
+        {
+          "pin": "2",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "ref": "SW3",
+      "pads": [
+        {
+          "pin": "1",
+          "net": "USB_BOOT"
+        },
+        {
+          "pin": "2",
+          "net": "VDD_EXT"
+        }
+      ]
+    },
+    {
+      "ref": "USB1",
+      "pads": [
+        {
+          "pin": "B7",
+          "net": "D-"
+        },
+        {
+          "pin": "A6",
+          "net": "D+"
+        },
+        {
+          "pin": "A7",
+          "net": "D-"
+        },
+        {
+          "pin": "B6",
+          "net": "D+"
+        },
+        {
+          "pin": "A1",
+          "net": "GND"
+        },
+        {
+          "pin": "B12",
+          "net": "GND"
+        },
+        {
+          "pin": "A4",
+          "net": "MODEM_USB_5V"
+        },
+        {
+          "pin": "B9",
+          "net": "MODEM_USB_5V"
+        },
+        {
+          "pin": "B4",
+          "net": "MODEM_USB_5V"
+        },
+        {
+          "pin": "A9",
+          "net": "MODEM_USB_5V"
+        },
+        {
+          "pin": "B1",
+          "net": "GND"
+        },
+        {
+          "pin": "A12",
+          "net": "GND"
+        },
+        {
+          "pin": "0",
+          "net": "GND"
+        },
+        {
+          "pin": "0",
+          "net": "GND"
+        },
+        {
+          "pin": "0",
+          "net": "GND"
+        },
+        {
+          "pin": "0",
+          "net": "GND"
+        },
+        {
+          "pin": "B5",
+          "net": "$1N35931"
+        },
+        {
+          "pin": "A5",
+          "net": "$1N35933"
+        }
+      ]
+    },
+    {
+      "ref": "RF1",
+      "pads": [
+        {
+          "pin": "1",
+          "net": "LET_ANT"
+        },
+        {
+          "pin": "2",
+          "net": "GND"
+        },
+        {
+          "pin": "3",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "ref": "C9",
+      "pads": [
+        {
+          "pin": "2",
+          "net": "MODEM_VBAT"
+        },
+        {
+          "pin": "1",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "ref": "C10",
+      "pads": [
+        {
+          "pin": "2",
+          "net": "MODEM_VBAT"
+        },
+        {
+          "pin": "1",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "ref": "CN2",
+      "pads": [
+        {
+          "pin": "6",
+          "net": "MAIN_TXD"
+        },
+        {
+          "pin": "5",
+          "net": "MAIN_RXD"
+        },
+        {
+          "pin": "4",
+          "net": "GND"
+        },
+        {
+          "pin": "3",
+          "net": "GND"
+        },
+        {
+          "pin": "2",
+          "net": "BASE_5V"
+        },
+        {
+          "pin": "1",
+          "net": "BASE_5V"
+        }
+      ]
+    },
+    {
+      "ref": "D5",
+      "pads": [
+        {
+          "pin": "2",
+          "net": "$1N35942"
+        },
+        {
+          "pin": "1",
+          "net": "MODEM_PWR_IN"
+        }
+      ]
+    },
+    {
+      "ref": "D6",
+      "pads": [
+        {
+          "pin": "2",
+          "net": "BASE_5V"
+        },
+        {
+          "pin": "1",
+          "net": "MODEM_PWR_IN"
+        }
+      ]
+    },
+    {
+      "ref": "R10",
+      "pads": [
+        {
+          "pin": "2",
+          "net": "MAIN_RXD"
+        },
+        {
+          "pin": "1",
+          "net": "AIR_RXD"
+        }
+      ]
+    },
+    {
+      "ref": "R11",
+      "pads": [
+        {
+          "pin": "2",
+          "net": "MAIN_TXD"
+        },
+        {
+          "pin": "1",
+          "net": "AIR_TXD"
+        }
+      ]
+    },
+    {
+      "ref": "U5",
+      "pads": [
+        {
+          "pin": "1",
+          "net": "MODEM_PWR_IN"
+        },
+        {
+          "pin": "2",
+          "net": "GND"
+        },
+        {
+          "pin": "3",
+          "net": "$1N35947"
+        },
+        {
+          "pin": "4",
+          "net": "MODEM_PWR_IN"
+        },
+        {
+          "pin": "5",
+          "net": "$1N35950"
+        }
+      ]
+    },
+    {
+      "ref": "U6",
+      "pads": [
+        {
+          "pin": "2",
+          "net": "$1N35947"
+        },
+        {
+          "pin": "1",
+          "net": "MODEM_VBAT"
+        }
+      ]
+    },
+    {
+      "ref": "U1",
+      "pads": [
+        {
+          "pin": "15",
+          "net": "RESET"
+        },
+        {
+          "pin": "1",
+          "net": "GND"
+        },
+        {
+          "pin": "2",
+          "net": "GNSS_ANT"
+        },
+        {
+          "pin": "7",
+          "net": "PWRKEY"
+        },
+        {
+          "pin": "8",
+          "net": "GNSS_VCC"
+        },
+        {
+          "pin": "10",
+          "net": "GND"
+        },
+        {
+          "pin": "11",
+          "net": "SIM_DATA"
+        },
+        {
+          "pin": "12",
+          "net": "SIM_RST"
+        },
+        {
+          "pin": "13",
+          "net": "SIM_CLK"
+        },
+        {
+          "pin": "14",
+          "net": "SIM_VDD"
+        },
+        {
+          "pin": "16",
+          "net": "NET_LED"
+        },
+        {
+          "pin": "24",
+          "net": "VDD_EXT"
+        },
+        {
+          "pin": "27",
+          "net": "GND"
+        },
+        {
+          "pin": "34",
+          "net": "GND"
+        },
+        {
+          "pin": "35",
+          "net": "LET_ANT"
+        },
+        {
+          "pin": "36",
+          "net": "GND"
+        },
+        {
+          "pin": "37",
+          "net": "GND"
+        },
+        {
+          "pin": "40",
+          "net": "GND"
+        },
+        {
+          "pin": "41",
+          "net": "GND"
+        },
+        {
+          "pin": "42",
+          "net": "MODEM_VBAT"
+        },
+        {
+          "pin": "43",
+          "net": "MODEM_VBAT"
+        },
+        {
+          "pin": "45",
+          "net": "GND"
+        },
+        {
+          "pin": "46",
+          "net": "GND"
+        },
+        {
+          "pin": "47",
+          "net": "GND"
+        },
+        {
+          "pin": "48",
+          "net": "GND"
+        },
+        {
+          "pin": "59",
+          "net": "D+"
+        },
+        {
+          "pin": "60",
+          "net": "D-"
+        },
+        {
+          "pin": "70",
+          "net": "GND"
+        },
+        {
+          "pin": "71",
+          "net": "GND"
+        },
+        {
+          "pin": "72",
+          "net": "GND"
+        },
+        {
+          "pin": "73",
+          "net": "GND"
+        },
+        {
+          "pin": "82",
+          "net": "USB_BOOT"
+        },
+        {
+          "pin": "88",
+          "net": "GND"
+        },
+        {
+          "pin": "89",
+          "net": "GND"
+        },
+        {
+          "pin": "90",
+          "net": "GND"
+        },
+        {
+          "pin": "91",
+          "net": "GND"
+        },
+        {
+          "pin": "92",
+          "net": "GND"
+        },
+        {
+          "pin": "93",
+          "net": "GND"
+        },
+        {
+          "pin": "94",
+          "net": "GND"
+        },
+        {
+          "pin": "95",
+          "net": "GND"
+        },
+        {
+          "pin": "96",
+          "net": ""
+        },
+        {
+          "pin": "100",
+          "net": "GND"
+        },
+        {
+          "pin": "17",
+          "net": "AIR_RXD"
+        },
+        {
+          "pin": "18",
+          "net": "AIR_TXD"
+        }
+      ]
+    }
+  ],
+  "windowId": "9b4a85df-7006-474f-94e3-7a527209b5f7"
+}

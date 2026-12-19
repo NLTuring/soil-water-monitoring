@@ -1,0 +1,5 @@
+17 include directories, 50 objects OK
+Error: L6218E: Undefined symbol A3Air_Down (referred from a2_upload.o).
+Finished: 0 information, 0 warning and 1 error messages.
+
+1 failed invocations

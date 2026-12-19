@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="700" viewBox="0 0 1100 700">
+<rect width="1100" height="700" fill="#f3f6f8"/>
+<style>
+text{font-family:"Microsoft YaHei",Arial,sans-serif;fill:#213240}.title{font-size:25px;font-weight:700}.head{font-size:18px;font-weight:700}.label{font-size:14px}.small{font-size:12px}.board{fill:#2d805d;stroke:#14533b;stroke-width:2}.screen{fill:#191f25;stroke:#080b0e;stroke-width:3}.hole{fill:#e9eff2;stroke:#5e6e78;stroke-width:2}.case{fill:#dce5e9;stroke:#293f4a;stroke-width:5}.cut{fill:#f3f6f8;stroke:#415967;stroke-width:2}.call{stroke:#5d7787;stroke-width:1.5;fill:none}
+</style>
+<text x="36" y="42" class="title">三板联调设备｜外壳概念装配预览</text>
+<text x="36" y="68" class="small">按比例示意底板包络 167 × 110 mm；核心板与触控屏叠装，信号板引线连接底板。</text>
+<text x="38" y="110" class="head">俯视：接口开口、外露面与天线净空</text>
+<!-- enclosure: scale 4 px/mm, 174.8 x 117.8 -->
+<rect x="60" y="132" width="699.2" height="471.2" rx="26" class="case"/>
+<rect x="75" y="147" width="668" height="440" rx="8" fill="#bdd0d7" stroke="#647d89" stroke-width="1.5"/>
+<text x="80" y="574" class="small">底板（示意包络）</text>
+<!-- generic perimeter access openings -->
+<g class="cut"><rect x="182" y="125" width="72" height="15" rx="4"/><rect x="378" y="125" width="72" height="15" rx="4"/><rect x="580" y="125" width="72" height="15" rx="4"/><rect x="260" y="595" width="72" height="15" rx="4"/><rect x="500" y="595" width="72" height="15" rx="4"/><rect x="52" y="260" width="15" height="72" rx="4"/><rect x="52" y="450" width="15" height="72" rx="4"/><rect x="752" y="270" width="15" height="72" rx="4"/><rect x="752" y="470" width="15" height="72" rx="4"/></g>
+<!-- core board and stacked screen -->
+<rect x="319" y="231" width="205.0" height="267.8" rx="4" class="board" opacity=".78"/>
+<text x="327" y="485" class="label">F407 核心板</text>
+<rect x="331" y="225" width="179" height="279" rx="10" class="screen"/>
+<rect x="346" y="243" width="149" height="231" rx="5" fill="#14232d" stroke="#d4e0e5" stroke-width="3"/>
+<text x="346" y="220" class="label">触控屏外露</text>
+<g fill="#d5d5c7"><rect x="497" y="275" width="12" height="26" rx="3"/><rect x="497" y="323" width="12" height="26" rx="3"/><rect x="497" y="371" width="12" height="26" rx="3"/></g>
+<text x="514" y="331" class="small">按键可触达</text>
+<!-- signal board and open antenna zone -->
+<rect x="523" y="219" width="192" height="248" rx="4" class="board"/>
+<rect x="654" y="230" width="50" height="50" rx="3" fill="#f5e7b8" stroke="#b59546" stroke-width="2"/>
+<text x="534" y="452" class="label">信号板（引线连接）</text>
+<path d="M679 239v32M663 255h32M667 243l24 24M691 243l-24 24" stroke="#95752b" stroke-width="2"/>
+<text x="590" y="207" class="small">CN1 附近：GNSS 天线朝上无遮挡</text>
+<!-- camera -->
+<rect x="139" y="451" width="74" height="94" rx="7" fill="#343a3f" stroke="#10171b" stroke-width="3"/>
+<circle cx="176" cy="478" r="20" fill="#101418" stroke="#aeb9be" stroke-width="3"/>
+<text x="119" y="563" class="label">摄像头外露</text>
+<path d="M175 451L175 416L128 416" class="call"/><text x="82" y="411" class="small">壳体仅预留插装口</text>
+<!-- cable path -->
+<path d="M610 470 C610 530 680 530 680 575" stroke="#d8c99a" stroke-width="7" fill="none" stroke-dasharray="12 7"/>
+<text x="627" y="553" class="small">信号板引线通道</text>
+<!-- dimension -->
+<path d="M60 625H759M60 617V633M759 617V633" stroke="#455d69" stroke-width="1.5"/>
+<text x="365" y="649" class="label">外壳约 174.8 mm（概念尺寸）</text>
+<!-- side section -->
+<text x="808" y="110" class="head">侧视：叠层关系</text>
+<rect x="815" y="466" width="250" height="120" rx="10" class="case"/>
+<rect x="828" y="526" width="222" height="50" class="board"/>
+<text x="843" y="558" class="small" fill="#fff">底板</text>
+<rect x="896" y="489" width="108" height="7" fill="#247b59" stroke="#14533b"/>
+<rect x="899" y="475" width="102" height="12" fill="#25313a" stroke="#111"/>
+<text x="900" y="467" class="small">核心板 + 屏幕</text>
+<rect x="1016" y="504" width="42" height="7" fill="#26704e" stroke="#14533b"/>
+<text x="1011" y="495" class="small">信号板</text>
+<rect x="842" y="430" width="35" height="28" rx="5" fill="#252525"/>
+<circle cx="859" cy="429" r="9" fill="#111" stroke="#777" stroke-width="2"/>
+<text x="806" y="412" class="small">外露摄像头</text>
+<path d="M815 586H1065M815 580V593M1065 580V593" stroke="#455d69"/>
+<text x="868" y="615" class="small">外壳高度约 25 mm（待实测修正）</text>
+<rect x="805" y="645" width="275" height="34" rx="5" fill="#fff2d9" stroke="#c38b2e"/>
+<text x="817" y="667" class="small">示意模型：接口位置/高度需实物校核</text>
+</svg>

@@ -1,0 +1,115 @@
+"../../../../F407_TF_Validation/Core/Inc/tf_disk.h", line 4: Error:  #20: identifier "SD_HandleTypeDef" is undefined
+  extern SD_HandleTypeDef hsd;
+         ^
+..\..\Src\main.c: 0 warnings, 1 error
+
+"..\..\..\..\F407_Screen_Validation\Core\Src\screen_lcd.c", line 9: Error:  #20: identifier "SPI_HandleTypeDef" is undefined
+  static SPI_HandleTypeDef lcd_spi;
+         ^
+"..\..\..\..\F407_Screen_Validation\Core\Src\screen_lcd.c", line 48: Warning:  #223-D: function "HAL_SPI_Transmit" declared implicitly
+   if (HAL_SPI_Transmit(&lcd_spi,(uint8_t *)data,size,20U) != HAL_OK)
+       ^
+"..\..\..\..\F407_Screen_Validation\Core\Src\screen_lcd.c", line 104: Error:  #20: identifier "SPI_MODE_MASTER" is undefined
+   lcd_spi.Init.Mode=SPI_MODE_MASTER;
+                     ^
+"..\..\..\..\F407_Screen_Validation\Core\Src\screen_lcd.c", line 105: Error:  #20: identifier "SPI_DIRECTION_1LINE" is undefined
+   lcd_spi.Init.Direction=SPI_DIRECTION_1LINE;
+                          ^
+"..\..\..\..\F407_Screen_Validation\Core\Src\screen_lcd.c", line 106: Error:  #20: identifier "SPI_DATASIZE_8BIT" is undefined
+   lcd_spi.Init.DataSize=SPI_DATASIZE_8BIT;
+                         ^
+"..\..\..\..\F407_Screen_Validation\Core\Src\screen_lcd.c", line 107: Error:  #20: identifier "SPI_POLARITY_LOW" is undefined
+   lcd_spi.Init.CLKPolarity=SPI_POLARITY_LOW;
+                            ^
+"..\..\..\..\F407_Screen_Validation\Core\Src\screen_lcd.c", line 108: Error:  #20: identifier "SPI_PHASE_1EDGE" is undefined
+   lcd_spi.Init.CLKPhase=SPI_PHASE_1EDGE;
+                         ^
+"..\..\..\..\F407_Screen_Validation\Core\Src\screen_lcd.c", line 109: Error:  #20: identifier "SPI_NSS_SOFT" is undefined
+   lcd_spi.Init.NSS=SPI_NSS_SOFT;
+                    ^
+"..\..\..\..\F407_Screen_Validation\Core\Src\screen_lcd.c", line 110: Error:  #20: identifier "SPI_BAUDRATEPRESCALER_16" is undefined
+   lcd_spi.Init.BaudRatePrescaler=SPI_BAUDRATEPRESCALER_16;
+                                  ^
+"..\..\..\..\F407_Screen_Validation\Core\Src\screen_lcd.c", line 111: Error:  #20: identifier "SPI_FIRSTBIT_MSB" is undefined
+   lcd_spi.Init.FirstBit=SPI_FIRSTBIT_MSB;
+                         ^
+"..\..\..\..\F407_Screen_Validation\Core\Src\screen_lcd.c", line 112: Error:  #20: identifier "SPI_TIMODE_DISABLE" is undefined
+   lcd_spi.Init.TIMode=SPI_TIMODE_DISABLE;
+                       ^
+"..\..\..\..\F407_Screen_Validation\Core\Src\screen_lcd.c", line 113: Error:  #20: identifier "SPI_CRCCALCULATION_DISABLE" is undefined
+   lcd_spi.Init.CRCCalculation=SPI_CRCCALCULATION_DISABLE;
+                               ^
+"..\..\..\..\F407_Screen_Validation\Core\Src\screen_lcd.c", line 115: Warning:  #223-D: function "HAL_SPI_Init" declared implicitly
+   if (HAL_SPI_Init(&lcd_spi) != HAL_OK) { g_lcd_errors++; return; }
+       ^
+..\..\..\..\F407_Screen_Validation\Core\Src\screen_lcd.c: 2 warnings, 11 errors
+
+"../../../../F407_TF_Validation/Core/Inc/tf_disk.h", line 4: Error:  #20: identifier "SD_HandleTypeDef" is undefined
+  extern SD_HandleTypeDef hsd;
+         ^
+"..\..\..\..\F407_TF_Validation\Core\Src\tf_disk.c", line 6: Error:  #20: identifier "SD_HandleTypeDef" is undefined
+  SD_HandleTypeDef hsd;
+  ^
+"..\..\..\..\F407_TF_Validation\Core\Src\tf_disk.c", line 15: Warning:  #223-D: function "HAL_SD_GetError" declared implicitly
+    g_tf_last_hal_error = HAL_SD_GetError(&hsd); g_tf_io_errors++;
+                          ^
+"..\..\..\..\F407_TF_Validation\Core\Src\tf_disk.c", line 22: Error:  #20: identifier "HAL_SD_CardStateTypeDef" is undefined
+      HAL_SD_CardStateTypeDef state = HAL_SD_GetCardState(&hsd);
+      ^
+"..\..\..\..\F407_TF_Validation\Core\Src\tf_disk.c", line 22: Warning:  #223-D: function "HAL_SD_GetCardState" declared implicitly
+      HAL_SD_CardStateTypeDef state = HAL_SD_GetCardState(&hsd);
+                                      ^
+"..\..\..\..\F407_TF_Validation\Core\Src\tf_disk.c", line 23: Error:  #20: identifier "HAL_SD_CARD_TRANSFER" is undefined
+      if (state == HAL_SD_CARD_TRANSFER) return 1U;
+                   ^
+"..\..\..\..\F407_TF_Validation\Core\Src\tf_disk.c", line 24: Error:  #20: identifier "HAL_SD_CARD_ERROR" is undefined
+      if (state == HAL_SD_CARD_ERROR || (HAL_GetTick() - start >= TF_READY_TIMEOUT_MS)) return Fail();
+                   ^
+"..\..\..\..\F407_TF_Validation\Core\Src\tf_disk.c", line 28: Error:  #20: identifier "SD_HandleTypeDef" is undefined
+  void HAL_SD_MspInit(SD_HandleTypeDef *handle)
+                      ^
+"..\..\..\..\F407_TF_Validation\Core\Src\tf_disk.c", line 41: Error:  #20: identifier "SD_HandleTypeDef" is undefined
+  void HAL_SD_MspDeInit(SD_HandleTypeDef *handle)
+                        ^
+"..\..\..\..\F407_TF_Validation\Core\Src\tf_disk.c", line 50: Error:  #20: identifier "HAL_SD_CardInfoTypeDef" is undefined
+    HAL_SD_CardInfoTypeDef info;
+    ^
+"..\..\..\..\F407_TF_Validation\Core\Src\tf_disk.c", line 52: Warning:  #223-D: function "HAL_SD_DeInit" declared implicitly
+    if (hsd.Instance == 
+DIO) (void)HAL_SD_DeInit(&hsd);
+                                    ^
+"..\..\..\..\F407_TF_Validation\Core\Src\tf_disk.c", line 54: Error:  #20: identifier "SDIO_CLOCK_EDGE_RISING" is undefined
+    hsd.Init.ClockEdge = SDIO_CLOCK_EDGE_RISING;
+                         ^
+"..\..\..\..\F407_TF_Validation\Core\Src\tf_disk.c", line 55: Error:  #20: identifier "SDIO_CLOCK_BYPASS_DISABLE" is undefined
+    hsd.Init.ClockBypass = SDIO_CLOCK_BYPASS_DISABLE;
+                           ^
+"..\..\..\..\F407_TF_Validation\Core\Src\tf_disk.c", line 56: Error:  #20: identifier "SDIO_CLOCK_POWER_SAVE_DISABLE" is undefined
+    hsd.Init.ClockPowerSave = SDIO_CLOCK_POWER_SAVE_DISABLE;
+                              ^
+"..\..\..\..\F407_TF_Validation\Core\Src\tf_disk.c", line 57: Error:  #20: identifier "SDIO_BUS_WIDE_1B" is undefined
+    hsd.Init.BusWide = SDIO_BUS_WIDE_1B;           /* Identification is always 1-bit. */
+                       ^
+"..\..\..\..\F407_TF_Validation\Core\Src\tf_disk.c", line 60: Error:  #20: identifier "SDIO_HARDWARE_FLOW_CONTROL_DISABLE" is undefined
+    hsd.Init.HardwareFlowControl = SDIO_HARDWARE_FLOW_CONTROL_DISABLE;
+                                   ^
+"..\..\..\..\F407_TF_Validation\Core\Src\tf_disk.c", line 62: Warning:  #223-D: function "HAL_SD_Init" declared implicitly
+    if (HAL_SD_Init(&hsd) != HAL_OK) return Fail();
+        ^
+"..\..\..\..\F407_TF_Validation\Core\Src\tf_disk.c", line 63: Warning:  #223-D: function "HAL_SD_GetCardInfo" declared implicitly
+    if (HAL_SD_GetCardInfo(&hsd, &info) != HAL_OK || info.LogBlockSize != 512U || info.LogBlockNbr == 0U) return Fail();
+        ^
+"..\..\..\..\F407_TF_Validation\Core\Src\tf_disk.c", line 67: Warning:  #223-D: function "HAL_SD_ConfigWideBusOperation" declared implicitly
+      if (HAL_SD_ConfigWideBusOperation(&hsd, SDIO_BUS_WIDE_4B) != HAL_OK) return Fail();
+          ^
+"..\..\..\..\F407_TF_Validation\Core\Src\tf_disk.c", line 67: Error:  #20: identifier "SDIO_BUS_WIDE_4B" is undefined
+      if (HAL_SD_ConfigWideBusOperation(&hsd, SDIO_BUS_WIDE_4B) != HAL_OK) return Fail();
+                                              ^
+"..\..\..\..\F407_TF_Validation\Core\Src\tf_disk.c", line 90: Warning:  #223-D: function "HAL_SD_ReadBlocks" declared implicitly
+      if (HAL_SD_ReadBlocks(&hsd, (uint8_t *)bounce, sector + done, n, TF_IO_TIMEOUT_MS) != HAL_OK) { (void)Fail(); return RES_ERROR; }
+          ^
+"..\..\..\..\F407_TF_Validation\Core\Src\tf_disk.c", line 106: Warning:  #223-D: function "HAL_SD_WriteBlocks" declared implicitly
+      if (HAL_SD_WriteBlocks(&hsd, (uint8_t *)bounce, sector + done, n, TF_IO_TIMEOUT_MS) != HAL_OK) { (void)Fail(); return RES_ERROR; }
+          ^
+..\..\..\..\F407_TF_Validation\Core\Src\tf_disk.c: 8 warnings, 14 errors
+

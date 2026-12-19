@@ -1,0 +1,2312 @@
+« 
+[SCREEN S1] C53184555 ST7789V2 + FT6336 + AP3216C + 3 KEYS
+[WIRING] FPC1->FPC2 18P opposite-contact; 3V3 only; CH340 RX=PB6 TX=PB7 GND; camera disconnected
+[TOUCH] addr=0x38 chip=0x64 fw=0x13 expected_id=1
+[LIGHT] addr=0x1E mode=0x03 readback OK; ALS+PS+IR raw counts. No chip-ID register.
+[STATUS] ms=895 mode=0 BL=0 LCD_tx_ready=1 SPI_errors=0 FT_present=1 AP_present=1
+[BUS] SCL=1 SDA=1 TP_INT=1 touch_err=0 light_err=0 UART_err=0 rx_drop=0 target_mask=00 range_err=0
+
+[HELP] a/b=auto BL/colors/pattern, c=colors, g=hold pattern, d=dashboard, t=touch targets
+[HELP] k=key counters, l=light dashboard, s=status, i=I2C scan/reinit, h=help
+[HELP] 0/1/2/3/4=BL 0/25/50/75/100%; R/G/B/W/N=hold red/green/blue/white/black
+[HELP] r=shared LCD+touch reset/reinit; commands are CASE SENSITIVE
+[NOTE] LCD is write-only: visible image must be checked by you; no automatic LCD PASS.
+[TEST] BACKLIGHT: observe OFF,25,50,75,100,OFF,100%
+[BL] brightness=0% PD12 active LOW, PWM=1kHz
+[LIVE] ms=1240 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[BL] brightness=25% PD12 active LOW, PWM=1kHz
+[LIVE] ms=2244 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[BL] brightness=50% PD12 active LOW, PWM=1kHz
+[LIVE] ms=3248 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[BL] brightness=75% PD12 active LOW, PWM=1kHz
+[LIVE] ms=4252 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[BL] brightness=100% PD12 active LOW, PWM=1kHz
+[LIVE] ms=5257 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[BL] brightness=0% PD12 active LOW, PWM=1kHz
+[LIVE] ms=6261 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=515 IR=11 PS=35 IRbad=0 PSbad=0
+[BL] brightness=100% PD12 active LOW, PWM=1kHz
+[LIVE] ms=7265 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[BL] brightness=100% PD12 active LOW, PWM=1kHz
+[TEST] PURE COLORS: RED GREEN BLUE WHITE BLACK
+[LIVE] ms=8274 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[COLOR] RED (visual confirmation required)
+[LIVE] ms=9276 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[COLOR] GREEN (visual confirmation required)
+[LIVE] ms=10438 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=11438 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[COLOR] BLUE (visual confirmation required)
+[LIVE] ms=12439 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=13439 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[COLOR] WHITE (visual confirmation required)
+[LIVE] ms=14440 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=15440 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[COLOR] BLACK (visual confirmation required)
+[LIVE] ms=16440 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=17440 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[TEST] GEOMETRY: border/corners/text; dashboard next
+[LIVE] ms=18441 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=19442 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=20443 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=21443 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=22444 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=23445 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=24446 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=25447 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=26448 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=27449 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=28450 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=29451 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=30452 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=31453 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=32454 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=33455 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=34456 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=35457 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=36458 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=37459 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=38460 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=39461 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=40462 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=41463 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=42464 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=43465 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=44466 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=45467 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=46468 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=47469 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=48470 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=49471 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=50472 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=51473 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=52474 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=53475 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=54476 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=55477 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=56478 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=57479 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=58480 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=59481 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=60482 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=61483 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+» 0
+« [BL] brightness=0% PD12 active LOW, PWM=1kHz
+[LIVE] ms=62484 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=63485 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=64485 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=65485 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=66486 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=67486 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+» 1
+« [BL] brightness=25% PD12 active LOW, PWM=1kHz
+[LIVE] ms=68486 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=69486 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=70487 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=71487 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=72487 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=73487 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=74488 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=75488 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=76488 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=77488 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=78489 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=79489 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+» 3
+« [BL] brightness=75% PD12 active LOW, PWM=1kHz
+[LIVE] ms=80490 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=81490 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=82491 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=83492 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+» 4
+« [BL] brightness=100% PD12 active LOW, PWM=1kHz
+[LIVE] ms=84493 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=85493 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=86493 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=87494 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=88495 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=89495 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=90495 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=91496 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=92497 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=93497 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=94497 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=95498 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+» c
+« [BL] brightness=100% PD12 active LOW, PWM=1kHz
+[TEST] PURE COLORS: RED GREEN BLUE WHITE BLACK
+[COLOR] RED (visual confirmation required)
+[LIVE] ms=96698 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=97698 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[COLOR] GREEN (visual confirmation required)
+[LIVE] ms=98698 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=99698 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[COLOR] BLUE (visual confirmation required)
+[LIVE] ms=100699 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=101699 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[COLOR] WHITE (visual confirmation required)
+[LIVE] ms=102700 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=103700 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[COLOR] BLACK (visual confirmation required)
+[LIVE] ms=104701 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=105701 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[TEST] GEOMETRY: border/corners/text; dashboard next
+[LIVE] ms=106701 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=107702 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=109016 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=110017 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=111018 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=112019 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=113020 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=114021 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=115022 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=116023 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=117024 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=118025 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+» g
+« [BL] brightness=100% PD12 active LOW, PWM=1kHz
+[LIVE] ms=119025 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=120025 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=121025 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=122026 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=123026 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=124027 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[KEY1] PRESS  press=1 release=0 long=0 raw=1
+[KEY1] RELEASE  press=1 release=1 long=0 raw=0
+[LIVE] ms=125028 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=126029 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[KEY2] PRESS  press=1 release=0 long=0 raw=1
+[KEY2] RELEASE  press=1 release=1 long=0 raw=0
+[LIVE] ms=127029 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[KEY3] PRESS  press=1 release=0 long=0 raw=1
+[KEY3] RELEASE  press=1 release=1 long=0 raw=0
+[LIVE] ms=128030 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=129031 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=130031 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=131032 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=132033 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=133034 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=134034 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=135034 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=136035 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=137036 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=138037 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=139037 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=140038 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=141039 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=142039 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=143039 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=144040 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=145041 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=146041 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=147041 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=148042 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=149043 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=150044 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=151044 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=152045 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=153046 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=154046 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=155046 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+» d
+« [LIVE] ms=156046 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=157047 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=158048 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=159049 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=160050 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=161051 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=162052 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=163053 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=164054 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=165055 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=166056 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=167057 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=168058 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=169059 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=170060 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=171061 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=172062 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=173063 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=174064 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=175065 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=176066 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=177067 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=178068 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=179069 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=180070 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=181071 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+» t
+
+« [BL] brightness=100% PD12 active LOW, PWM=1kHz
+[LIVE] ms=182071 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=183072 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=184073 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[TOUCH] count=1 p1=0,30 p2=0,0 target_mask=01 (all=1F)
+[TOUCH] count=0 p1=0,0 p2=0,0 target_mask=01 (all=1F)
+[LIVE] ms=185074 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[TOUCH] count=1 p1=0,9 p2=0,0 target_mask=01 (all=1F)
+[TOUCH] count=0 p1=0,0 p2=0,0 target_mask=01 (all=1F)
+[LIVE] ms=186075 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[TOUCH] count=1 p1=12,319 p2=0,0 target_mask=09 (all=1F)
+[TOUCH] count=0 p1=0,0 p2=0,0 target_mask=09 (all=1F)
+[TOUCH] count=1 p1=7,290 p2=0,0 target_mask=09 (all=1F)
+[TOUCH] count=0 p1=0,0 p2=0,0 target_mask=09 (all=1F)
+[LIVE] ms=187076 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[TOUCH] count=1 p1=239,299 p2=0,0 target_mask=19 (all=1F)
+[TOUCH] count=0 p1=0,0 p2=0,0 target_mask=19 (all=1F)
+[LIVE] ms=188077 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[TOUCH] count=1 p1=238,289 p2=0,0 target_mask=19 (all=1F)
+[TOUCH] count=0 p1=0,0 p2=0,0 target_mask=19 (all=1F)
+[LIVE] ms=189078 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[TOUCH] count=1 p1=236,34 p2=0,0 target_mask=1B (all=1F)
+[TOUCH] count=0 p1=0,0 p2=0,0 target_mask=1B (all=1F)
+[TOUCH] count=1 p1=226,0 p2=0,0 target_mask=1B (all=1F)
+[TOUCH] count=0 p1=0,0 p2=0,0 target_mask=1B (all=1F)
+[LIVE] ms=190079 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[TOUCH] count=1 p1=224,3 p2=0,0 target_mask=1B (all=1F)
+[TOUCH] count=0 p1=0,0 p2=0,0 target_mask=1B (all=1F)
+[TOUCH] count=1 p1=231,92 p2=0,0 target_mask=1B (all=1F)
+[TOUCH] count=0 p1=0,0 p2=0,0 target_mask=1B (all=1F)
+[LIVE] ms=191080 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[TOUCH] count=1 p1=198,147 p2=0,0 target_mask=1B (all=1F)
+[TOUCH] count=0 p1=0,0 p2=0,0 target_mask=1B (all=1F)
+[TOUCH] count=1 p1=114,199 p2=0,0 target_mask=1B (all=1F)
+[TOUCH] count=0 p1=0,0 p2=0,0 target_mask=1B (all=1F)
+[LIVE] ms=192081 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[TOUCH] count=1 p1=125,157 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=0 p1=0,0 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=125,157 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=0 p1=0,0 p2=0,0 target_mask=1F (all=1F)
+[LIVE] ms=193082 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=194083 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=195084 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=196085 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=197086 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=198087 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[TOUCH] count=1 p1=99,169 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=150,184 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=201,192 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=205,129 p2=0,0 target_mask=1F (all=1F)
+[LIVE] ms=199088 touch_ok=1 n=1 x=189 y=113 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[TOUCH] count=1 p1=178,108 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=140,184 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=122,242 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=73,215 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=77,168 p2=0,0 target_mask=1F (all=1F)
+[LIVE] ms=200088 touch_ok=1 n=1 x=85 y=165 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[TOUCH] count=1 p1=80,210 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=44,236 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=70,124 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=105,82 p2=0,0 target_mask=1F (all=1F)
+[LIVE] ms=201089 touch_ok=1 n=1 x=65 y=144 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[TOUCH] count=1 p1=51,179 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=44,242 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=82,186 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=148,88 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=123,159 p2=0,0 target_mask=1F (all=1F)
+[LIVE] ms=202089 touch_ok=1 n=1 x=119 y=190 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[TOUCH] count=1 p1=132,259 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=200,233 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=183,252 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=141,199 p2=0,0 target_mask=1F (all=1F)
+[LIVE] ms=203090 touch_ok=1 n=1 x=190 y=178 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[TOUCH] count=1 p1=199,189 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=179,256 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=127,264 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=90,266 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=0 p1=0,0 p2=0,0 target_mask=1F (all=1F)
+[LIVE] ms=204090 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[TOUCH] count=1 p1=42,286 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=77,286 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=124,286 p2=0,0 target_mask=1F (all=1F)
+[LIVE] ms=205090 touch_ok=1 n=1 x=139 y=286 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[TOUCH] count=1 p1=148,286 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=167,286 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=183,286 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=204,281 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=219,270 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=0 p1=0,0 p2=0,0 target_mask=1F (all=1F)
+[LIVE] ms=206091 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[TOUCH] count=1 p1=79,319 p2=0,0 target_mask=1F (all=1F)
+[LIVE] ms=207091 touch_ok=1 n=1 x=79 y=319 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[TOUCH] count=1 p1=79,286 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=79,173 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=102,106 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=137,70 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=153,83 p2=0,0 target_mask=1F (all=1F)
+[LIVE] ms=208091 touch_ok=1 n=1 x=153 y=87 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[TOUCH] count=1 p1=130,117 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=67,133 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=36,165 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=33,205 p2=0,0 target_mask=1F (all=1F)
+[LIVE] ms=209092 touch_ok=1 n=1 x=71 y=209 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[TOUCH] count=1 p1=102,197 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=1 p1=191,158 p2=0,0 target_mask=1F (all=1F)
+[TOUCH] count=0 p1=0,0 p2=0,0 target_mask=1F (all=1F)
+[LIVE] ms=210092 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=211093 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=212094 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=213094 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=214094 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=215094 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=216094 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=217096 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=218098 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=219100 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=220102 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=221104 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=222106 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=223108 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=224110 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=225112 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=226114 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=227116 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=228118 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=229120 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=230122 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=231124 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=232126 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=233128 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=234130 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=235132 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=236134 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=237136 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=238138 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=239140 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=240142 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=241144 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=242146 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=243148 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=244150 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=245152 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=246154 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=247156 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=248158 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=768 IR=12 PS=48 IRbad=0 PSbad=0
+[LIVE] ms=249160 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=250162 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=251164 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=252166 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=253168 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=254170 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=255172 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=256174 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=257176 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=258178 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=259180 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+» d
+
+« [LIVE] ms=260194 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=515 IR=11 PS=35 IRbad=0 PSbad=0
+[LIVE] ms=261195 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=262196 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=263197 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=264198 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=265199 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=266200 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=267201 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=268202 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=269203 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=270204 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=271205 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[KEY1] PRESS  press=2 release=1 long=0 raw=1
+[KEY1] RELEASE  press=2 release=2 long=0 raw=0
+[LIVE] ms=272206 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[KEY1] PRESS  press=3 release=2 long=0 raw=1
+[LIVE] ms=273207 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[KEY1] LONG  press=3 release=2 long=1 raw=1
+[KEY1] RELEASE  press=3 release=3 long=1 raw=0
+[LIVE] ms=274208 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[KEY1] PRESS  press=4 release=3 long=1 raw=1
+[LIVE] ms=275209 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[KEY1] RELEASE  press=4 release=4 long=1 raw=0
+[LIVE] ms=276210 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[KEY1] PRESS  press=5 release=4 long=1 raw=1
+[LIVE] ms=277211 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[KEY1] RELEASE  press=5 release=5 long=1 raw=0
+[LIVE] ms=278212 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=279213 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=280214 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[KEY1] PRESS  press=6 release=5 long=1 raw=1
+[KEY1] RELEASE  press=6 release=6 long=1 raw=0
+[LIVE] ms=281215 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[KEY1] PRESS  press=7 release=6 long=1 raw=1
+[LIVE] ms=282216 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[KEY1] LONG  press=7 release=6 long=2 raw=1
+[KEY1] RELEASE  press=7 release=7 long=2 raw=0
+[LIVE] ms=283216 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[KEY1] PRESS  press=8 release=7 long=2 raw=1
+[LIVE] ms=284217 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[KEY1] LONG  press=8 release=7 long=3 raw=1
+[KEY1] RELEASE  press=8 release=8 long=3 raw=0
+[LIVE] ms=285217 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=286217 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=287217 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[KEY2] PRESS  press=2 release=1 long=0 raw=1
+[KEY2] RELEASE  press=2 release=2 long=0 raw=0
+[LIVE] ms=288218 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[KEY2] PRESS  press=3 release=2 long=0 raw=1
+[LIVE] ms=289219 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[KEY2] LONG  press=3 release=2 long=1 raw=1
+[KEY2] RELEASE  press=3 release=3 long=1 raw=0
+[LIVE] ms=290219 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[KEY2] PRESS  press=4 release=3 long=1 raw=1
+[LIVE] ms=291220 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[KEY2] LONG  press=4 release=3 long=2 raw=1
+[KEY2] RELEASE  press=4 release=4 long=2 raw=0
+[LIVE] ms=292220 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[KEY2] PRESS  press=5 release=4 long=2 raw=1
+[LIVE] ms=293221 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[KEY2] LONG  press=5 release=4 long=3 raw=1
+[LIVE] ms=294221 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[KEY2] RELEASE  press=5 release=5 long=3 raw=0
+[LIVE] ms=295222 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[KEY3] PRESS  press=2 release=1 long=0 raw=1
+[LIVE] ms=296223 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[KEY3] RELEASE  press=2 release=2 long=0 raw=0
+[KEY3] PRESS  press=3 release=2 long=0 raw=1
+[LIVE] ms=297224 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[KEY3] LONG  press=3 release=2 long=1 raw=1
+[LIVE] ms=298224 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[KEY3] RELEASE  press=3 release=3 long=1 raw=0
+[LIVE] ms=299225 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[KEY3] PRESS  press=4 release=3 long=1 raw=1
+[KEY3] LONG  press=4 release=3 long=2 raw=1
+[LIVE] ms=300225 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[KEY3] RELEASE  press=4 release=4 long=2 raw=0
+[LIVE] ms=301226 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=302227 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=303228 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=304229 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=305230 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=306231 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=307232 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=308233 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=309234 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=310235 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=311236 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=312237 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=313238 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=314239 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=315240 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=316241 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=317242 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=318243 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=319244 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=320245 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=321246 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=322247 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=323248 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=324249 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=325250 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=326251 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=327252 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=328253 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=329254 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=330255 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=331256 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=332257 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=333258 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=334259 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=335260 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=336261 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=337262 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=338263 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=339264 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=515 IR=11 PS=35 IRbad=0 PSbad=0
+[LIVE] ms=340265 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=341266 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=342267 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=343268 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=344269 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=345270 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=346271 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=347272 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=348273 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=349274 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=350275 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=351276 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=352277 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=353278 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=354279 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=355280 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=356281 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=357282 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=358283 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=359284 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=360285 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=361286 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=362287 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=363288 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=364289 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=365290 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=366291 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=367292 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=368293 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=369294 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=370295 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=768 IR=12 PS=48 IRbad=0 PSbad=0
+[LIVE] ms=371296 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=372297 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=373298 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=374299 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=375300 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=376301 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=377302 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=515 IR=11 PS=35 IRbad=0 PSbad=0
+[LIVE] ms=378303 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=379304 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=380305 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=381306 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=382307 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=383308 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=384309 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=385310 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=386311 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=387312 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=768 IR=12 PS=48 IRbad=0 PSbad=0
+[LIVE] ms=388313 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=389314 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=390315 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=391316 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=392317 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=393318 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=394319 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=395320 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=396321 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=397322 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=398323 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=399324 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=400325 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=401326 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=768 IR=12 PS=48 IRbad=0 PSbad=0
+[LIVE] ms=402327 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=403328 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=404329 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=405330 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=406331 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=407332 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=408333 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=409334 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=769 IR=13 PS=49 IRbad=0 PSbad=0
+[LIVE] ms=410335 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=411336 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=412337 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=413338 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=414339 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=415340 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=416341 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=417342 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=418343 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=419344 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=420345 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=421346 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=422347 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=423348 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=424349 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=425350 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=426351 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=427352 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=428353 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=429354 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=430355 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=431356 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=432357 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=433358 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=434359 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=435360 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=436361 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=437362 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=438363 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=439364 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=440365 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=441366 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=442367 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=443368 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=444369 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=445370 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=446371 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=447372 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=448373 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=449374 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=450375 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=451376 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=452377 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=453378 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=454379 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=455380 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=768 IR=12 PS=48 IRbad=0 PSbad=0
+[LIVE] ms=456381 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=457382 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=458383 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=459384 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=460385 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=515 IR=11 PS=35 IRbad=0 PSbad=0
+[LIVE] ms=461386 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=462387 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=515 IR=11 PS=35 IRbad=0 PSbad=0
+[LIVE] ms=463388 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=464389 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=768 IR=12 PS=48 IRbad=0 PSbad=0
+[LIVE] ms=465390 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=768 IR=12 PS=48 IRbad=0 PSbad=0
+[LIVE] ms=466391 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=467392 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=468393 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=469394 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=470395 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=515 IR=11 PS=35 IRbad=0 PSbad=0
+[LIVE] ms=471396 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=472397 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=473398 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=474399 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=515 IR=11 PS=35 IRbad=0 PSbad=0
+[LIVE] ms=475400 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=515 IR=11 PS=35 IRbad=0 PSbad=0
+[LIVE] ms=476401 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=515 IR=11 PS=35 IRbad=0 PSbad=0
+[LIVE] ms=477402 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=478403 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=768 IR=12 PS=48 IRbad=0 PSbad=0
+[LIVE] ms=479404 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=480405 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=481406 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=482407 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=483408 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=768 IR=12 PS=48 IRbad=0 PSbad=0
+[LIVE] ms=484409 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=485410 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=486411 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=515 IR=11 PS=35 IRbad=0 PSbad=0
+[LIVE] ms=487412 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=515 IR=11 PS=35 IRbad=0 PSbad=0
+[LIVE] ms=488413 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=489414 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=490415 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=491416 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=492417 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=493418 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=494419 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=495420 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=496421 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=497422 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=498423 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=499424 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=500425 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=501426 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=502427 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=503428 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=504429 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=505430 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=506431 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=507432 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=508433 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=509434 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=510435 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=511436 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=512437 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=513438 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=514439 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=515440 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=516441 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=517442 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=518443 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=519444 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=520445 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=521446 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=522447 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=523448 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=524449 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=515 IR=11 PS=35 IRbad=0 PSbad=0
+[LIVE] ms=525450 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=526451 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=527452 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=528453 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=529454 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=530455 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=769 IR=13 PS=49 IRbad=0 PSbad=0
+[LIVE] ms=531456 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=532457 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=533458 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=534459 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=535460 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=536461 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=537462 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=538463 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=539464 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=540465 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=541466 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=542467 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=543468 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=544469 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=545494 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=546499 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=547502 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=548509 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=549511 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=550516 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=551523 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=552534 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=553539 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=554544 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=555551 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=556562 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=557567 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=558572 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=559579 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=560590 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=561595 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=562600 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=563607 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=564618 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=565623 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=566628 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=567635 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=568646 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=569651 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=570656 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=571663 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=572674 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=573679 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=574684 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=575691 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=576702 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=577707 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=578712 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=579719 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=580730 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=581735 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=582740 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=583747 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=584758 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=585763 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=586768 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=587775 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=588786 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=589791 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=590796 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=591803 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=592814 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=593819 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=594824 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=595831 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=596842 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=597847 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=598852 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=599859 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=600870 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=601875 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=602880 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=603887 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=604898 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=605903 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=606908 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=607915 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=608926 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=609931 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=610936 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=611943 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=612954 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=613959 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=614964 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=615971 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=616982 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=617987 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=618992 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=619999 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=621010 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=622015 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=623020 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=624027 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=625038 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=626043 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=627048 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=628055 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=629066 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=630071 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=631076 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=632083 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=633094 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=634099 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=635104 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=636111 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=637122 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=638127 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=639132 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=640139 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=641150 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=642155 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=643160 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=644167 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=645178 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=646183 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=647188 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=648195 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=649206 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=650211 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=651216 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=652223 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=653234 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=654239 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=655244 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=656251 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=657262 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=658267 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=659272 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=660279 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=661290 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=662295 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=663300 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=664307 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=665318 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=666323 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=667328 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=668335 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=669346 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=670351 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=671356 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=672363 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=673374 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=674379 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=675384 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=676391 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=677402 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=678407 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=679412 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=680419 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=681430 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=682435 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=683440 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=684447 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=685458 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=686463 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=687468 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=688475 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=689486 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=690491 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=691496 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=692503 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=693514 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=694519 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=695524 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=696531 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=697542 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=698547 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=699552 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=700559 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=701570 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=702575 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=703580 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=704587 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=705598 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=706603 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=707608 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=708615 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=709626 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=710631 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=711636 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=712643 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=713654 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=714659 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=715664 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=716671 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=717682 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=718687 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=719692 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=720699 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=721710 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=722715 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=723720 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=724727 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=725738 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=726743 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=727748 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=728755 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=729766 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=730771 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=731776 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=732783 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=733794 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=734799 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=735804 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=736811 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=737822 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=738827 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=739832 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=740839 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=741850 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=742855 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=743860 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=744867 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=745878 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=746883 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=747888 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=748895 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=749906 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=750911 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=751916 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=752923 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=753934 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=754939 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=755944 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=756951 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=757962 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=758967 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=759972 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=760979 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=761990 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=762995 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=764000 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=765007 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=766018 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=767023 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=768028 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=769035 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=770046 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=771051 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=772056 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=773063 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=774074 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=775079 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=776084 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=777091 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=778102 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=779107 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=780112 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=781119 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=782130 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=783135 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=784140 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=785147 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=786158 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=787163 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=788168 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=789175 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=790186 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=791191 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=792196 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=793203 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=794214 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=795219 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=796224 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=797231 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=798242 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=799247 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=800252 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=801259 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=802270 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=803275 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=804280 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=805287 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=806298 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=807303 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=808308 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=809315 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=810326 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=811331 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=812336 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=813343 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=814354 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=815359 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=816364 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=817371 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=818382 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=819387 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=820392 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=821399 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=822410 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=823415 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=824420 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=825427 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=826438 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=827443 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=828448 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=829455 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=830466 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=831471 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=832476 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=833483 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=834494 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=835499 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=836504 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=837511 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=838522 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=839527 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=840532 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=841539 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=842550 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=843555 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=844560 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=845567 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=846578 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=847583 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=848588 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=849595 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=850606 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=851611 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=852616 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=853623 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=854634 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=855639 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=856644 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=857651 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=858662 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=859667 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=860672 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=861679 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=862690 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=863695 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=864700 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=865707 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=866718 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=867723 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=868728 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=869735 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=870746 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=871751 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=872756 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=873763 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=874774 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=875779 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=876784 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=877791 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=878802 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=879807 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=880812 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=881819 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=882830 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=883835 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=884840 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=885847 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=886858 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=887863 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=888868 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=889875 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=890886 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=891891 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=892896 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=893903 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=894914 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=895919 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=896924 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=897931 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=898942 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=899947 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=900952 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=901959 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=902970 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=903975 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=904980 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=905987 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=906998 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=908003 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=909008 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=910015 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=911026 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=912031 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=913036 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=914043 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=915054 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=916059 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=917064 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=918071 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=919082 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=920087 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=921092 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=922099 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=923110 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=924115 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=925120 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=926127 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=927138 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=928143 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=929148 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=930155 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=931166 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=932171 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=933176 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=934183 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=935194 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=936199 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=937204 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=938211 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=939222 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=940227 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=941232 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=942239 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=943250 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=944255 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=945260 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=946267 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=947278 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=948283 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=949288 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=950295 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=951306 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=952311 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=953316 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=954323 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=955334 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=956339 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=957344 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=958351 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=959362 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=960367 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=961372 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=962379 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=963390 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=964395 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=965400 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=966407 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=967418 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=968423 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=969428 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=970435 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=971446 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=972451 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=973456 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=974463 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=975474 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=976479 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=977484 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=978491 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=979502 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=980507 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=981512 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=982519 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=983530 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=984535 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=985540 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=986547 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=987558 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=988563 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=989568 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=990575 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=991586 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=992591 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=993596 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=994603 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=995614 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=996619 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=997624 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=998631 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=999642 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1000647 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1001652 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1002659 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1003670 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1004675 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1005680 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1006687 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1007698 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1008703 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1009708 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1010715 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1011726 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1012731 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1013736 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1014743 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1015754 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1016759 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1017764 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1018771 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1019782 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1020787 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1021792 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1022799 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1023810 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1024815 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1025820 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1026827 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1027838 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1028843 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1029848 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1030855 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1031866 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1032871 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1033876 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1034883 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1035894 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1036899 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1037904 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1038911 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1039922 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1040927 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1041932 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1042939 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1043950 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1044955 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1045960 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1046967 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1047978 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1048983 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1049988 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1050995 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1052006 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1053011 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1054016 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1055023 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1056034 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1057039 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1058044 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1059051 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+» R
+
+« [LIVE] ms=1060062 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[BL] brightness=100% PD12 active LOW, PWM=1kHz
+[LIVE] ms=1061076 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1062087 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1063100 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1064111 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1065122 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1066133 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+» G
+
+
+« [BL] brightness=100% PD12 active LOW, PWM=1kHz
+[LIVE] ms=1067181 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1068192 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1069203 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1070214 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1071225 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+» B
+
+
+« [BL] brightness=100% PD12 active LOW, PWM=1kHz
+[LIVE] ms=1072243 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1073256 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1074267 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1075278 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1076289 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1077300 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1078315 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1079326 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+» W
+
+
+« [BL] brightness=100% PD12 active LOW, PWM=1kHz
+[LIVE] ms=1080344 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1081355 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1082366 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1083381 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1084392 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+» N
+
+
+« [BL] brightness=100% PD12 active LOW, PWM=1kHz
+[LIVE] ms=1085408 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1086419 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1087434 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1088445 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1089456 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1090467 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+» d
+
+
+« [LIVE] ms=1091491 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1092496 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1093503 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1094510 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1095515 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1096520 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1097527 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1098534 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1099539 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1100544 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1101551 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1102558 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1103563 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1104568 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1105575 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1106582 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1107587 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1108592 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1109599 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1110606 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1111611 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1112616 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1113623 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1114630 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1115635 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1116640 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1117647 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1118654 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1119659 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1120664 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1121671 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1122678 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1123683 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1124688 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1125695 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1126702 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1127707 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1128712 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1129719 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1130726 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1131731 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1132736 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1133743 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1134750 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1135755 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1136760 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1137767 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1138774 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1139779 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1140784 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1141791 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1142798 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1143803 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1144808 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1145815 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1146822 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1147827 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1148832 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1149839 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1150846 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1151851 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1152856 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1153863 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1154870 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1155875 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1156880 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1157887 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1158894 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1159899 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1160904 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1161911 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1162918 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1163923 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1164928 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1165935 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1166942 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1167947 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1168952 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1169959 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1170966 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1171971 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1172976 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1173983 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1174990 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1175995 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1177000 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1178007 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1179014 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1180019 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1181024 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1182031 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1183038 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1184043 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1185048 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1186055 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1187062 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1188067 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1189072 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1190079 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1191086 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1192091 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1193096 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1194103 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1195110 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1196115 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1197120 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1198127 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1199134 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1200139 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1201144 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1202151 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1203158 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1204163 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1205168 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1206175 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1207182 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1208187 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1209192 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1210199 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1211206 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1212211 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1213216 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1214223 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1215230 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1216235 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1217240 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1218247 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1219254 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1220259 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1221264 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1222271 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1223278 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1224283 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1225288 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1226295 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1227302 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1228307 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1229312 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1230319 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1231326 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1232331 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1233336 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1234343 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1235350 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1236355 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1237360 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1238367 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1239374 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1240379 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1241384 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1242391 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1243398 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1244403 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1245408 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1246415 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1247422 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1248427 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1249432 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1250439 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1251446 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1252451 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1253456 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1254463 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1255470 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1256475 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1257480 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1258487 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1259494 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1260499 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1261504 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1262511 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1263518 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1264523 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1265528 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1266535 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1267542 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1268547 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1269552 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1270559 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1271566 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1272571 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1273576 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1274583 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1275590 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1276595 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1277600 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1278607 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1279614 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1280619 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1281624 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1282631 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1283638 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1284643 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1285648 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1286655 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1287662 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1288667 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1289672 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1290679 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1291686 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1292691 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1293696 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1294703 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1295710 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1296715 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1297720 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1298727 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1299734 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1300739 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1301744 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1302751 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1303758 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1304763 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1305768 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1306775 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1307782 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1308787 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1309792 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1310799 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1311806 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1312811 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1313816 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1314823 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1315830 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1316835 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1317840 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1318847 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1319854 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1320859 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1321864 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1322871 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1323878 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1324883 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1325888 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1326895 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1327902 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1328907 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1329912 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1330919 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1331926 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1332931 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1333936 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1334943 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1335950 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1336955 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1337960 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1338967 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1339974 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1340979 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1341984 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1342991 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1343998 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1345003 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1346008 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1347015 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1348022 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1349027 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1350032 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1351039 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1352046 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1353051 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1354056 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1355063 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1356070 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1357075 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1358080 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1359087 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1360094 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1361099 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1362104 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1363111 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1364118 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1365123 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1366128 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1367135 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1368142 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1369147 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1370152 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1371159 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1372166 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1373171 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1374176 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1375183 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1376190 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1377195 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1378200 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1379207 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1380214 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1381219 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1382224 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1383231 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1384238 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1385243 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1386248 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1387255 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1388262 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1389267 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1390272 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1391279 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1392286 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1393291 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1394296 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1395303 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1396310 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1397315 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1398320 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1399327 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1400334 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1401339 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1402344 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1403351 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1404358 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1405363 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1406368 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1407375 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1408382 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1409387 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1410392 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1411399 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1412406 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1413411 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1414416 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1415423 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1416430 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1417435 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1418440 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1419447 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1420454 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1421459 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1422464 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1423471 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1424478 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1425483 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1426488 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1427495 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1428502 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1429507 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1430512 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1431519 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1432526 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1433531 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+» d
+
+
+« [LIVE] ms=1434561 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1435563 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1436566 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1437573 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1438584 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1439589 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1440590 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1441597 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1442608 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1443613 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1444614 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1445621 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1446632 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[KEY3] PRESS  press=5 release=4 long=2 raw=1
+[LIVE] ms=1447641 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[KEY3] LONG  press=5 release=4 long=3 raw=1
+[KEY3] RELEASE  press=5 release=5 long=3 raw=0
+[LIVE] ms=1448651 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1449658 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[KEY2] PRESS  press=6 release=5 long=3 raw=1
+[KEY2] LONG  press=6 release=5 long=4 raw=1
+[LIVE] ms=1450673 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[KEY2] RELEASE  press=6 release=6 long=4 raw=0
+[LIVE] ms=1451685 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[KEY1] PRESS  press=9 release=8 long=3 raw=1
+[LIVE] ms=1452688 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[KEY1] LONG  press=9 release=8 long=4 raw=1
+[KEY1] RELEASE  press=9 release=9 long=4 raw=0
+[LIVE] ms=1453702 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1454713 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1455718 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1456719 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1457726 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1458737 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1459742 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1460743 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1461750 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1462761 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1463766 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1464767 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1465774 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1466785 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+» i
+
+
+« [I2C2] scan 7-bit 0x01..0x7E, ACK is not device identity.
+[I2C2] scan complete; ACK count=0
+[TOUCH] identity read FAIL i2c_error=0x00000020
+[LIGHT] AP3216C software reset FAIL
+[STATUS] ms=1471043 mode=0 BL=100 LCD_tx_ready=1 SPI_errors=0 FT_present=0 AP_present=0
+[BUS] SCL=1 SDA=1 TP_INT=1 touch_err=24108 light_err=3434 UART_err=0 rx_drop=0 target_mask=1F range_err=0
+[LIVE] ms=1471060 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1472060 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1473060 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1474060 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1475060 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1476060 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1477060 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1478060 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1479060 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=1480060 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+
+[SCREEN S1] C53184555 ST7789V2 + FT6336 + AP3216C + 3 KEYS
+[WIRING] FPC1->FPC2 18P opposite-contact; 3V3 only; CH340 RX=PB6 TX=PB7 GND; camera disconnected
+[TOUCH] addr=0x38 chip=0x64 fw=0x13 expected_id=1
+[LIGHT] addr=0x1E mode=0x03 readback OK; ALS+PS+IR raw counts. No chip-ID register.
+[STATUS] ms=895 mode=0 BL=0 LCD_tx_ready=1 SPI_errors=0 FT_present=1 AP_present=1
+[BUS] SCL=1 SDA=1 TP_INT=1 touch_err=0 light_err=0 UART_err=0 rx_drop=0 target_mask=00 range_err=0
+
+[HELP] a/b=auto BL/colors/pattern, c=colors, g=hold pattern, d=dashboard, t=touch targets
+[HELP] k=key counters, l=light dashboard, s=status, i=I2C scan/reinit, h=help
+[HELP] 0/1/2/3/4=BL 0/25/50/75/100%; R/G/B/W/N=hold red/green/blue/white/black
+[HELP] r=shared LCD+touch reset/reinit; commands are CASE SENSITIVE
+[NOTE] LCD is write-only: visible image must be checked by you; no automatic LCD PASS.
+[TEST] BACKLIGHT: observe OFF,25,50,75,100,OFF,100%
+[BL] brightness=0% PD12 active LOW, PWM=1kHz
+[LIVE] ms=1240 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[BL] brightness=25% PD12 active LOW, PWM=1kHz
+[LIVE] ms=2244 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[BL] brightness=50% PD12 active LOW, PWM=1kHz
+[LIVE] ms=3248 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[BL] brightness=75% PD12 active LOW, PWM=1kHz
+[LIVE] ms=4252 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[BL] brightness=100% PD12 active LOW, PWM=1kHz
+[LIVE] ms=5257 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[BL] brightness=0% PD12 active LOW, PWM=1kHz
+[LIVE] ms=6261 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[BL] brightness=100% PD12 active LOW, PWM=1kHz
+[LIVE] ms=7265 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[BL] brightness=100% PD12 active LOW, PWM=1kHz
+[TEST] PURE COLORS: RED GREEN BLUE WHITE BLACK
+[LIVE] ms=8274 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[COLOR] RED (visual confirmation required)
+[LIVE] ms=9276 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[COLOR] GREEN (visual confirmation required)
+[LIVE] ms=10438 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=11445 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[COLOR] BLUE (visual confirmation required)
+[LIVE] ms=12463 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=13474 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[COLOR] WHITE (visual confirmation required)
+[LIVE] ms=14494 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=15505 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[COLOR] BLACK (visual confirmation required)
+[LIVE] ms=16523 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=17534 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[TEST] GEOMETRY: border/corners/text; dashboard next
+[LIVE] ms=18551 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=19562 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=20918 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=21919 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=22922 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=23929 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=24940 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=25945 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=26946 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=27953 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=28964 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=29969 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=30970 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=31977 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=32988 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=33993 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=34994 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=36001 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=37012 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=38017 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=39018 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=40025 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=41036 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=42041 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=43042 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=44049 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=45060 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=46065 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=47066 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=48073 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=49084 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=50089 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=51090 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=52097 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=53108 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=54113 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=55114 touch_ok=0 n=0 x=0 y=0 light_ok=0 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=56115 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=57116 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=58117 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=59118 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=60119 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=61120 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=62121 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=63122 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=64123 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=65124 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=66125 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=67126 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=68127 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=69128 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=70129 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=71130 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[TOUCH] count=1 p1=72,48 p2=0,0 target_mask=00 (all=1F)
+[TOUCH] count=0 p1=0,0 p2=0,0 target_mask=00 (all=1F)
+[LIVE] ms=72132 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=73133 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=74134 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=75135 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=76136 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=77137 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=78138 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=79139 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=80140 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=81141 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=82142 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=83143 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=84144 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=85145 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=86146 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=87147 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=88148 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=89149 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=90150 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=768 IR=12 PS=48 IRbad=0 PSbad=0
+[LIVE] ms=91151 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=92152 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=93153 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=94154 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=95155 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=96156 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=97157 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=98158 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=99159 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=100160 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=101161 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=102162 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=103163 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=104164 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=105165 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=106166 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=107167 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=108168 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=109169 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=110170 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=111171 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=112172 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=113173 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=114174 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=115175 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=116176 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=117177 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=118178 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=119179 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=120180 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=121181 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=122182 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=123183 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=124184 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=125185 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=126186 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=127187 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=128188 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=129189 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=515 IR=11 PS=35 IRbad=0 PSbad=0
+[LIVE] ms=130190 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=131191 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=132192 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=133193 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=134194 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=135195 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=136196 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=137197 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=138198 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=139199 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=140200 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=141201 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=142202 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=143203 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=144204 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=145205 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=146206 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=147207 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=148208 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=149209 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=150210 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=768 IR=12 PS=48 IRbad=0 PSbad=0
+[LIVE] ms=151211 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=152212 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=153213 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=154214 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=155215 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=156216 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=157217 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=158218 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=159219 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=160220 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=161221 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=162222 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=163223 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=164224 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=165225 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=166226 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=167227 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=168228 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=169229 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=170230 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=171231 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=172232 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=173233 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=174234 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=175235 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=176236 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=177237 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=178238 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=179239 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=180240 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=181241 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=182242 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=183243 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=184244 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=185245 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=186246 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=187247 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=188248 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=189249 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=190250 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=191251 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=192252 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=193253 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=194254 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=195255 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=196256 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=197257 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=198258 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=199259 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=200260 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=201261 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=202262 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=203263 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=204264 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=205265 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=206266 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=207267 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=208268 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=209269 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=210270 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=211271 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=212272 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=213273 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=214274 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=215275 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=216276 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=217277 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=218278 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=219279 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=220280 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=221281 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=222282 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=223283 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=224284 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=225285 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=226286 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=227287 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=228288 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=229289 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=230290 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=231291 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=232292 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=233293 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=234294 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=235295 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=236296 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=237297 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=238298 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=239299 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=240300 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=241301 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=242302 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=243303 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=244304 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=245305 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=246306 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=247307 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=248308 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=249309 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=250310 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=251311 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=252312 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=253313 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=254314 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=255315 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=256316 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=257317 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=258318 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=259319 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=260320 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=261321 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=262322 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=263323 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=264324 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=265325 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=266326 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=267327 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=268328 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=269329 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=270330 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=271331 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=272332 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=273333 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=274334 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=275335 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=276336 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=277337 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=278338 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=279339 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=280340 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=281341 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=282342 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=283343 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=284344 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=285345 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=286346 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=287347 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=288348 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=289349 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=290350 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=291351 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=292352 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=293353 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=294354 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=295355 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=296356 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=297357 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=298358 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=299359 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=300360 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=301361 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=302362 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=303363 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=304364 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=305365 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=306366 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=307367 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=308368 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=309369 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=310370 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=311371 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=312372 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=313373 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=314374 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=315375 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=316376 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=317377 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=318378 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=319379 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=320380 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=321381 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=322382 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=323383 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=324384 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=325385 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=326386 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=327387 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=328388 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=329389 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=330390 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=331391 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=332392 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=333393 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=334394 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=335395 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=336396 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=337397 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=338398 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=339399 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=340400 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=341401 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=342402 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=343403 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=344404 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=345405 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=346406 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=347407 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=348408 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=349409 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=350410 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=515 IR=11 PS=35 IRbad=0 PSbad=0
+[LIVE] ms=351411 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=352412 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=353413 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=515 IR=11 PS=35 IRbad=0 PSbad=0
+[LIVE] ms=354414 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=355415 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=356416 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=357417 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=358418 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=359419 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=360420 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=361421 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=362422 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=363423 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=364424 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=365425 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=366426 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=367427 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=368428 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=369429 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=370430 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=371431 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=372432 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=373433 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=374434 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=375435 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=376436 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=377437 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=378438 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=379439 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=380440 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=381441 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=382442 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=383443 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=384444 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=385445 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=386446 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=387447 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=388448 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=389449 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=390450 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=391451 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=392452 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=393453 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=394454 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=395455 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=396456 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=397457 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=398458 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=399459 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=400460 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=401461 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=402462 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=515 IR=11 PS=35 IRbad=0 PSbad=0
+[LIVE] ms=403463 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=404464 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=405465 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=406466 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=407467 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=408468 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=409469 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=410470 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=411471 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=412472 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=413473 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=414474 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=415475 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=416476 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=417477 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=418478 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=419479 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=420480 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=421481 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=422482 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=423483 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=424484 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=425485 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=426486 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=427487 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=428488 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=429489 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=430490 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=431491 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=432492 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=433493 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=434494 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=435495 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=436496 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=437497 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=438498 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=439499 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=440500 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=441501 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=442502 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=443503 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=444504 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=445505 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=446506 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=447507 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=448508 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=449509 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=450510 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=451511 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=452512 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=453513 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=515 IR=11 PS=35 IRbad=0 PSbad=0
+[LIVE] ms=454514 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=455515 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=456516 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=457517 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=458518 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=459519 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=460520 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=461521 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=462522 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=463523 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=464524 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=465525 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=466526 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=467527 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=468528 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=469529 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=470530 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=471531 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=472532 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=473533 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=474534 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=475535 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=476536 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=477537 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=478538 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=479539 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=480540 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=481541 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=482542 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=483543 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=484544 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=485545 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=486546 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=487547 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=488548 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=489549 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=490550 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=491551 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=492552 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=493553 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=494554 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=495555 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=496556 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=497557 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=498558 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=499559 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=500560 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=501561 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=502562 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=503563 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=504564 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=505565 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=506566 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=507567 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=508568 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=509569 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=510570 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=511571 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=515 IR=11 PS=35 IRbad=0 PSbad=0
+[LIVE] ms=512572 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=513573 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=514574 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=515575 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=516576 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=517577 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=518578 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=519579 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=520580 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=521581 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=522582 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=523583 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=524584 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=525585 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=526586 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=527587 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=528588 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=529589 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=530590 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=531591 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=532592 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=533593 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=534594 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=535595 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=536596 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=537597 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=538598 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=539599 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=540600 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=541601 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=515 IR=11 PS=35 IRbad=0 PSbad=0
+[LIVE] ms=542602 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=543603 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=544604 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=545605 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=546606 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=547607 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=1 IR=1 PS=1 IRbad=0 PSbad=0
+[LIVE] ms=548608 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=549609 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=550610 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=551611 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=552612 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=553613 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=554614 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=555615 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=556616 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=557617 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=558618 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=559619 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=560620 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=5 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=561621 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=562622 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=563623 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=564624 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=565625 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=566626 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=567627 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=568628 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=569629 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=570630 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=571631 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=572632 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=573633 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=574634 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=575635 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=576636 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=514 IR=10 PS=34 IRbad=0 PSbad=0
+[LIVE] ms=577637 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=578638 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=579639 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=580640 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=581641 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0
+[LIVE] ms=582642 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=0 IR=0 PS=0 IRbad=0 PSbad=0
+[LIVE] ms=583643 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=258 IR=6 PS=18 IRbad=0 PSbad=0
+[LIVE] ms=584644 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=585645 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=586646 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=259 IR=7 PS=19 IRbad=0 PSbad=0
+[LIVE] ms=587647 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=588648 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=589649 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=590650 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=591651 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=2 IR=2 PS=2 IRbad=0 PSbad=0
+[LIVE] ms=592652 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=593653 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=594654 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=257 IR=5 PS=17 IRbad=0 PSbad=0
+[LIVE] ms=595655 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=596656 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=256 IR=4 PS=16 IRbad=0 PSbad=0
+[LIVE] ms=597657 touch_ok=1 n=0 x=0 y=0 light_ok=1 ALS=512 IR=8 PS=32 IRbad=0 PSbad=0

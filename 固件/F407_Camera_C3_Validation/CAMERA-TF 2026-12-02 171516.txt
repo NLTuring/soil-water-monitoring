@@ -1,0 +1,55 @@
+« 
+[BOOT] F407_Camera_C3_Validation C3
+[CLOCK] HSI PLL SYS=144MHz APB1=36MHz; PA8 MCO1=HSI/1 16MHz nominal
+[C3] UART4 PA0/TX PA1/RX 115200 8N1; PB8/PB9 I2C1 100kHz addr7=0x3C; PE7 RESET released
+[ID] n=1 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=2 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=3 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=4 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=5 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=6 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=7 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=8 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=9 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=10 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID_GATE] PASS ok=10/10 reg_errors=0 mismatch=0
+[RB] reg=3008 expect=02 actual=0x02 OK
+[RB] reg=3103 expect=03 actual=0x03 OK
+[RB] reg=3017 expect=7F actual=0x7F OK
+[RB] reg=3018 expect=F0 actual=0xF0 OK
+[RB] reg=300E expect=58 actual=0x58 OK
+[RB] reg=3034 expect=18 actual=0x18 OK
+[RB] reg=3035 expect=81 actual=0x81 OK
+[RB] reg=3036 expect=40 actual=0x40 OK
+[RB] reg=3037 expect=12 actual=0x12 OK
+[RB] reg=3108 expect=01 actual=0x01 OK
+[RB] reg=460C expect=23 actual=0x23 OK
+[RB] reg=3824 expect=04 actual=0x04 OK
+[RB] reg=4740 expect=22 actual=0x22 OK
+[RB] reg=3808 expect=00 actual=0x00 OK
+[RB] reg=3809 expect=A0 actual=0xA0 OK
+[RB] reg=380A expect=00 actual=0x00 OK
+[RB] reg=380B expect=78 actual=0x78 OK
+[RB] reg=380C expect=07 actual=0x07 OK
+[RB] reg=380D expect=68 actual=0x68 OK
+[RB] reg=380E expect=03 actual=0x03 OK
+[RB] reg=380F expect=D8 actual=0xD8 OK
+[RB] reg=4300 expect=6F actual=0x6F OK
+[RB] reg=501F expect=01 actual=0x01 OK
+[RB] reg=503D expect=80 actual=0x80 OK
+[CONFIG_OK] 160x120 RGB565 internal bars; PCLK rising; VBLANK=high HBLANK=high
+[DMA] SRAM addr=0x20000058 words=9600 DMA2 S1 CH1 normal snapshot
+[READY] send ASCII c once for 5 snapshots; no file writes before command
+» c
+« [MOUNT] SDIO 1-bit 4MHz FR=0
+[CAP] n=1 160x120 bytes=38400 ndtr=0 frame=1 tc=1 dc=0x19 dm=0x0C00 fifo_nonempty=0 capture=0 dma_stopped=1 guards=OK ms=287 timeout=0 raw_crc=2F27F9DB OK
+[BMP] n=1 file=CAM00000.BMP read_bytes=57654 expected_crc=862CC930 read_crc=862CC930 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[CAP] n=2 160x120 bytes=38400 ndtr=0 frame=1 tc=1 dc=0x19 dm=0x0C00 fifo_nonempty=0 capture=0 dma_stopped=1 guards=OK ms=385 timeout=0 raw_crc=2F27F9DB OK
+[BMP] n=2 file=CAM00001.BMP read_bytes=57654 expected_crc=862CC930 read_crc=862CC930 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[CAP] n=3 160x120 bytes=38400 ndtr=0 frame=1 tc=1 dc=0x19 dm=0x0C00 fifo_nonempty=0 capture=0 dma_stopped=1 guards=OK ms=379 timeout=0 raw_crc=2F27F9DB OK
+[BMP] n=3 file=CAM00002.BMP read_bytes=57654 expected_crc=862CC930 read_crc=862CC930 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[CAP] n=4 160x120 bytes=38400 ndtr=0 frame=1 tc=1 dc=0x19 dm=0x0C00 fifo_nonempty=0 capture=0 dma_stopped=1 guards=OK ms=393 timeout=0 raw_crc=2F27F9DB OK
+[BMP] n=4 file=CAM00003.BMP read_bytes=57654 expected_crc=862CC930 read_crc=862CC930 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[CAP] n=5 160x120 bytes=38400 ndtr=0 frame=1 tc=1 dc=0x19 dm=0x0C00 fifo_nonempty=0 capture=0 dma_stopped=1 guards=OK ms=262 timeout=0 raw_crc=2F27F9DB OK
+[BMP] n=5 file=CAM00004.BMP read_bytes=57654 expected_crc=862CC930 read_crc=862CC930 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[C3] TRANSFER_OK files_verified=5/5 unmount_FR=0 raw_crc_repeat=5/5 visual_check=PENDING; reset for another batch

@@ -1,0 +1,386 @@
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+» m
+« [MODE] next mode=2 4-bit 4MHz multi-block; send i to apply
+» i
+« [INIT] mode=2 4-bit 4MHz multi-block; SDIO_CK=4000000Hz nominal; identification ~281kHz. No card writes.
+[CARD] type=1 version=1 class=1461 sectors=61067264 sector_bytes=512 capacity_MiB=29818 RCA=1
+[CID] MID=FE OEM=3432 NAME_HEX=5344000000 REV=20 SN=000003A1 DATE=0177
+[MOUNT] FR=0 (0=OK,13=no supported filesystem); formatting disabled
+[ROOT] FILE TFV00000.BIN size=16421
+[ROOT] DIR  SYSTEM~1 size=0
+[ROOT] FILE T2000000.BIN size=4194304
+[ROOT] FILE T2000001.BIN size=4194304
+[ROOT] FILE T2000002.BIN size=4194304
+[ROOT] FILE T2000003.BIN size=4194304
+[ROOT] read-only listing shown=6 total=6 FR=0
+[FREE] free_MiB=29794 total_MiB=29810 cluster_KiB=32 FR=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+» e
+« [ENDURE] start file=T2000004.BIN round=256KiB; send any key to stop after the current round
+[ENDURE] rounds=16 written_MiB=4 avg_write=622KiB/s worst_chunk=23ms
+[ENDURE] rounds=32 written_MiB=8 avg_write=636KiB/s worst_chunk=26ms
+[ENDURE] rounds=48 written_MiB=12 avg_write=645KiB/s worst_chunk=26ms
+[ENDURE] rounds=64 written_MiB=16 avg_write=643KiB/s worst_chunk=26ms
+[ENDURE] rounds=80 written_MiB=20 avg_write=642KiB/s worst_chunk=26ms
+[ENDURE] rounds=96 written_MiB=24 avg_write=639KiB/s worst_chunk=26ms
+[ENDURE] rounds=112 written_MiB=28 avg_write=641KiB/s worst_chunk=26ms
+[ENDURE] rounds=128 written_MiB=32 avg_write=640KiB/s worst_chunk=26ms
+[ENDURE] rounds=144 written_MiB=36 avg_write=640KiB/s worst_chunk=26ms
+[ENDURE] rounds=160 written_MiB=40 avg_write=637KiB/s worst_chunk=32ms
+[ENDURE] rounds=176 written_MiB=44 avg_write=638KiB/s worst_chunk=32ms
+[ENDURE] rounds=192 written_MiB=48 avg_write=640KiB/s worst_chunk=32ms
+[ENDURE] rounds=208 written_MiB=52 avg_write=640KiB/s worst_chunk=32ms
+[ENDURE] rounds=224 written_MiB=56 avg_write=639KiB/s worst_chunk=32ms
+[ENDURE] rounds=240 written_MiB=60 avg_write=638KiB/s worst_chunk=32ms
+[ENDURE] rounds=256 written_MiB=64 avg_write=638KiB/s worst_chunk=32ms
+[ENDURE] rounds=272 written_MiB=68 avg_write=638KiB/s worst_chunk=32ms
+[ENDURE] rounds=288 written_MiB=72 avg_write=637KiB/s worst_chunk=33ms
+[ENDURE] rounds=304 written_MiB=76 avg_write=637KiB/s worst_chunk=33ms
+[ENDURE] rounds=320 written_MiB=80 avg_write=637KiB/s worst_chunk=33ms
+[ENDURE] rounds=336 written_MiB=84 avg_write=638KiB/s worst_chunk=33ms
+[ENDURE] rounds=352 written_MiB=88 avg_write=638KiB/s worst_chunk=33ms
+[ENDURE] rounds=368 written_MiB=92 avg_write=638KiB/s worst_chunk=63ms
+[ENDURE] rounds=384 written_MiB=96 avg_write=638KiB/s worst_chunk=63ms
+[ENDURE] rounds=400 written_MiB=100 avg_write=638KiB/s worst_chunk=63ms
+[ENDURE] rounds=416 written_MiB=104 avg_write=638KiB/s worst_chunk=63ms
+[ENDURE] rounds=432 written_MiB=108 avg_write=638KiB/s worst_chunk=63ms
+[ENDURE] rounds=448 written_MiB=112 avg_write=637KiB/s worst_chunk=63ms
+[ENDURE] rounds=464 written_MiB=116 avg_write=637KiB/s worst_chunk=63ms
+[ENDURE] rounds=480 written_MiB=120 avg_write=638KiB/s worst_chunk=63ms
+[ENDURE] rounds=496 written_MiB=124 avg_write=638KiB/s worst_chunk=63ms
+[ENDURE] rounds=512 written_MiB=128 avg_write=638KiB/s worst_chunk=63ms
+[ENDURE] rounds=528 written_MiB=132 avg_write=638KiB/s worst_chunk=63ms
+[ENDURE] rounds=544 written_MiB=136 avg_write=639KiB/s worst_chunk=63ms
+[ENDURE] rounds=560 written_MiB=140 avg_write=639KiB/s worst_chunk=63ms
+[ENDURE] rounds=576 written_MiB=144 avg_write=639KiB/s worst_chunk=63ms
+[ENDURE] rounds=592 written_MiB=148 avg_write=639KiB/s worst_chunk=63ms
+[ENDURE] rounds=608 written_MiB=152 avg_write=639KiB/s worst_chunk=63ms
+[ENDURE] rounds=624 written_MiB=156 avg_write=640KiB/s worst_chunk=63ms
+[ENDURE] rounds=640 written_MiB=160 avg_write=640KiB/s worst_chunk=63ms
+[ENDURE] rounds=656 written_MiB=164 avg_write=639KiB/s worst_chunk=63ms
+[ENDURE] rounds=672 written_MiB=168 avg_write=639KiB/s worst_chunk=63ms
+[ENDURE] rounds=688 written_MiB=172 avg_write=639KiB/s worst_chunk=63ms
+[ENDURE] rounds=704 written_MiB=176 avg_write=639KiB/s worst_chunk=63ms
+[ENDURE] rounds=720 written_MiB=180 avg_write=639KiB/s worst_chunk=63ms
+[ENDURE] rounds=736 written_MiB=184 avg_write=639KiB/s worst_chunk=63ms
+[ENDURE] rounds=752 written_MiB=188 avg_write=639KiB/s worst_chunk=63ms
+[ENDURE] rounds=768 written_MiB=192 avg_write=640KiB/s worst_chunk=63ms
+[ENDURE] rounds=784 written_MiB=196 avg_write=640KiB/s worst_chunk=63ms
+[ENDURE] rounds=800 written_MiB=200 avg_write=640KiB/s worst_chunk=63ms
+[ENDURE] rounds=816 written_MiB=204 avg_write=640KiB/s worst_chunk=63ms
+[ENDURE] rounds=832 written_MiB=208 avg_write=640KiB/s worst_chunk=63ms
+[ENDURE] rounds=848 written_MiB=212 avg_write=641KiB/s worst_chunk=63ms
+[ENDURE] rounds=864 written_MiB=216 avg_write=640KiB/s worst_chunk=63ms
+[ENDURE] rounds=880 written_MiB=220 avg_write=640KiB/s worst_chunk=63ms
+[ENDURE] rounds=896 written_MiB=224 avg_write=640KiB/s worst_chunk=63ms
+[ENDURE] rounds=912 written_MiB=228 avg_write=641KiB/s worst_chunk=63ms
+[ENDURE] rounds=928 written_MiB=232 avg_write=641KiB/s worst_chunk=63ms
+[ENDURE] rounds=944 written_MiB=236 avg_write=641KiB/s worst_chunk=63ms
+[ENDURE] rounds=960 written_MiB=240 avg_write=641KiB/s worst_chunk=63ms
+[ENDURE] rounds=976 written_MiB=244 avg_write=641KiB/s worst_chunk=63ms
+[ENDURE] rounds=992 written_MiB=248 avg_write=641KiB/s worst_chunk=63ms
+[ENDURE] rounds=1008 written_MiB=252 avg_write=641KiB/s worst_chunk=63ms
+[ENDURE] rounds=1024 written_MiB=256 avg_write=641KiB/s worst_chunk=63ms
+[ENDURE] rounds=1040 written_MiB=260 avg_write=641KiB/s worst_chunk=63ms
+[ENDURE] rounds=1056 written_MiB=264 avg_write=641KiB/s worst_chunk=63ms
+[ENDURE] rounds=1072 written_MiB=268 avg_write=641KiB/s worst_chunk=63ms
+[ENDURE] rounds=1088 written_MiB=272 avg_write=641KiB/s worst_chunk=63ms
+[ENDURE] rounds=1104 written_MiB=276 avg_write=641KiB/s worst_chunk=63ms
+[ENDURE] rounds=1120 written_MiB=280 avg_write=641KiB/s worst_chunk=63ms
+[ENDURE] rounds=1136 written_MiB=284 avg_write=641KiB/s worst_chunk=63ms
+[ENDURE] rounds=1152 written_MiB=288 avg_write=641KiB/s worst_chunk=63ms
+[ENDURE] rounds=1168 written_MiB=292 avg_write=641KiB/s worst_chunk=63ms
+[ENDURE] rounds=1184 written_MiB=296 avg_write=641KiB/s worst_chunk=63ms
+[ENDURE] rounds=1200 written_MiB=300 avg_write=641KiB/s worst_chunk=63ms
+[ENDURE] rounds=1216 written_MiB=304 avg_write=641KiB/s worst_chunk=63ms
+[ENDURE] rounds=1232 written_MiB=308 avg_write=642KiB/s worst_chunk=63ms
+[ENDURE] rounds=1248 written_MiB=312 avg_write=642KiB/s worst_chunk=63ms
+[ENDURE] rounds=1264 written_MiB=316 avg_write=642KiB/s worst_chunk=63ms
+[ENDURE] rounds=1280 written_MiB=320 avg_write=642KiB/s worst_chunk=64ms
+[ENDURE] rounds=1296 written_MiB=324 avg_write=641KiB/s worst_chunk=64ms
+[ENDURE] rounds=1312 written_MiB=328 avg_write=641KiB/s worst_chunk=64ms
+[ENDURE] rounds=1328 written_MiB=332 avg_write=641KiB/s worst_chunk=64ms
+[ENDURE] rounds=1344 written_MiB=336 avg_write=642KiB/s worst_chunk=64ms
+[ENDURE] rounds=1360 written_MiB=340 avg_write=642KiB/s worst_chunk=64ms
+[ENDURE] rounds=1376 written_MiB=344 avg_write=642KiB/s worst_chunk=64ms
+[ENDURE] rounds=1392 written_MiB=348 avg_write=642KiB/s worst_chunk=64ms
+[ENDURE] rounds=1408 written_MiB=352 avg_write=642KiB/s worst_chunk=64ms
+[ENDURE] rounds=1424 written_MiB=356 avg_write=642KiB/s worst_chunk=64ms
+[ENDURE] rounds=1440 written_MiB=360 avg_write=641KiB/s worst_chunk=64ms
+[ENDURE] rounds=1456 written_MiB=364 avg_write=641KiB/s worst_chunk=64ms
+[ENDURE] rounds=1472 written_MiB=368 avg_write=641KiB/s worst_chunk=64ms
+[ENDURE] rounds=1488 written_MiB=372 avg_write=641KiB/s worst_chunk=64ms
+[ENDURE] rounds=1504 written_MiB=376 avg_write=641KiB/s worst_chunk=64ms
+[ENDURE] rounds=1520 written_MiB=380 avg_write=641KiB/s worst_chunk=64ms
+[ENDURE] rounds=1536 written_MiB=384 avg_write=641KiB/s worst_chunk=64ms
+[ENDURE] rounds=1552 written_MiB=388 avg_write=641KiB/s worst_chunk=64ms
+[ENDURE] rounds=1568 written_MiB=392 avg_write=641KiB/s worst_chunk=64ms
+[ENDURE] rounds=1584 written_MiB=396 avg_write=640KiB/s worst_chunk=64ms
+[ENDURE] rounds=1600 written_MiB=400 avg_write=640KiB/s worst_chunk=64ms
+[ENDURE] rounds=1616 written_MiB=404 avg_write=640KiB/s worst_chunk=64ms
+[ENDURE] rounds=1632 written_MiB=408 avg_write=640KiB/s worst_chunk=64ms
+[ENDURE] rounds=1648 written_MiB=412 avg_write=640KiB/s worst_chunk=64ms
+[ENDURE] rounds=1664 written_MiB=416 avg_write=640KiB/s worst_chunk=64ms
+[ENDURE] rounds=1680 written_MiB=420 avg_write=640KiB/s worst_chunk=64ms
+[ENDURE] rounds=1696 written_MiB=424 avg_write=640KiB/s worst_chunk=64ms
+[ENDURE] rounds=1712 written_MiB=428 avg_write=640KiB/s worst_chunk=64ms
+[ENDURE] rounds=1728 written_MiB=432 avg_write=640KiB/s worst_chunk=64ms
+[ENDURE] rounds=1744 written_MiB=436 avg_write=640KiB/s worst_chunk=64ms
+[ENDURE] rounds=1760 written_MiB=440 avg_write=640KiB/s worst_chunk=64ms
+[ENDURE] rounds=1776 written_MiB=444 avg_write=640KiB/s worst_chunk=64ms
+[ENDURE] rounds=1792 written_MiB=448 avg_write=640KiB/s worst_chunk=64ms
+[ENDURE] rounds=1808 written_MiB=452 avg_write=640KiB/s worst_chunk=64ms
+[ENDURE] rounds=1824 written_MiB=456 avg_write=640KiB/s worst_chunk=64ms
+[ENDURE] rounds=1840 written_MiB=460 avg_write=640KiB/s worst_chunk=64ms
+[ENDURE] rounds=1856 written_MiB=464 avg_write=640KiB/s worst_chunk=64ms
+[ENDURE] rounds=1872 written_MiB=468 avg_write=640KiB/s worst_chunk=64ms
+[ENDURE] rounds=1888 written_MiB=472 avg_write=640KiB/s worst_chunk=64ms
+[ENDURE] rounds=1904 written_MiB=476 avg_write=640KiB/s worst_chunk=64ms
+[ENDURE] rounds=1920 written_MiB=480 avg_write=640KiB/s worst_chunk=64ms
+[ENDURE] rounds=1936 written_MiB=484 avg_write=640KiB/s worst_chunk=64ms
+[ENDURE] rounds=1952 written_MiB=488 avg_write=640KiB/s worst_chunk=64ms
+[ENDURE] rounds=1968 written_MiB=492 avg_write=640KiB/s worst_chunk=64ms
+[ENDURE] rounds=1984 written_MiB=496 avg_write=639KiB/s worst_chunk=64ms
+[ENDURE] rounds=2000 written_MiB=500 avg_write=639KiB/s worst_chunk=64ms
+[ENDURE] rounds=2016 written_MiB=504 avg_write=639KiB/s worst_chunk=64ms
+[ENDURE] rounds=2032 written_MiB=508 avg_write=639KiB/s worst_chunk=64ms
+[ENDURE] rounds=2048 written_MiB=512 avg_write=638KiB/s worst_chunk=64ms
+[ENDURE] rounds=2064 written_MiB=516 avg_write=638KiB/s worst_chunk=64ms
+[ENDURE] rounds=2080 written_MiB=520 avg_write=638KiB/s worst_chunk=64ms
+[ENDURE] rounds=2096 written_MiB=524 avg_write=638KiB/s worst_chunk=64ms
+[ENDURE] rounds=2112 written_MiB=528 avg_write=637KiB/s worst_chunk=64ms
+[ENDURE] rounds=2128 written_MiB=532 avg_write=637KiB/s worst_chunk=64ms
+[ENDURE] rounds=2144 written_MiB=536 avg_write=637KiB/s worst_chunk=64ms
+[ENDURE] rounds=2160 written_MiB=540 avg_write=636KiB/s worst_chunk=67ms
+[ENDURE] rounds=2176 written_MiB=544 avg_write=635KiB/s worst_chunk=67ms
+[ENDURE] rounds=2192 written_MiB=548 avg_write=635KiB/s worst_chunk=67ms
+[ENDURE] rounds=2208 written_MiB=552 avg_write=635KiB/s worst_chunk=67ms
+[ENDURE] rounds=2224 written_MiB=556 avg_write=635KiB/s worst_chunk=67ms
+[ENDURE] rounds=2240 written_MiB=560 avg_write=634KiB/s worst_chunk=67ms
+[ENDURE] rounds=2256 written_MiB=564 avg_write=634KiB/s worst_chunk=67ms
+[ENDURE] rounds=2272 written_MiB=568 avg_write=634KiB/s worst_chunk=67ms
+[ENDURE] rounds=2288 written_MiB=572 avg_write=634KiB/s worst_chunk=67ms
+[ENDURE] rounds=2304 written_MiB=576 avg_write=633KiB/s worst_chunk=67ms
+[ENDURE] rounds=2320 written_MiB=580 avg_write=632KiB/s worst_chunk=67ms
+[ENDURE] rounds=2336 written_MiB=584 avg_write=632KiB/s worst_chunk=67ms
+[ENDURE] rounds=2352 written_MiB=588 avg_write=632KiB/s worst_chunk=67ms
+[ENDURE] rounds=2368 written_MiB=592 avg_write=632KiB/s worst_chunk=67ms
+[ENDURE] rounds=2384 written_MiB=596 avg_write=632KiB/s worst_chunk=67ms
+[ENDURE] rounds=2400 written_MiB=600 avg_write=631KiB/s worst_chunk=67ms
+[ENDURE] rounds=2416 written_MiB=604 avg_write=631KiB/s worst_chunk=67ms
+[ENDURE] rounds=2432 written_MiB=608 avg_write=631KiB/s worst_chunk=67ms
+[ENDURE] rounds=2448 written_MiB=612 avg_write=630KiB/s worst_chunk=67ms
+[ENDURE] rounds=2464 written_MiB=616 avg_write=629KiB/s worst_chunk=67ms
+[ENDURE] rounds=2480 written_MiB=620 avg_write=629KiB/s worst_chunk=67ms
+[ENDURE] rounds=2496 written_MiB=624 avg_write=629KiB/s worst_chunk=67ms
+[ENDURE] rounds=2512 written_MiB=628 avg_write=628KiB/s worst_chunk=67ms
+[ENDURE] rounds=2528 written_MiB=632 avg_write=628KiB/s worst_chunk=67ms
+[ENDURE] rounds=2544 written_MiB=636 avg_write=627KiB/s worst_chunk=67ms
+[ENDURE] rounds=2560 written_MiB=640 avg_write=627KiB/s worst_chunk=67ms
+[ENDURE] rounds=2576 written_MiB=644 avg_write=627KiB/s worst_chunk=67ms
+[ENDURE] rounds=2592 written_MiB=648 avg_write=626KiB/s worst_chunk=67ms
+[ENDURE] rounds=2608 written_MiB=652 avg_write=626KiB/s worst_chunk=67ms
+[ENDURE] rounds=2624 written_MiB=656 avg_write=626KiB/s worst_chunk=67ms
+[ENDURE] rounds=2640 written_MiB=660 avg_write=626KiB/s worst_chunk=67ms
+[ENDURE] rounds=2656 written_MiB=664 avg_write=625KiB/s worst_chunk=67ms
+[ENDURE] rounds=2672 written_MiB=668 avg_write=625KiB/s worst_chunk=67ms
+[ENDURE] rounds=2688 written_MiB=672 avg_write=625KiB/s worst_chunk=91ms
+[ENDURE] rounds=2704 written_MiB=676 avg_write=625KiB/s worst_chunk=91ms
+[ENDURE] rounds=2720 written_MiB=680 avg_write=624KiB/s worst_chunk=91ms
+[ENDURE] rounds=2736 written_MiB=684 avg_write=623KiB/s worst_chunk=91ms
+[ENDURE] rounds=2752 written_MiB=688 avg_write=623KiB/s worst_chunk=91ms
+[ENDURE] rounds=2768 written_MiB=692 avg_write=623KiB/s worst_chunk=91ms
+[ENDURE] rounds=2784 written_MiB=696 avg_write=622KiB/s worst_chunk=91ms
+[ENDURE] rounds=2800 written_MiB=700 avg_write=622KiB/s worst_chunk=91ms
+[ENDURE] rounds=2816 written_MiB=704 avg_write=621KiB/s worst_chunk=91ms
+[ENDURE] rounds=2832 written_MiB=708 avg_write=621KiB/s worst_chunk=91ms
+[ENDURE] rounds=2848 written_MiB=712 avg_write=621KiB/s worst_chunk=91ms
+[ENDURE] rounds=2864 written_MiB=716 avg_write=621KiB/s worst_chunk=91ms
+[ENDURE] rounds=2880 written_MiB=720 avg_write=620KiB/s worst_chunk=91ms
+[ENDURE] rounds=2896 written_MiB=724 avg_write=620KiB/s worst_chunk=91ms
+[ENDURE] rounds=2912 written_MiB=728 avg_write=619KiB/s worst_chunk=91ms
+[ENDURE] rounds=2928 written_MiB=732 avg_write=619KiB/s worst_chunk=91ms
+[ENDURE] rounds=2944 written_MiB=736 avg_write=619KiB/s worst_chunk=91ms
+[ENDURE] rounds=2960 written_MiB=740 avg_write=618KiB/s worst_chunk=91ms
+[ENDURE] rounds=2976 written_MiB=744 avg_write=618KiB/s worst_chunk=91ms
+[ENDURE] rounds=2992 written_MiB=748 avg_write=618KiB/s worst_chunk=91ms
+[ENDURE] rounds=3008 written_MiB=752 avg_write=618KiB/s worst_chunk=91ms
+[ENDURE] rounds=3024 written_MiB=756 avg_write=617KiB/s worst_chunk=91ms
+[ENDURE] rounds=3040 written_MiB=760 avg_write=617KiB/s worst_chunk=91ms
+[ENDURE] rounds=3056 written_MiB=764 avg_write=617KiB/s worst_chunk=91ms
+[ENDURE] rounds=3072 written_MiB=768 avg_write=617KiB/s worst_chunk=91ms
+[ENDURE] rounds=3088 written_MiB=772 avg_write=617KiB/s worst_chunk=91ms
+[ENDURE] rounds=3104 written_MiB=776 avg_write=617KiB/s worst_chunk=91ms
+[ENDURE] rounds=3120 written_MiB=780 avg_write=616KiB/s worst_chunk=91ms
+[ENDURE] rounds=3136 written_MiB=784 avg_write=616KiB/s worst_chunk=91ms
+[ENDURE] rounds=3152 written_MiB=788 avg_write=616KiB/s worst_chunk=91ms
+[ENDURE] rounds=3168 written_MiB=792 avg_write=616KiB/s worst_chunk=91ms
+[ENDURE] rounds=3184 written_MiB=796 avg_write=616KiB/s worst_chunk=91ms
+[ENDURE] rounds=3200 written_MiB=800 avg_write=616KiB/s worst_chunk=91ms
+[ENDURE] rounds=3216 written_MiB=804 avg_write=615KiB/s worst_chunk=91ms
+[ENDURE] rounds=3232 written_MiB=808 avg_write=615KiB/s worst_chunk=91ms
+[ENDURE] rounds=3248 written_MiB=812 avg_write=615KiB/s worst_chunk=91ms
+[ENDURE] rounds=3264 written_MiB=816 avg_write=615KiB/s worst_chunk=91ms
+[ENDURE] rounds=3280 written_MiB=820 avg_write=615KiB/s worst_chunk=91ms
+[ENDURE] rounds=3296 written_MiB=824 avg_write=614KiB/s worst_chunk=91ms
+[ENDURE] rounds=3312 written_MiB=828 avg_write=614KiB/s worst_chunk=91ms
+[ENDURE] rounds=3328 written_MiB=832 avg_write=614KiB/s worst_chunk=91ms
+[ENDURE] rounds=3344 written_MiB=836 avg_write=614KiB/s worst_chunk=91ms
+[ENDURE] rounds=3360 written_MiB=840 avg_write=614KiB/s worst_chunk=91ms
+[ENDURE] rounds=3376 written_MiB=844 avg_write=614KiB/s worst_chunk=91ms
+[ENDURE] rounds=3392 written_MiB=848 avg_write=613KiB/s worst_chunk=91ms
+[ENDURE] rounds=3408 written_MiB=852 avg_write=613KiB/s worst_chunk=91ms
+[ENDURE] rounds=3424 written_MiB=856 avg_write=613KiB/s worst_chunk=91ms
+[ENDURE] rounds=3440 written_MiB=860 avg_write=613KiB/s worst_chunk=91ms
+[ENDURE] rounds=3456 written_MiB=864 avg_write=613KiB/s worst_chunk=91ms
+[ENDURE] rounds=3472 written_MiB=868 avg_write=612KiB/s worst_chunk=91ms
+[ENDURE] rounds=3488 written_MiB=872 avg_write=612KiB/s worst_chunk=91ms
+[ENDURE] rounds=3504 written_MiB=876 avg_write=612KiB/s worst_chunk=91ms
+[ENDURE] rounds=3520 written_MiB=880 avg_write=612KiB/s worst_chunk=91ms
+[ENDURE] rounds=3536 written_MiB=884 avg_write=612KiB/s worst_chunk=91ms
+[ENDURE] rounds=3552 written_MiB=888 avg_write=612KiB/s worst_chunk=91ms
+[ENDURE] rounds=3568 written_MiB=892 avg_write=612KiB/s worst_chunk=91ms
+[ENDURE] rounds=3584 written_MiB=896 avg_write=612KiB/s worst_chunk=91ms
+[ENDURE] rounds=3600 written_MiB=900 avg_write=612KiB/s worst_chunk=91ms
+[ENDURE] rounds=3616 written_MiB=904 avg_write=611KiB/s worst_chunk=91ms
+[ENDURE] rounds=3632 written_MiB=908 avg_write=611KiB/s worst_chunk=91ms
+[ENDURE] rounds=3648 written_MiB=912 avg_write=611KiB/s worst_chunk=91ms
+[ENDURE] rounds=3664 written_MiB=916 avg_write=611KiB/s worst_chunk=91ms
+[ENDURE] rounds=3680 written_MiB=920 avg_write=611KiB/s worst_chunk=91ms
+[ENDURE] rounds=3696 written_MiB=924 avg_write=611KiB/s worst_chunk=91ms
+[ENDURE] rounds=3712 written_MiB=928 avg_write=611KiB/s worst_chunk=91ms
+[ENDURE] rounds=3728 written_MiB=932 avg_write=611KiB/s worst_chunk=91ms
+[ENDURE] rounds=3744 written_MiB=936 avg_write=611KiB/s worst_chunk=91ms
+[ENDURE] rounds=3760 written_MiB=940 avg_write=610KiB/s worst_chunk=91ms
+[ENDURE] rounds=3776 written_MiB=944 avg_write=611KiB/s worst_chunk=91ms
+[ENDURE] rounds=3792 written_MiB=948 avg_write=611KiB/s worst_chunk=91ms
+[ENDURE] rounds=3808 written_MiB=952 avg_write=611KiB/s worst_chunk=91ms
+[ENDURE] rounds=3824 written_MiB=956 avg_write=610KiB/s worst_chunk=91ms
+[ENDURE] rounds=3840 written_MiB=960 avg_write=610KiB/s worst_chunk=91ms
+[ENDURE] rounds=3856 written_MiB=964 avg_write=610KiB/s worst_chunk=91ms
+[ENDURE] rounds=3872 written_MiB=968 avg_write=610KiB/s worst_chunk=91ms
+[ENDURE] rounds=3888 written_MiB=972 avg_write=610KiB/s worst_chunk=91ms
+[ENDURE] rounds=3904 written_MiB=976 avg_write=610KiB/s worst_chunk=91ms
+[ENDURE] rounds=3920 written_MiB=980 avg_write=610KiB/s worst_chunk=91ms
+[ENDURE] rounds=3936 written_MiB=984 avg_write=610KiB/s worst_chunk=91ms
+[ENDURE] rounds=3952 written_MiB=988 avg_write=610KiB/s worst_chunk=91ms
+[ENDURE] rounds=3968 written_MiB=992 avg_write=610KiB/s worst_chunk=91ms
+[ENDURE] rounds=3984 written_MiB=996 avg_write=610KiB/s worst_chunk=91ms
+[ENDURE] rounds=4000 written_MiB=1000 avg_write=610KiB/s worst_chunk=91ms
+[ENDURE] rounds=4016 written_MiB=1004 avg_write=610KiB/s worst_chunk=91ms
+[ENDURE] rounds=4032 written_MiB=1008 avg_write=609KiB/s worst_chunk=91ms
+[ENDURE] rounds=4048 written_MiB=1012 avg_write=609KiB/s worst_chunk=91ms
+[ENDURE] rounds=4064 written_MiB=1016 avg_write=609KiB/s worst_chunk=91ms
+[ENDURE] rounds=4080 written_MiB=1020 avg_write=609KiB/s worst_chunk=91ms
+[ENDURE] file size limit or free-space reserve reached
+[ENDURE] DONE file=T2000004.BIN rounds=4095 written_MiB=1023 avg_write=609KiB/s worst_chunk=91ms
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=91ms endure_rounds=4095 endure_fail=0 scan_ok=4 scan_bad=0

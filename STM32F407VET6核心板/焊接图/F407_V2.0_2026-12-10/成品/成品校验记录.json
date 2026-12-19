@@ -1,0 +1,31 @@
+{
+  "status": "checked",
+  "components": 80,
+  "components_with_supplier_id": 77,
+  "bare_test_points": [
+    "TP2",
+    "TP5",
+    "TP6"
+  ],
+  "mapped_pads": 379,
+  "pages": 7,
+  "component_list_coverage": "all 80 refs and all supplier IDs present in PDF",
+  "label_pair_overlaps": 0,
+  "all_components_top": true,
+  "visual_review": "Rendered all seven pages using PDFium and visually inspected in Codex.",
+  "drawing_sha256": {
+    "F407_V2.0_01_USB与输入指示.png": "e6424ab92e947dd3fc91b4d2763c8dd1356cc4f47a7c7dcea0886b0103774f40",
+    "F407_V2.0_02_电源降压.png": "4cede39574d9b962a48b43bca8f73c3f39cacd27906b495e83cdadd318380076",
+    "F407_V2.0_03b_TF保护与上拉近景.png": "d878638744a0074f03eee30e74944bf5006299513234fd4efd48001b235e3e7b",
+    "F407_V2.0_03_TF与SDIO.png": "11d43f95abf521da99ceab0d7cc68485a190eaa92263f969753590a7d7f07750",
+    "F407_V2.0_04_MCU与时钟.png": "74228cd1a800bfd3a31fd90e646361bd7a326304c05af7e0a27dc01781900853",
+    "F407_V2.0_05_按键与调试排针.png": "aef4d6eb1bf0a2a6af3b85bb0d18d89a3345a2342afc3d432d47638d7199f614",
+    "F407_V2.0_分区焊接放大图.pdf": "e77939b2e75db7dce240b192afdff76ccd17c55a01bcc2d147141e6071997f46",
+    "F407_V2.0_完整焊接图册.pdf": "ef834b2dd77bdf4b1d50a9ceff7ca0cf48ba4d231cddfcdfe00254b436491b22",
+    "F407_V2.0_正面焊接总图.pdf": "69a831cd6af2c4c4ac2b1a97a77e7724a705dc47d947a75bd0ee5ef869c3a614",
+    "F407_V2.0_正面焊接总图.png": "5e0d786768cf39e756bd677664b02f7ccbbe14cfde8b4da2877e7b4a98b91e62",
+    "F407_V2.0_用料核对清单.txt": "69530876d5705422b4a030aeae8cb792652235e126cdee3a5c811b362d3dee13",
+    "先读_焊接图使用说明.txt": "a7a95863ff0c4b476753771ddcc15719fc651c7a9cc19c408ff2c725286b8212",
+    "数据来源与校验.json": "5ae67beb652704c20f1e9cdcf04cdf5a4e93c2abd8ce24486660d34496536b3b"
+  }
+}

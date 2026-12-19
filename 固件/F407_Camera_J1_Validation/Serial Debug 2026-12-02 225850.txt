@@ -1,0 +1,105 @@
+2026/12/2 22:56:39 -> COM9 连接意外断开，正在尝试自动重连...
+2026/12/2 22:56:51 -> 正在尝试重新连接 [第 1 次]  连接成功
+« 
+[BOOT] F407_Camera_J1_Validation J1 r2 640x480 JPEG, rotate 180; v=read-only verify
+[CLOCK] HSI PLL SYS=144MHz APB1=36MHz; PA8 MCO1=HSI/1 16MHz nominal
+[J1] UART4 PA0/TX PA1/RX 115200 8N1; PB8/PB9 I2C1 100kHz addr7=0x3C; PE7 RESET released
+[ID] n=1 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=2 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=3 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=4 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=5 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=6 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=7 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=8 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=9 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=10 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID_GATE] PASS ok=10/10 reg_errors=0 mismatch=0
+[RB] reg=3008 expect=02 actual=0x02 OK
+[RB] reg=3103 expect=03 actual=0x03 OK
+[RB] reg=3017 expect=7F actual=0x7F OK
+[RB] reg=3018 expect=F0 actual=0xF0 OK
+[RB] reg=300E expect=58 actual=0x58 OK
+[RB] reg=3034 expect=18 actual=0x18 OK
+[RB] reg=3035 expect=81 actual=0x81 OK
+[RB] reg=3036 expect=40 actual=0x40 OK
+[RB] reg=3037 expect=12 actual=0x12 OK
+[RB] reg=3108 expect=01 actual=0x01 OK
+[RB] reg=460C expect=23 actual=0x23 OK
+[RB] reg=3824 expect=04 actual=0x04 OK
+[RB] reg=4740 expect=22 actual=0x22 OK
+[RB] reg=3808 expect=02 actual=0x02 OK
+[RB] reg=3809 expect=80 actual=0x80 OK
+[RB] reg=380A expect=01 actual=0x01 OK
+[RB] reg=380B expect=E0 actual=0xE0 OK
+[RB] reg=380C expect=07 actual=0x07 OK
+[RB] reg=380D expect=68 actual=0x68 OK
+[RB] reg=380E expect=03 actual=0x03 OK
+[RB] reg=380F expect=D8 actual=0xD8 OK
+[RB] reg=4300 expect=30 actual=0x30 OK
+[RB] reg=501F expect=00 actual=0x00 OK
+[RB] reg=503D expect=00 actual=0x00 OK
+[RB] reg=4713 expect=03 actual=0x03 OK
+[RB] reg=4407 expect=0C actual=0x0C OK
+[RB] reg=3002 expect=00 actual=0x00 OK
+[RB] reg=3006 expect=EB actual=0xEB OK
+[RB] reg=3820 expect=06 actual=0x06 OK
+[RB] reg=3821 expect=20 actual=0x20 OK
+[RB] reg=3503 mask=03 expect=00 actual=0x00 AEC_AGC_auto OK
+[RB] reg=3406 mask=01 expect=00 actual=0x00 AWB_gain_auto OK
+[RB] reg=5001 mask=01 expect=01 actual=0xA3 AWB_enable OK
+[RB] reg=4741 mask=04 expect=00 actual=0x00 DVP_pattern_off OK
+[ORIENT] J1 rotate 180: C4 3820=00 3821=06 -> 3820[2:1]=11 vflip on, 3821[2:1]=00 mirror off; judge on PC
+[CONFIG_OK] 640x480 JPEG mode3 QS=0x0C; AEC/AGC/AWB auto; DCMI JPEG; PCLK rising; VBLANK=high HBLANK=high
+[DMA] SRAM addr=0x20000064 bytes=98304 DMA2 S1 CH1 normal snapshot, length from NDTR
+[SETTLE] stream_on_to_ready_ms=3002 min=3000; sensor streaming, AE/AWB free-running
+[READY] c=one 640x480 snapshot+new JPG (0/30 used); v=read-only verify IMG*.JPG+CAM*.BMP
+» v
+« [VERIFY] start read-only: write_lock=ON IMG*.JPG (FFD8..FFD9, <=98304 B) and CAM*.BMP (57654 B); no create/write/delete/format
+[MOUNT] SDIO 1-bit 4MHz FR=0
+[VFILE] k=1 file=CAM00005.BMP size=57654 read_bytes=57654 length=OK bmp_header=OK file_crc=C19894B6 ms=189 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=2 file=CAM00006.BMP size=57654 read_bytes=57654 length=OK bmp_header=OK file_crc=C5729E84 ms=189 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=3 file=CAM00007.BMP size=57654 read_bytes=57654 length=OK bmp_header=OK file_crc=72370335 ms=188 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=4 file=CAM00008.BMP size=57654 read_bytes=57654 length=OK bmp_header=OK file_crc=11A1C760 ms=188 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=5 file=CAM00009.BMP size=57654 read_bytes=57654 length=OK bmp_header=OK file_crc=8DFF1251 ms=188 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=6 file=CAM00010.BMP size=57654 read_bytes=57654 length=OK bmp_header=OK file_crc=D6AA8C6C ms=189 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=7 file=CAM00000.BMP size=57654 read_bytes=57654 length=OK bmp_header=OK file_crc=862CC930 ms=189 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=8 file=CAM00001.BMP size=57654 read_bytes=57654 length=OK bmp_header=OK file_crc=862CC930 ms=189 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=9 file=CAM00002.BMP size=57654 read_bytes=57654 length=OK bmp_header=OK file_crc=862CC930 ms=190 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=10 file=CAM00003.BMP size=57654 read_bytes=57654 length=OK bmp_header=OK file_crc=862CC930 ms=189 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=11 file=CAM00004.BMP size=57654 read_bytes=57654 length=OK bmp_header=OK file_crc=862CC930 ms=189 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=12 file=CAM00011.BMP size=57654 read_bytes=57654 length=OK bmp_header=BAD file_crc=020BB4C0 ms=190 stage=content FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 BAD
+[VFILE] k=13 file=CAM00012.BMP size=57654 read_bytes=57654 length=OK bmp_header=OK file_crc=745D67B0 ms=191 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=14 file=CAM00013.BMP size=57654 read_bytes=57654 length=OK bmp_header=OK file_crc=1C653662 ms=191 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=15 file=CAM00014.BMP size=57654 read_bytes=57654 length=OK bmp_header=OK file_crc=61431547 ms=191 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=16 file=CAM00015.BMP size=57654 read_bytes=57654 length=OK bmp_header=OK file_crc=9A65A061 ms=191 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=17 file=CAM00016.BMP size=57654 read_bytes=57654 length=OK bmp_header=OK file_crc=BDC80BC1 ms=191 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=18 file=CAM00017.BMP size=57654 read_bytes=57654 length=OK bmp_header=BAD file_crc=1D0B7728 ms=190 stage=content FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 BAD
+[VFILE] k=19 file=CAM00018.BMP size=57654 read_bytes=57654 length=OK bmp_header=OK file_crc=3E4691A5 ms=191 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=20 file=CAM00019.BMP size=57654 read_bytes=57654 length=OK bmp_header=OK file_crc=04E61974 ms=191 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=21 file=CAM00020.BMP size=57654 read_bytes=57654 length=OK bmp_header=OK file_crc=E26F10F4 ms=192 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=22 file=CAM00021.BMP size=57654 read_bytes=57654 length=OK bmp_header=OK file_crc=83AD5E35 ms=191 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=23 file=CAM00022.BMP size=57654 read_bytes=57654 length=OK bmp_header=OK file_crc=EE700460 ms=190 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=24 file=CAM00023.BMP size=57654 read_bytes=57654 length=OK bmp_header=BAD file_crc=1E640DEF ms=191 stage=content FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 BAD
+[VFILE] k=25 file=IMG00000.JPG size=20175 read_bytes=20175 length=OK soi_eoi=OK file_crc=6D7E0732 ms=74 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=26 file=IMG00001.JPG size=10555 read_bytes=10555 length=OK soi_eoi=OK file_crc=29279DD6 ms=44 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=27 file=IMG00002.JPG size=22176 read_bytes=22176 length=OK soi_eoi=OK file_crc=EA94BCB1 ms=80 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=28 file=IMG00003.JPG size=16841 read_bytes=16841 length=OK soi_eoi=OK file_crc=16EEAA0B ms=63 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VERIFY] RESULT=BAD files=28 ok=25 bad=3 truncated=0 stage=listed FR=0 closedir_FR=0 unmount_FR=0 io_errors=0 hal=0x00000000 write_refused=0
+[READY] c=one 640x480 snapshot+new JPG (0/30 used); v=read-only verify IMG*.JPG+CAM*.BMP
+» c
+« [SHOT] n=1/30 start since_stream_ms=99201
+[MOUNT] SDIO 1-bit 4MHz FR=0
+[AE] n=1 exposure=0x03750 gain=0x0F0 read-only diagnostic
+[CAP] n=1 640x480 JPEG received=19712 buf=98304 used_pct=21 ndtr=19648 frame=1 overflow=0 dc=0x19 dm=0x0000 fifo_nonempty=0 capture=0 dma_stopped=1 guards=OK ms=339 timeout=0 jpeg=OK soi_at=0 jpeg_bytes=19706 jpeg_crc=DCFFF3B1 OK
+[JPG] n=1 file=IMG00004.JPG bytes=19706 read_bytes=19706 expected_crc=DCFFF3B1 read_crc=DCFFF3B1 ms=237 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[SHOT] n=1/30 file=IMG00004.JPG jpeg_bytes=19706 jpeg_crc=DCFFF3B1 file_crc=DCFFF3B1 stage=verified unmount_FR=0 io_errors=0 hal=0x00000000 write_refused=0 RESULT=OK
+[READY] c=one 640x480 snapshot+new JPG (1/30 used); v=read-only verify IMG*.JPG+CAM*.BMP
+» c
+« [SHOT] n=2/30 start since_stream_ms=104520
+[MOUNT] SDIO 1-bit 4MHz FR=0
+[AE] n=2 exposure=0x03750 gain=0x0F8 read-only diagnostic
+[CAP] n=2 640x480 JPEG received=6864 buf=98304 used_pct=7 ndtr=22860 frame=1 overflow=0 dc=0x19 dm=0x0000 fifo_nonempty=0 capture=0 dma_stopped=1 guards=OK ms=383 timeout=0 jpeg=OK soi_at=0 jpeg_bytes=6861 jpeg_crc=D64897C3 OK
+[JPG] n=2 file=IMG00005.JPG bytes=6861 read_bytes=6861 expected_crc=D64897C3 read_crc=D64897C3 ms=82 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[SHOT] n=2/30 file=IMG00005.JPG jpeg_bytes=6861 jpeg_crc=D64897C3 file_crc=D64897C3 stage=verified unmount_FR=0 io_errors=0 hal=0x00000000 write_refused=0 RESULT=OK
+[READY] c=one 640x480 snapshot+new JPG (2/30 used); v=read-only verify IMG*.JPG+CAM*.BMP

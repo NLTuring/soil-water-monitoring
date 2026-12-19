@@ -1,0 +1,931 @@
+Radial TapeEmboss Tape
+XA CONNECTOR
+2.5mm pitch/Disconnectable Crimp style connectors 
+%  NJO
+
+
+NJO
+П
+ 
+ʢʣ
+ʢʣ
+
+
+
+ʶ
+ʶ
+ʶ
+ʶ
+ʶ
+ʴ
+ɹ
+П
+ʢʣ
+ʢʣ
+ ʶʴɹ П П
+ʶ
+ʴ
+ɹ
+ ʶ ʶ
+
+ʴ
+ɹ
+ʶ
+ʶ
+ʶ
+ʶ
+ʶ
+ʶ
+ʶ
+ʶ
+ʶ"
+ʶ
+
+ʶ
+
+ʶ
+
+ʶ
+
+ʢʣ ʢʣ ʢʣ
+ʢʣ
+• Secure lock device
+• Solder crack preventive material
+• Low insertion force
+• Insertion guide mechanism
+• Applicable to automatic board mounting 
+machine
+• Polarizing boss
+Specifications –––––––––––––––––––
+• Current rating:  3 A  AC   DC (AWG #22, #20)
+• Voltage rating:  250 V  AC   DC
+• Temperature range: -25˚C to +85˚C
+(including temperature rise in applying
+electrical current) 
+• Contact resistance: Initial value/ 10 m Ω max.
+After environmental tests/ 20 mΩ max.
+• Insulation resistance:  1,000 MΩ min.
+• Withstanding voltage:  1,000 VAC/minute
+• Applicable wire:  AWG #28 to #20
+• Applicable PC board thickness: 1.6 mm 
+* Refer to "General Instruction and Notice when using 
+Terminals and Connectors" at the end of this catalog.
+* Contact JST for details.
+* Compliant with RoHS.
+Standards–––––––––––––––––––––––
+0 Recognized E 60389
+1Certified LR 20812
+2R9851220
+Side entry typeTop entry type 
+Top entry type 
+with a bosswithout a boss
+Dimension D: Refer to the Model No. chart of header side entry type.
+ʪThrough-hole typeʫ
+ʪSMT typeʫ
+Note: 1. The above figure is the figure viewed from the connector mounting side .
+2. Tolerances are non-cumulative: ±0.05 mm for all centers.
+3. Hole dimensions differ according to the type of PC board and piercing method.
+The dimensions above should serve as a guideline. Contact JST for details.
+1
+PC board layout and Assembly layout
+XA CONNECTOR
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+XAP-02V-1
+XAP-03V-1
+XAP-04V-1
+XAP-05V-1
+XAP-06V-1
+XAP-07V-1
+XAP-08V-1
+XAP-09V-1
+XAP-10V-1
+XAP-11V-1
+XAP-12V-1
+XAP-13V-1
+XAP-14V-1
+XAP-15V-1
+ʕ
+XAP-20V-1
+XARP-02V
+XARP-03V
+XARP-04V
+XARP-05V
+XARP-06V
+XARP-07V
+XARP-08V
+XARP-09V
+XARP-10V
+XARP-11V
+XARP-12V
+XARP-13V
+XARP-14V
+XARP-15V
+XARP-18V
+ʕ
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ʕ
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ʕ
+"
+#
+
+
+
+ 
+Circuit No.1
+Circuit No.1 
+ 
+
+#
+"
+
+Retainer mountable type
+Standard type
+
+
+  
+Material and Finish
+ʙ
+ʙ
+ʙ
+ʙ
+ʙ
+ʙ
+ʙ
+ʙ
+ʙ
+SXA-001T-P0.6
+SXA-01T-P0.6
+SXA-001T-P0.6L
+Phosphor bronze, tin-plated (reflow treatment)
+
+
+
+Model No. Applicable wiremm2 AWG# Q'ty/reelInsulation O.D. (mm)
+Contact
+RoHS compliance
+Note :1. SXA-001T-P0.6L is low-insertion force type contact, for easier
+insertion/withdrawal, which would be less resistant to the vibration.
+The crimp height is different from the standard contact.
+Note :2. Contact JST for gold-plated products. 
+Housing
+RoHS compliance
+<For reference> As the color identification, 
+the following alphabet shall be put in the underlined part.
+For availability, delivery and minimum order quantity, contact JST.
+<Standard type>
+ex. XAP-02V-1-oo-
+(blank)…natural (white)
+K…black   R…red   E…blue   Y…yellow   L…lemon yellow
+M…green   O…orange   N…brown   H…gray   P…purple   
+LE…light blue   PK…pink   FY…vivid yellow   Z…ivory
+<Retainer mountable type>
+ex. XARP-02V-oo
+(blank)…natural (white)
+K…black   R…red   E…blue   L…lemon yellow
+$POUBDU $SJNQBQQMJDBUPS %JFT $SJNQBQQMJDBUPSXJUIEJFT"QQMJDBUPSCrimpingmachine
+SXA-01T-P0.6 "1,/
+.,4-
+.,44$
+.,49".
+4$49".
+"1-.,49".
+"1-4$49".
+$POUBDU $SJNQBQQMJDBUPS %JFT $SJNQBQQMJDBUPSXJUIEJFT"QQMJDBUPSCrimpingmachine
+SXA-001T-P0.6
+.,4-
+.,44$
+.,49".
+4$49".
+SXA-001T-P0.6L
+.,4-
+.,44$
+.,49"-
+4$49"-
+"1-.,49".
+"1-4$49".
+"1-.,49"-
+"1-4$49"-
+"1,/
+Note :1. *Strip-crimp applicator
+Note :2. Contact JST for fully automatic crimping applicator.
+2
+"#
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+B02B-XASK-1
+B03B-XASK-1
+B04B-XASK-1
+B05B-XASK-1
+B06B-XASK-1
+B07B-XASK-1
+B08B-XASK-1
+B09B-XASK-1
+B10B-XASK-1
+B11B-XASK-1
+B12B-XASK-1
+B13B-XASK-1
+B14B-XASK-1
+B15B-XASK-1
+B20B-XASK-1
+B02B-XASK-1-A
+B03B-XASK-1-A
+B04B-XASK-1-A
+B05B-XASK-1-A
+B06B-XASK-1-A
+B07B-XASK-1-A
+B08B-XASK-1-A
+B09B-XASK-1-A
+B10B-XASK-1-A
+B11B-XASK-1-A
+B12B-XASK-1-A
+B13B-XASK-1-A
+B14B-XASK-1-A
+B15B-XASK-1-A
+B20B-XASK-1-A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"
+П
+#
+
+
+П
+
+
+
+
+
+Circuit No.1
+) +45
+# 
+" 
+
+
+П
+
+
+
+Circuit No.1
+Circuit
+No.1 Mark
+#
+"
+
+
+
+П
+
+Circuit No.1
+XA CONNECTOR
+"#%
+S02B-XASS-1
+S03B-XASK-1
+S04B-XASK-1
+S05B-XASK-1
+S06B-XASK-1
+S07B-XASK-1
+S08B-XASK-1
+S09B-XASK-1
+S10B-XASK-1
+S11B-XASK-1
+S12B-XASK-1
+S13B-XASK-1
+S14B-XASK-1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+A
+2.5
+2.5 7.8
+0.95
+XMS-02V
+XMS-03V
+XMS-04V
+XMS-05V
+XMS-06V
+XMS-07V
+XMS-08V
+XMS-09V
+XMS-10V
+XMS-11V
+XMS-12V
+XMS-13V
+XMS-14V
+XMS-15V
+Retainer
+RoHS compliance
+Through-hole type shrouded header
+Top entry type 
+without a boss
+Top entry type 
+with a boss
+Side entry type 
+with a hook
+RoHS compliance This product displays (LF)(SN) on a label.
+Note: Contact JST for gold-plated products.
+RoHS compliance This product displays (LF)(SN) on a label.
+Note: 1. Dimension D…See PC board layout.
+2. Contact JST for gold-plated products.
+<For reference> As the color identification, 
+the following alphabet shall be put in the underlined part.
+For availability, delivery and minimum order quantity, contact JST.
+ex. S02B-XASK-1-
+S…natural (ivory)
+K…black   R…red   E…blue   M…green   Y…yellow
+3
+XA CONNECTOR
+"#
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+B02B-XASK-1N
+B03B-XASK-1N
+B04B-XASK-1N
+B05B-XASK-1N
+B06B-XASK-1N
+B07B-XASK-1N
+B08B-XASK-1N
+B09B-XASK-1N
+B10B-XASK-1N
+B11B-XASK-1N
+B12B-XASK-1N
+B13B-XASK-1N
+B14B-XASK-1N
+B15B-XASK-1N
+B18B-XASK-1N
+B02B-XASK-1N-A
+B03B-XASK-1N-A
+B04B-XASK-1N-A
+B05B-XASK-1N-A
+B06B-XASK-1N-A
+B07B-XASK-1N-A
+B08B-XASK-1N-A
+B09B-XASK-1N-A
+B10B-XASK-1N-A
+B11B-XASK-1N-A
+B12B-XASK-1N-A
+B13B-XASK-1N-A
+B14B-XASK-1N-A
+B15B-XASK-1N-A
+ʕ
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"
+П
+#
+
+
+П
+
+
+
+
+
+Circuit No.1
+) +45
+# 
+"
+П
+
+Circuit No.1
+Circuit
+No.1 Mark
+#
+"
+
+
+
+П
+
+Circuit No.1
+"#
+
+
+
+
+
+
+
+
+
+
+
+
+
+S02B-XASS-1N-BN
+S03B-XASS-1N-BN
+S04B-XASS-1N-BN
+S05B-XASS-1N-BN
+S06B-XASS-1N-BN
+S07B-XASS-1N-BN
+S08B-XASS-1N-BN
+S09B-XASS-1N-BN
+S10B-XASS-1N-BN
+S11B-XASS-1N-BN
+S12B-XASS-1N-BN
+S13B-XASS-1N-BN
+S14B-XASS-1N-BN
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+N type
+Through-hole type shrouded header
+Top entry type 
+without a boss
+Side entry type 
+without a hook
+Top entry type 
+with a boss RoHS compliance This product displays (LF)(SN) on a label.
+<For reference> As the color identification, 
+the following alphabet shall be put in the underlined part.
+For availability, delivery and minimum order quantity, contact JST.
+ex. B02B-XASK-1N-A-
+S…natural (white)
+K…black   R…red   E…blue   Y…yellow   L…lemon yellow
+M…green   O…orange   N…brown   H…gray   P…purple  
+LE…light blue   PK…pink   FY…vivid yellow  
+RoHS compliance This product displays (LF)(SN) on a label.
+Note: 1. As for side entry type, we recommend to use a product with a boss
+(hook) because stress is applied directly to fillet part when handling
+the wire. When using the side entry type product without a boss
+(hook), please handle the wire with care.
+4
+XA CONNECTOR
+
+
+#
+"
+Пɹ
+
+
+
+Circuit
+No.1
+"#
+
+
+
+
+
+
+
+B02B-XASS-1-T
+B03B-XASS-1-T
+B04B-XASS-1-T
+B05B-XASS-1-T
+B06B-XASS-1-T
+B07B-XASS-1-T
+B08B-XASS-1-T
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ʵ
+B03B-XASS-1-A-T
+B04B-XASS-1-A-T  
+B05B-XASS-1-A-T
+B06B-XASS-1-A-T
+B07B-XASS-1-A-T
+B08B-XASS-1-A-T
+
+
+
+
+#
+"
+Пɹ
+
+
+
+
+Circuit
+No.1
+"#
+
+
+
+
+
+
+
+
+
+
+
+BM02B-XASS-TF
+BM03B-XASS-TF
+BM04B-XASS-TF
+BM05B-XASS-TF
+BM06B-XASS-TF
+BM07B-XASS-TF
+BM08B-XASS-TF
+BM09B-XASS-TF
+BM12B-XASS-TF
+BM13B-XASS-TF
+BM15B-XASS-TF
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Circuit No.1"
+# 
+
+
+ 
+Circuit No.1
+#
+"
+
+
+
+ 
+
+
+
+
+
+П
+<2 circuits>
+<3 to 9, 12, 13, 15 circuits>
+SMT type shrouded header
+RoHS compliance This product displays (LF)(SN) on a label.
+<For reference> As the color identification, 
+the following alphabet shall be put in the underlined part.
+For availability, delivery and minimum order quantity, contact JST.
+ex. BM02B-XASS-TF-
+S…natural 
+K…black   R…red   E…blue 
+Through-hole type shrouded header on radial-tape
+Top entry type 
+without a boss
+Top entry type 
+with a boss
+RoHS compliance This product displays (LF)(SN) on a label.
+<For reference> As the color identification, 
+the following alphabet shall be put in the underlined part.
+For availability, delivery and minimum order quantity, contact JST.
+ex. B03B-XASS-1-A-T-
+S…natural (ivory)
+R…red   E…blue   M…green
+Taping specifications
+Note: Conforms to JIC C 0806 of "Tape packaging of components with
+unidirectional leads on continuous tapes".
+5
+6
+XA CONNECTOR
+Packaging specifications
+TERMINALS & CONNECTORS
+R
+D
+H
+W
+-FBEFSUBQF5BJMUBQF
+Flat pack (zigzag folded)
+24 indexing holes per fold (304.8 mm)
+316(̬)ʷ45(̙)ʷ330(̝) mm
+1,000 pcs./box
+   500 pcs./box
+19.05 mm
+2, 3 circuits
+4ʙ8 circuits
+Package type
+Distance between folds
+Box size
+%JTUBODFCFUXFFOUIFFOEPGUIFUBQFBOE
+UIFGJSTUDPOOFDUPSTDFOUFSMJOF	FJUIFSFOE
+Quantity
+Distance between the end of the tape and
+the first connector's center line (either end)
+Note: Products of different packaging specifications are also available. 
+Contact JST for details.

@@ -1,0 +1,62 @@
+control.c sha256 c573b269528cac333ef359441a37dbf548d2f19d6d84cff9cff1c3b6a82c2a7f
+review_host.c
+store.c
+gps.c
+invariants.c
+media_v1.c
+photo_v1.c
+a3_codec.c
+monocypher.c
+tf_logic.c
+ff.c
+正在生成代码...
+BOOT=2 active=1 authorized=3 review=0 phase=3 n=464 high=104 starts=0 tip=4
+pre-boot ["S1","B1","S2","K2","V3","v3","Q4","S4","K5","V5","v6","L7","G6","g8","G7","g9","S1","B1","S2","K2","Q3","S3","K4","V4","v5","V5","v6","G6","e7"] 65010203cb01000069000000d001000006000000 {"boot":2,"ms":0,"utc":1797383000,"active":1,"ready":1,"checked":1,"up":6,"down":7,"op":0,"planned":0,"installed":1,"permit_ok":0,"starts":0,"invoked":0,"writable":1,"mediaReady":0,"generation":5,"high":104,"highest_n":464,"last":104,"max_n":464,"unconfirmed":0,"policy":7,"mask":3,"originalPolicy":7,"cmd":105,"expiry":1797383030,"requested":1797383000,"local":459,"n":464,"phase":3,"review":3,"nextId":460,"queued":0,"job":0,"count":0,"groupSource":0,"minute":0,"version":7,"brightness":80,"uploaded":90,"L":"4c76e3216b69000000","salt":"0afae0c35549acac9587ae2933f4446e","tip":"66e2c8e5ed710cb8728dfb3daca1437ed083959a9e4234aec4dd0f9b53ef26f7"}
+BOOT=3 active=0 authorized=0 review=3 phase=3 n=464 high=104 starts=0 tip=5
+BOOT=4 active=0 authorized=0 review=3 phase=3 n=464 high=104 starts=0 tip=5
+PASS NUMBER_MISMATCH/main 29 frames {"sent":1,"numbers":0,"reserved":0,"bound":0,"accepted":0,"confirmed":0,"review":1}
+BOOT=2 active=1 authorized=3 review=0 phase=3 n=464 high=104 starts=0 tip=4
+pre-boot ["S1","B1","S2","K2","V3","v3","Q4","S4","K5","V5","v6","L7","G6","g8","G7","g9","S1","B1","S2","K2","Q3","S3","K4","V4","v5","V5","v6","G6","e7"] 65010203cb01000069000000d001000006000000 {"boot":2,"ms":0,"utc":1797383000,"active":1,"ready":1,"checked":1,"up":6,"down":7,"op":0,"planned":0,"installed":1,"permit_ok":0,"starts":0,"invoked":0,"writable":1,"mediaReady":0,"generation":5,"high":104,"highest_n":464,"last":104,"max_n":464,"unconfirmed":0,"policy":7,"mask":3,"originalPolicy":7,"cmd":105,"expiry":1797383030,"requested":1797383000,"local":459,"n":464,"phase":3,"review":3,"nextId":460,"queued":0,"job":0,"count":0,"groupSource":0,"minute":0,"version":7,"brightness":80,"uploaded":90,"L":"4c76e3216b69000000","salt":"1f3b9566a223f0df4ee160bcbdd15d57","tip":"66e2c8e5ed710cb8728dfb3daca1437ed083959a9e4234aec4dd0f9b53ef26f7"}
+BOUNDARY NUMBER_MISMATCH/PHOTO 0 mediaReady 0 generation 5 -> 5 nextId 460 queued 0 source 0 config 7 uploaded 90
+BOOT=3 active=0 authorized=0 review=3 phase=3 n=464 high=104 starts=0 tip=5
+PASS NUMBER_MISMATCH/PHOTO 29 frames {"sent":1,"numbers":0,"reserved":0,"bound":0,"accepted":0,"confirmed":0,"review":1}
+BOOT=2 active=1 authorized=3 review=0 phase=3 n=464 high=104 starts=0 tip=4
+pre-boot ["S1","B1","S2","K2","V3","v3","Q4","S4","K5","V5","v6","L7","G6","g8","G7","g9","S1","B1","S2","K2","Q3","S3","K4","V4","v5","V5","v6","G6","e7"] 65010203cb01000069000000d001000006000000 {"boot":2,"ms":0,"utc":1797383000,"active":1,"ready":1,"checked":1,"up":6,"down":7,"op":0,"planned":0,"installed":1,"permit_ok":0,"starts":0,"invoked":0,"writable":1,"mediaReady":0,"generation":5,"high":104,"highest_n":464,"last":104,"max_n":464,"unconfirmed":0,"policy":7,"mask":3,"originalPolicy":7,"cmd":105,"expiry":1797383030,"requested":1797383000,"local":459,"n":464,"phase":3,"review":3,"nextId":460,"queued":0,"job":0,"count":0,"groupSource":0,"minute":0,"version":7,"brightness":80,"uploaded":90,"L":"4c76e3216b69000000","salt":"b0cf7d606f3326964d8d3bb3cb6b0542","tip":"66e2c8e5ed710cb8728dfb3daca1437ed083959a9e4234aec4dd0f9b53ef26f7"}
+BOUNDARY NUMBER_MISMATCH/POLL 0 mediaReady 0 generation 5 -> 5 nextId 460 queued 0 source 0 config 7 uploaded 90
+BOOT=3 active=0 authorized=0 review=3 phase=3 n=464 high=104 starts=0 tip=5
+PASS NUMBER_MISMATCH/POLL 29 frames {"sent":1,"numbers":0,"reserved":0,"bound":0,"accepted":0,"confirmed":0,"review":1}
+BOOT=2 active=1 authorized=3 review=0 phase=3 n=464 high=104 starts=0 tip=4
+pre-boot ["S1","B1","S2","K2","V3","v3","Q4","S4","K5","V5","v6","L7","G6","g8","G7","g9","S1","B1","S2","K2","Q3","S3","K4","V4","v5","V5","v6","G6","e7"] 65010203cb01000069000000d001000006000000 {"boot":2,"ms":0,"utc":1797383000,"active":1,"ready":1,"checked":1,"up":6,"down":7,"op":0,"planned":0,"installed":1,"permit_ok":0,"starts":0,"invoked":0,"writable":1,"mediaReady":0,"generation":5,"high":104,"highest_n":464,"last":104,"max_n":464,"unconfirmed":0,"policy":7,"mask":3,"originalPolicy":7,"cmd":105,"expiry":1797383030,"requested":1797383000,"local":459,"n":464,"phase":3,"review":3,"nextId":460,"queued":0,"job":0,"count":0,"groupSource":0,"minute":0,"version":7,"brightness":80,"uploaded":90,"L":"4c76e3216b69000000","salt":"f11c09fb71430aee9adbb82316921ad8","tip":"66e2c8e5ed710cb8728dfb3daca1437ed083959a9e4234aec4dd0f9b53ef26f7"}
+BOUNDARY NUMBER_MISMATCH/CONFIG 0 mediaReady 0 generation 5 -> 5 nextId 460 queued 0 source 0 config 7 uploaded 90
+BOOT=3 active=0 authorized=0 review=3 phase=3 n=464 high=104 starts=0 tip=5
+PASS NUMBER_MISMATCH/CONFIG 29 frames {"sent":1,"numbers":0,"reserved":0,"bound":0,"accepted":0,"confirmed":0,"review":1}
+BOOT=2 active=1 authorized=3 review=0 phase=3 n=464 high=104 starts=0 tip=4
+pre-boot ["S1","B1","S2","K2","V3","v3","Q4","S4","K5","V5","v6","L7","G6","g8","G7","g9","S1","B1","S2","K2","Q3","S3","K4","V4","v5","V5","v6","G6","e7"] 65010203cb01000069000000d001000006000000 {"boot":2,"ms":0,"utc":1797383000,"active":1,"ready":1,"checked":1,"up":6,"down":7,"op":0,"planned":0,"installed":1,"permit_ok":0,"starts":0,"invoked":0,"writable":1,"mediaReady":0,"generation":5,"high":104,"highest_n":464,"last":104,"max_n":464,"unconfirmed":0,"policy":7,"mask":3,"originalPolicy":7,"cmd":105,"expiry":1797383030,"requested":1797383000,"local":459,"n":464,"phase":3,"review":3,"nextId":460,"queued":0,"job":0,"count":0,"groupSource":0,"minute":0,"version":7,"brightness":80,"uploaded":90,"L":"4c76e3216b69000000","salt":"6dcf36bc08c5660531dca10fb2d303ef","tip":"66e2c8e5ed710cb8728dfb3daca1437ed083959a9e4234aec4dd0f9b53ef26f7"}
+BOUNDARY NUMBER_MISMATCH/MEDIA 0 mediaReady 0 generation 5 -> 5 nextId 460 queued 0 source 0 config 7 uploaded 90
+BOOT=3 active=0 authorized=0 review=3 phase=3 n=464 high=104 starts=0 tip=5
+PASS NUMBER_MISMATCH/MEDIA 29 frames {"sent":1,"numbers":0,"reserved":0,"bound":0,"accepted":0,"confirmed":0,"review":1}
+BOOT=2 active=1 authorized=3 review=0 phase=3 n=464 high=104 starts=0 tip=4
+pre-boot ["S1","B1","S2","K2","V3","v3","Q4","S4","K5","V5","v6","L7","G6","g8","G7","g9","S1","B1","S2","K2","Q3","S3","K4","V4","v5","V5","v6","G6","e7"] 65010208cb01000069000000d001000006000000 {"boot":2,"ms":0,"utc":1797383000,"active":1,"ready":1,"checked":1,"up":6,"down":7,"op":0,"planned":0,"installed":1,"permit_ok":0,"starts":0,"invoked":0,"writable":1,"mediaReady":0,"generation":5,"high":104,"highest_n":464,"last":104,"max_n":464,"unconfirmed":0,"policy":7,"mask":3,"originalPolicy":7,"cmd":105,"expiry":1797383030,"requested":1797383000,"local":459,"n":464,"phase":3,"review":8,"nextId":460,"queued":0,"job":0,"count":0,"groupSource":0,"minute":0,"version":7,"brightness":80,"uploaded":90,"L":"4c76e3216b69000000","salt":"e9a841086a3fe68bc93608a749a3a3c2","tip":"8f890c13f0073cc8633f7b87f2a9294934d496a8a7bb86dd1948cad78e53bb28"}
+BOOT=3 active=0 authorized=0 review=8 phase=3 n=464 high=104 starts=0 tip=5
+BOOT=4 active=0 authorized=0 review=8 phase=3 n=464 high=104 starts=0 tip=5
+PASS REVIEW/main 29 frames {"sent":1,"numbers":1,"reserved":1,"bound":1,"accepted":0,"confirmed":0,"review":1}
+BOOT=2 active=1 authorized=3 review=0 phase=3 n=464 high=104 starts=0 tip=4
+pre-boot ["S1","B1","S2","K2","V3","v3","Q4","S4","K5","V5","v6","L7","G6","g8","G7","g9","S1","B1","S2","K2","Q3","S3","K4","V4","v5","V5","v6","G6","e7"] 65010208cb01000069000000d001000006000000 {"boot":2,"ms":0,"utc":1797383000,"active":1,"ready":1,"checked":1,"up":6,"down":7,"op":0,"planned":0,"installed":1,"permit_ok":0,"starts":0,"invoked":0,"writable":1,"mediaReady":0,"generation":5,"high":104,"highest_n":464,"last":104,"max_n":464,"unconfirmed":0,"policy":7,"mask":3,"originalPolicy":7,"cmd":105,"expiry":1797383030,"requested":1797383000,"local":459,"n":464,"phase":3,"review":8,"nextId":460,"queued":0,"job":0,"count":0,"groupSource":0,"minute":0,"version":7,"brightness":80,"uploaded":90,"L":"4c76e3216b69000000","salt":"22a373f6f132d8d4eadc1c8ff83994f7","tip":"8f890c13f0073cc8633f7b87f2a9294934d496a8a7bb86dd1948cad78e53bb28"}
+BOUNDARY REVIEW/PHOTO 0 mediaReady 0 generation 5 -> 5 nextId 460 queued 0 source 0 config 7 uploaded 90
+BOOT=3 active=0 authorized=0 review=8 phase=3 n=464 high=104 starts=0 tip=5
+PASS REVIEW/PHOTO 29 frames {"sent":1,"numbers":1,"reserved":1,"bound":1,"accepted":0,"confirmed":0,"review":1}
+BOOT=2 active=1 authorized=3 review=0 phase=3 n=464 high=104 starts=0 tip=4
+pre-boot ["S1","B1","S2","K2","V3","v3","Q4","S4","K5","V5","v6","L7","G6","g8","G7","g9","S1","B1","S2","K2","Q3","S3","K4","V4","v5","V5","v6","G6","e7"] 65010208cb01000069000000d001000006000000 {"boot":2,"ms":0,"utc":1797383000,"active":1,"ready":1,"checked":1,"up":6,"down":7,"op":0,"planned":0,"installed":1,"permit_ok":0,"starts":0,"invoked":0,"writable":1,"mediaReady":0,"generation":5,"high":104,"highest_n":464,"last":104,"max_n":464,"unconfirmed":0,"policy":7,"mask":3,"originalPolicy":7,"cmd":105,"expiry":1797383030,"requested":1797383000,"local":459,"n":464,"phase":3,"review":8,"nextId":460,"queued":0,"job":0,"count":0,"groupSource":0,"minute":0,"version":7,"brightness":80,"uploaded":90,"L":"4c76e3216b69000000","salt":"0bfef5859607e07f2dff477e0fa89d8b","tip":"8f890c13f0073cc8633f7b87f2a9294934d496a8a7bb86dd1948cad78e53bb28"}
+BOUNDARY REVIEW/POLL 0 mediaReady 0 generation 5 -> 5 nextId 460 queued 0 source 0 config 7 uploaded 90
+BOOT=3 active=0 authorized=0 review=8 phase=3 n=464 high=104 starts=0 tip=5
+PASS REVIEW/POLL 29 frames {"sent":1,"numbers":1,"reserved":1,"bound":1,"accepted":0,"confirmed":0,"review":1}
+BOOT=2 active=1 authorized=3 review=0 phase=3 n=464 high=104 starts=0 tip=4
+pre-boot ["S1","B1","S2","K2","V3","v3","Q4","S4","K5","V5","v6","L7","G6","g8","G7","g9","S1","B1","S2","K2","Q3","S3","K4","V4","v5","V5","v6","G6","e7"] 65010208cb01000069000000d001000006000000 {"boot":2,"ms":0,"utc":1797383000,"active":1,"ready":1,"checked":1,"up":6,"down":7,"op":0,"planned":0,"installed":1,"permit_ok":0,"starts":0,"invoked":0,"writable":1,"mediaReady":0,"generation":5,"high":104,"highest_n":464,"last":104,"max_n":464,"unconfirmed":0,"policy":7,"mask":3,"originalPolicy":7,"cmd":105,"expiry":1797383030,"requested":1797383000,"local":459,"n":464,"phase":3,"review":8,"nextId":460,"queued":0,"job":0,"count":0,"groupSource":0,"minute":0,"version":7,"brightness":80,"uploaded":90,"L":"4c76e3216b69000000","salt":"5b99ea9fec11a737e53422a9168b6b78","tip":"8f890c13f0073cc8633f7b87f2a9294934d496a8a7bb86dd1948cad78e53bb28"}
+BOUNDARY REVIEW/CONFIG 0 mediaReady 0 generation 5 -> 5 nextId 460 queued 0 source 0 config 7 uploaded 90
+BOOT=3 active=0 authorized=0 review=8 phase=3 n=464 high=104 starts=0 tip=5
+PASS REVIEW/CONFIG 29 frames {"sent":1,"numbers":1,"reserved":1,"bound":1,"accepted":0,"confirmed":0,"review":1}
+BOOT=2 active=1 authorized=3 review=0 phase=3 n=464 high=104 starts=0 tip=4
+pre-boot ["S1","B1","S2","K2","V3","v3","Q4","S4","K5","V5","v6","L7","G6","g8","G7","g9","S1","B1","S2","K2","Q3","S3","K4","V4","v5","V5","v6","G6","e7"] 65010208cb01000069000000d001000006000000 {"boot":2,"ms":0,"utc":1797383000,"active":1,"ready":1,"checked":1,"up":6,"down":7,"op":0,"planned":0,"installed":1,"permit_ok":0,"starts":0,"invoked":0,"writable":1,"mediaReady":0,"generation":5,"high":104,"highest_n":464,"last":104,"max_n":464,"unconfirmed":0,"policy":7,"mask":3,"originalPolicy":7,"cmd":105,"expiry":1797383030,"requested":1797383000,"local":459,"n":464,"phase":3,"review":8,"nextId":460,"queued":0,"job":0,"count":0,"groupSource":0,"minute":0,"version":7,"brightness":80,"uploaded":90,"L":"4c76e3216b69000000","salt":"01ac96a3d933a930a002e1065be9a546","tip":"8f890c13f0073cc8633f7b87f2a9294934d496a8a7bb86dd1948cad78e53bb28"}
+BOUNDARY REVIEW/MEDIA 0 mediaReady 0 generation 5 -> 5 nextId 460 queued 0 source 0 config 7 uploaded 90
+BOOT=3 active=0 authorized=0 review=8 phase=3 n=464 high=104 starts=0 tip=5
+PASS REVIEW/MEDIA 29 frames {"sent":1,"numbers":1,"reserved":1,"bound":1,"accepted":0,"confirmed":0,"review":1}

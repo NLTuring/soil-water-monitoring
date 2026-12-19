@@ -1,0 +1,16 @@
+{
+  "name": "station-a3-bridge",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test bridge.test.mjs"
+  },
+  "dependencies": {
+    "@noble/ciphers": "2.5.0",
+    "jpeg-js": "0.4.4"
+  }
+}

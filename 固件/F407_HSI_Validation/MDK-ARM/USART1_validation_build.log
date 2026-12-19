@@ -1,0 +1,41 @@
+Build time: 2026-12-02T10:55:07
+Full rebuild via installed Keil ARMCC 5 tools; no target programming.
+Variant: default; defines: USE_HAL_DRIVER,STM32F407xx
+Compiling startup_stm32f407xx.s
+Compiling main.c
+Compiling gpio.c
+Compiling usart.c
+Compiling usart1_test.c
+Compiling rs485_probe_test.c
+Compiling air780_at_test.c
+Compiling probe_air_chain.c
+Compiling air780_mqtt.c
+Compiling gnss_g2.c
+Compiling cloud_report.c
+Compiling i2c.c
+Compiling ina226_test.c
+Compiling i2c2_gpio_diag.c
+Compiling ina226_bus_diag.c
+Compiling i2c2_static_diag.c
+Compiling stm32f4xx_it.c
+Compiling stm32f4xx_hal_msp.c
+Compiling stm32f4xx_hal_i2c.c
+Compiling stm32f4xx_hal_i2c_ex.c
+Compiling stm32f4xx_hal_uart.c
+Compiling stm32f4xx_hal_rcc.c
+Compiling stm32f4xx_hal_rcc_ex.c
+Compiling stm32f4xx_hal_flash.c
+Compiling stm32f4xx_hal_flash_ex.c
+Compiling stm32f4xx_hal_flash_ramfunc.c
+Compiling stm32f4xx_hal_gpio.c
+Compiling stm32f4xx_hal_dma_ex.c
+Compiling stm32f4xx_hal_dma.c
+Compiling stm32f4xx_hal_pwr.c
+Compiling stm32f4xx_hal_pwr_ex.c
+Compiling stm32f4xx_hal_cortex.c
+Compiling stm32f4xx_hal.c
+Compiling stm32f4xx_hal_exti.c
+Compiling system_stm32f4xx.c
+Linking F407_HSI_Validation.axf
+Program Size: Code=39338 RO-data=6130 RW-data=1084 ZI-data=21428
+Full rebuild succeeded: all source files assembled/compiled, linked, HEX generated.

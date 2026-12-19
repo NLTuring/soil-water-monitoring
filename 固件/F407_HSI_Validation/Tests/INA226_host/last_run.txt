@@ -1,0 +1,32 @@
+﻿Actual source: C:\Users\17922\Documents\STUDY\STM32\STM32_F407_VET6_Project\F407_HSI_Validation\Core\Src\ina226_test.c
+SHA256: 31298DFB7DD18B9AAF16B3FB3F8330B10C32A7049E25784B8921534009161460
+Run time: 2026-11-24 18:12:57 +08:00
+ina226_test.c
+ina226_host.c
+正在生成代码...
+PASS startup_delay (I2C operations=8, sample logs=0, recoveries=0)
+PASS config_identity_revision (I2C operations=8, sample logs=0, recoveries=0)
+PASS conversion_wait (I2C operations=16, sample logs=1, recoveries=0)
+PASS positive_sample (I2C operations=14, sample logs=1, recoveries=0)
+PASS negative_sample (I2C operations=14, sample logs=1, recoveries=0)
+PASS overflow_sample (I2C operations=14, sample logs=1, recoveries=0)
+PASS disconnect_recovery (I2C operations=30, sample logs=2, recoveries=1)
+PASS calibration_reset (I2C operations=14, sample logs=0, recoveries=1)
+PASS conversion_timeout (I2C operations=12, sample logs=0, recoveries=1)
+PASS wrong_manufacturer (I2C operations=1, sample logs=0, recoveries=1)
+PASS wrong_die (I2C operations=2, sample logs=0, recoveries=1)
+PASS readback_mismatch (I2C operations=6, sample logs=0, recoveries=1)
+PASS read_shunt_failure (I2C operations=10, sample logs=0, recoveries=1)
+PASS read_bus_failure (I2C operations=11, sample logs=0, recoveries=1)
+PASS read_current_failure (I2C operations=12, sample logs=0, recoveries=1)
+PASS read_power_failure (I2C operations=13, sample logs=0, recoveries=1)
+PASS read_calibration_failure (I2C operations=14, sample logs=0, recoveries=1)
+PASS i2c_init_recovery (I2C operations=14, sample logs=1, recoveries=1)
+PASS tick_wrap (I2C operations=14, sample logs=1, recoveries=0)
+PASS diagnostic_evidence_recovery (I2C operations=15, sample logs=1, recoveries=1)
+PASS recovery_scl_low (I2C operations=15, sample logs=1, recoveries=3)
+PASS recovery_sda_low (I2C operations=15, sample logs=1, recoveries=3)
+PASS recovery_init_failed (I2C operations=15, sample logs=1, recoveries=3)
+PASS recovery_idle_failed (I2C operations=15, sample logs=1, recoveries=3)
+PASS recovery_retry_tick_wrap (I2C operations=15, sample logs=1, recoveries=1)
+PASS: 25 independent process scenarios. No board/hardware validation performed.

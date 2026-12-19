@@ -1,0 +1,17 @@
+; A1 bench image. LAB contains only a duplicate of the first four vectors.
+; 0x08010000..0x0801FFFF remains unmapped. No OTA code runs in A1.
+LR_LAB 0x08000000 0x00010000 {
+  ER_LAB 0x08000000 0x00010000 {
+    *.o (LAB, +First)
+  }
+}
+LR_APP 0x08020000 0x00060000 {
+  ER_APP 0x08020000 0x00060000 {
+    *.o (RESET, +First)
+    *(InRoot$$Sections)
+    .ANY (+RO)
+  }
+  RW_IRAM1 0x20000000 0x00020000 {
+    .ANY (+RW +ZI)
+  }
+}

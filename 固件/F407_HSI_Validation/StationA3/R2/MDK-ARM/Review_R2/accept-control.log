@@ -1,0 +1,29 @@
+control_host.c
+store.c
+gps.c
+invariants.c
+media_v1.c
+photo_v1.c
+a3_codec.c
+monocypher.c
+tf_logic.c
+ff.c
+正在生成代码...
+S35 active fixture wire=A3.KRILKLeDM_nbfwJsdtVk1QcAAADcV1IRZGuPyLXhL5ZIQBdal9_ZL5Btb5VWQeZqWudLISfSzNEYKxBPZCwhtI0uOWvHRWdH7yAkWjgyBISd-ye6TvmfpNGez9gglIeyIdX9aqyaSb7uP2k1CJyScXljDVtXODCOs-w6rv1BM7CnLP2cuk2W8A
+PASS integrated C replay, S/V/G=18, delivered down=22, lost=#11, L=1 local=459 n=464 starts=1 high=105 K+Q(0) idle
+PASS 17/18 up identical with active G2; #35 differs only at S[5] 03->0B (receiver busy); re-encoded match
+sizeof state=108 journal=820 permit=28 obs=416
+PASS power loss after L before first G -> Q105/K, V/v, query absent, same local, reserve+confirm, one start
+PASS stale P/v, lost final, 9999/10000 ms, no extension of deadline, timeout -> QUERY, Q and P independent, revoke/review regression
+PASS authenticated e reasons 1..11, wrong echoed n, lost mapping/conflict/number reuse -> hold, no new command high
+PASS local wait-for-network, QUERY then CANCEL, local grant starts once without changing remote watermark
+PASS intent cuts pre/post CAS, before/after call, CAS fail/uncertain, 29999->30000/31000/rollback/RTC loss
+PASS all 10: 2 orphan locks, 8 remount -> INTERRUPTED n464, only after-call cut started, never restart; bound-only expiry task=0
+PASS config, photo queue and cursor commits preserve exact pending L across remount
+PASS FAT32 cuts at 12 slot + terminal + 13 ACK commits, before/after publish=52; 26 orphan locks, 12 interrupted, 14 results/cursors; no repeat
+PASS FAT32 G2.1 fix12, insufficient5, timeout; 27/27 byte-identical replays on cold boot; saved cannot replace K; wrong K retained then exact K committed
+PASS no repeated salt after disconnect; B/Q outer tick older; lost probe K after P -> preserve L and rekey before QUERY
+PASS intersection 03->01 and wrong final mask, pre-intent anchor loss, policy replacement, mapping/expiry/history mutation rejected
+PASS 6 additional FAT32 cuts around WAIT/RESERVED/BOUND: 3 orphan locks, 3 require Q+QUERY; no direct reserve or start
+PASS original deadline after absent, main loop with I/O guard, single admission only
+

@@ -1,0 +1,97 @@
+﻿air780_mqtt.c SHA256: AB4221EC2D0545432A2A355DE5FD3D6E3573A9F6CA9C07E629CD6FD45E6A5C8E
+cloud_report.c SHA256: 9C22543806ABFD93C184504B92DF5B4D7F6185EB331DF863145E125E88680890
+rs485_probe_test.c SHA256: 4CBBD0436FB9D3CBF5C6B42F4C55F009D4C3AD5B634D7DBE55B93FC04F779D88
+gnss_g2.c SHA256: 94D33666707985243194DB40C1B5C178E1648625CFC5566D2783E9ED6FE5E259
+air780_mqtt.h SHA256: E90D9BBEA6DF0E0CBB7F053A4ADAFEDDD95A21463072609DE96D2E0CACCB09AD
+cloud_report.h SHA256: FEED64C5765998A77406B54C14A17C1ADD7B065A05E2E7BDBE55C469909A50D9
+app_config.h SHA256: C4FD4ED790676E55CA9E83469A0AE1E8B413D7BE423965FB6668A27ED8C91885
+gnss_g2.h SHA256: 50B74F27D20CF06613E3AC4D30CD253FDAAF489E02A91DE8ECBDE5B751D5790D
+Run time: 2026-12-02 10:54:39 +08:00
+air780_mqtt.c
+cloud_report.c
+rs485_probe_test.c
+cloud_host.c
+正在生成代码...
+air780_mqtt.c
+cloud_report.c
+rs485_probe_test.c
+cloud_host.c
+正在生成代码...
+air780_mqtt.c
+cloud_report.c
+rs485_probe_test.c
+cloud_host.c
+gnss_g2.c
+正在生成代码...
+PASS probe_json_100: online_at=8300ms sessions=1 reports=101 ok=101 valid=101 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=186 ok_valid=101
+PASS hello_stage_b: online_at=8300ms sessions=1 reports=12 ok=12 valid=0 invalid=0 hello=12 dropped=0 lost=0 retries=0 broker_dups=0 pongs=1 at_cmds=38 ok_valid=0
+PASS fragmented_urcs: online_at=11537ms sessions=1 reports=29 ok=29 valid=29 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=68 ok_valid=29
+PASS echo_always: online_at=8300ms sessions=1 reports=12 ok=12 valid=12 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=37 ok_valid=12
+PASS from_r7_flight_mode: online_at=11422ms sessions=1 reports=11 ok=11 valid=11 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=38 ok_valid=11
+PASS radio_stuck_off: online_at=0ms sessions=0 reports=0 ok=0 valid=0 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=40 ok_valid=0
+PASS no_sim: online_at=0ms sessions=0 reports=0 ok=0 valid=0 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=71 ok_valid=0
+PASS no_sim_numeric: online_at=0ms sessions=0 reports=0 ok=0 valid=0 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=36 ok_valid=0
+PASS sim_pin: online_at=0ms sessions=0 reports=0 ok=0 valid=0 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=27 ok_valid=0
+PASS sim_busy_then_ready: online_at=17455ms sessions=1 reports=11 ok=11 valid=11 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=41 ok_valid=11
+PASS register_slow: online_at=42653ms sessions=1 reports=8 ok=8 valid=8 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=53 ok_valid=8
+PASS register_denied: online_at=0ms sessions=0 reports=0 ok=0 valid=0 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=199 ok_valid=0
+PASS roaming: online_at=8300ms sessions=1 reports=12 ok=12 valid=12 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=37 ok_valid=12
+PASS tcp_fail_backoff: online_at=129410ms sessions=2 reports=14 ok=14 valid=14 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=126 ok_valid=14
+PASS tcp_silent: online_at=60300ms sessions=1 reports=6 ok=6 valid=6 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=44 ok_valid=6
+PASS connack_error: online_at=21279ms sessions=1 reports=10 ok=10 valid=10 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=53 ok_valid=10
+PASS connack_silent: online_at=35989ms sessions=1 reports=9 ok=9 valid=9 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=50 ok_valid=9
+PASS suback_silent: online_at=36392ms sessions=1 reports=9 ok=9 valid=9 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=51 ok_valid=9
+PASS puback_lost: online_at=8300ms sessions=1 reports=30 ok=30 valid=30 invalid=0 hello=0 dropped=0 lost=0 retries=4 broker_dups=4 pongs=0 at_cmds=71 ok_valid=30
+PASS puback_late: online_at=8300ms sessions=1 reports=30 ok=30 valid=30 invalid=0 hello=0 dropped=0 lost=0 retries=7 broker_dups=7 pongs=0 at_cmds=84 ok_valid=30
+PASS stale_puback: online_at=8300ms sessions=1 reports=12 ok=12 valid=12 invalid=0 hello=0 dropped=0 lost=0 retries=1 broker_dups=1 pongs=0 at_cmds=38 ok_valid=12
+PASS link_closed: online_at=8300ms sessions=3 reports=26 ok=26 valid=26 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=93 ok_valid=26
+PASS pdp_deact: online_at=8300ms sessions=2 reports=12 ok=12 valid=12 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=54 ok_valid=12
+PASS session_lost_silently: online_at=8300ms sessions=2 reports=15 ok=14 valid=15 invalid=0 hello=0 dropped=1 lost=1 retries=0 broker_dups=0 pongs=0 at_cmds=61 ok_valid=14
+PASS modem_restart: online_at=8300ms sessions=2 reports=12 ok=11 valid=12 invalid=0 hello=0 dropped=1 lost=1 retries=0 broker_dups=0 pongs=0 at_cmds=56 ok_valid=11
+PASS mqtt_wedged: online_at=8300ms sessions=2 reports=40 ok=33 valid=40 invalid=0 hello=0 dropped=7 lost=6 retries=2 broker_dups=0 pongs=0 at_cmds=138 ok_valid=33
+PASS mqtt_wedged_reset_ok_lost: online_at=8300ms sessions=2 reports=40 ok=33 valid=40 invalid=0 hello=0 dropped=7 lost=6 retries=2 broker_dups=0 pongs=0 at_cmds=138 ok_valid=33
+PASS mqtt_wedged_reset_refused: online_at=8300ms sessions=1 reports=40 ok=3 valid=40 invalid=0 hello=0 dropped=36 lost=35 retries=2 broker_dups=0 pongs=0 at_cmds=215 ok_valid=3
+PASS slow_boot: online_at=12300ms sessions=1 reports=11 ok=11 valid=11 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=36 ok_valid=11
+PASS mcu_reset_session_kept: online_at=8300ms sessions=1 reports=12 ok=12 valid=12 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=37 ok_valid=12
+PASS downlinks: online_at=8300ms sessions=1 reports=18 ok=18 valid=18 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=6 at_cmds=53 ok_valid=18
+PASS msub_hazards: online_at=8300ms sessions=1 reports=16 ok=16 valid=16 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=45 ok_valid=16
+PASS uart_faults: online_at=8300ms sessions=1 reports=12 ok=12 valid=12 invalid=0 hello=0 dropped=0 lost=0 retries=2 broker_dups=2 pongs=0 at_cmds=41 ok_valid=12
+PASS tx_never_completes: online_at=8300ms sessions=1 reports=12 ok=12 valid=12 invalid=0 hello=0 dropped=0 lost=0 retries=1 broker_dups=0 pongs=0 at_cmds=39 ok_valid=12
+PASS ore_during_connect: online_at=19604ms sessions=1 reports=11 ok=11 valid=11 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=47 ok_valid=11
+PASS slow_reply_within_timeout: online_at=11190ms sessions=1 reports=11 ok=11 valid=11 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=36 ok_valid=11
+PASS late_reply_drained: online_at=8300ms sessions=1 reports=12 ok=12 valid=12 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=37 ok_valid=12
+PASS log_queue_full: online_at=8300ms sessions=1 reports=12 ok=12 valid=12 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=37 ok_valid=12
+PASS uart4_init_failed: online_at=0ms sessions=0 reports=0 ok=0 valid=0 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=0 ok_valid=0
+PASS keys: online_at=8300ms sessions=2 reports=12 ok=12 valid=10 invalid=0 hello=2 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=57 ok_valid=10
+PASS probe_absent: online_at=8300ms sessions=1 reports=12 ok=12 valid=0 invalid=12 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=37 ok_valid=0
+PASS probe_crc: online_at=8300ms sessions=1 reports=12 ok=12 valid=0 invalid=12 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=37 ok_valid=0
+PASS probe_unplugged_window: online_at=8300ms sessions=1 reports=22 ok=22 valid=16 invalid=6 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=55 ok_valid=16
+PASS recent_good_then_timeout: online_at=8300ms sessions=1 reports=12 ok=12 valid=11 invalid=1 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=37 ok_valid=11
+PASS recent_good_then_crc: online_at=8300ms sessions=1 reports=12 ok=12 valid=11 invalid=1 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=37 ok_valid=11
+PASS false_puback: online_at=8300ms sessions=1 reports=12 ok=12 valid=12 invalid=0 hello=0 dropped=0 lost=0 retries=1 broker_dups=1 pongs=0 at_cmds=40 ok_valid=12
+PASS missing_version: online_at=0ms sessions=0 reports=0 ok=0 valid=0 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=25 ok_valid=0
+PASS tick_wrap: online_at=8300ms sessions=1 reports=30 ok=30 valid=30 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=67 ok_valid=30
+PASS mpubex_ok: online_at=8300ms sessions=1 reports=12 ok=12 valid=12 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=1 at_cmds=38 ok_valid=12
+PASS mpubex_probe_unsupported: online_at=8300ms sessions=1 reports=12 ok=12 valid=12 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=0 at_cmds=37 ok_valid=12
+PASS mpubex_refused: online_at=8300ms sessions=2 reports=12 ok=12 valid=12 invalid=0 hello=0 dropped=0 lost=0 retries=1 broker_dups=0 pongs=0 at_cmds=57 ok_valid=12
+PASS mpubex_prompt_lost: online_at=8300ms sessions=2 reports=12 ok=8 valid=12 invalid=0 hello=0 dropped=4 lost=4 retries=0 broker_dups=0 pongs=0 at_cmds=49 ok_valid=8
+PASS mpubex_silent: online_at=8300ms sessions=1 reports=12 ok=1 valid=12 invalid=0 hello=0 dropped=10 lost=10 retries=0 broker_dups=0 pongs=0 at_cmds=21 ok_valid=1
+PASS mpubex_closed: online_at=8300ms sessions=2 reports=12 ok=11 valid=12 invalid=0 hello=0 dropped=1 lost=1 retries=0 broker_dups=0 pongs=0 at_cmds=54 ok_valid=11
+PASS g2_offline_fix: online_at=74389ms sessions=1 reports=23 ok=23 valid=23 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=1 at_cmds=117 ok_valid=23
+PASS g2_fix_validity: online_at=8844ms sessions=1 reports=30 ok=30 valid=30 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=1 at_cmds=86 ok_valid=30
+PASS g2_no_fix: online_at=8844ms sessions=1 reports=68 ok=68 valid=68 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=1 at_cmds=138 ok_valid=68
+PASS g2_gnss_error: online_at=8844ms sessions=1 reports=30 ok=30 valid=30 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=1 at_cmds=74 ok_valid=30
+PASS g2_lost_receipt: online_at=8844ms sessions=1 reports=30 ok=30 valid=30 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=1 at_cmds=88 ok_valid=30
+PASS g2_early_ack: online_at=8844ms sessions=1 reports=30 ok=30 valid=30 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=1 at_cmds=86 ok_valid=30
+PASS g2_reset_pending: online_at=8844ms sessions=2 reports=40 ok=33 valid=40 invalid=0 hello=0 dropped=7 lost=7 retries=1 broker_dups=0 pongs=1 at_cmds=158 ok_valid=33
+PASS g2_reset_search_timeout: online_at=8844ms sessions=2 reports=68 ok=61 valid=68 invalid=0 hello=0 dropped=7 lost=6 retries=2 broker_dups=0 pongs=1 at_cmds=191 ok_valid=61
+PASS g2_poweroff_retry: online_at=8844ms sessions=1 reports=30 ok=30 valid=30 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=1 at_cmds=88 ok_valid=30
+PASS g2_first_fix_late: online_at=8844ms sessions=1 reports=78 ok=78 valid=78 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=1 at_cmds=166 ok_valid=78
+PASS g2_sparse: online_at=8844ms sessions=1 reports=30 ok=30 valid=30 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=1 at_cmds=86 ok_valid=30
+PASS g2_insufficient: online_at=8844ms sessions=1 reports=30 ok=30 valid=30 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=1 at_cmds=86 ok_valid=30
+PASS g2_boundary: online_at=8844ms sessions=1 reports=30 ok=30 valid=30 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=1 at_cmds=86 ok_valid=30
+PASS g2_series_link_loss: online_at=8844ms sessions=2 reports=30 ok=23 valid=30 invalid=0 hello=0 dropped=7 lost=7 retries=0 broker_dups=0 pongs=1 at_cmds=128 ok_valid=23
+PASS g2_poweroff_already_off: online_at=8844ms sessions=1 reports=30 ok=30 valid=30 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=1 at_cmds=87 ok_valid=30
+PASS g2_poweroff_unknown: online_at=8844ms sessions=1 reports=30 ok=30 valid=30 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=1 at_cmds=88 ok_valid=30
+PASS g2_poweroff_exhausted: online_at=8844ms sessions=1 reports=30 ok=30 valid=30 invalid=0 hello=0 dropped=0 lost=0 retries=0 broker_dups=0 pongs=1 at_cmds=91 ok_valid=30
+PASS: 71 independent-process scenarios (48 AT+MPUB build, 6 AT+MPUBEX build, 17 production G2 build). Simulated module, broker and probe; no hardware or real network.

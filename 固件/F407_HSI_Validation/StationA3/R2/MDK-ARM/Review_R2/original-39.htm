@@ -1,0 +1,215 @@
+<html>
+<body>
+<pre>
+<h1>礦ision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: μVision V5.39.0.0
+Copyright (C) 2023 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: A 1792220440@qq.com, A, LIC=D0D7S-LQ4R2-QDQKD-8KF65-TE5BQ-SQH09
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.39.0.0
+Toolchain Path:  C:\Keil_v5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 5 (build 528)
+Assembler:       Armasm.exe V5.06 update 5 (build 528)
+Linker/Locator:  ArmLink.exe V5.06 update 5 (build 528)
+Library Manager: ArmAr.exe V5.06 update 5 (build 528)
+Hex Converter:   FromElf.exe V5.06 update 5 (build 528)
+CPU DLL:         SARMCM3.DLL V5.39.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.2.0.0
+Dialog DLL:      TCM.DLL V1.56.4.0
+ 
+<h2>Project:</h2>
+C:\Users\17922\Documents\PROJECT\水土信息检测系统\固件\F407_HSI_Validation\StationA3\R2\MDK-ARM\F407_Station_A3_R2.uvprojx
+Project File Date:  12/17/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 5 (build 528)', folder: 'C:\Keil_v5\ARM\ARMCC\Bin'
+Rebuild target 'F407_Station_A3_R2_LAB_NOHEX'
+assembling startup_stm32f407xx.s...
+compiling screen_lcd.c...
+../../../../F407_Screen_Validation/Core/Src/screen_lcd.c(6): error:  #5: cannot open source input file "screen_lcd.h": No such file or directory
+  #include "screen_lcd.h"
+../../../../F407_Screen_Validation/Core/Src/screen_lcd.c: 0 warnings, 1 error
+compiling main.c...
+../../../Core/Inc/main.h(30): error:  #5: cannot open source input file "stm32f4xx_hal.h": No such file or directory
+  #include "stm32f4xx_hal.h"
+../../Src/main.c: 0 warnings, 1 error
+compiling a2_store.c...
+../../../StationA2/Src/a2_store.c(8): error:  #5: cannot open source input file "ff.h": No such file or directory
+  #include "ff.h"
+../../../StationA2/Src/a2_store.c: 0 warnings, 1 error
+compiling station_log.c...
+../../Src/../../StationA2/Src/station_log.c(5): error:  #5: cannot open source input file "tf_logic.h": No such file or directory
+  #include "tf_logic.h"
+../../Src/station_log.c: 0 warnings, 1 error
+compiling a3_gps_air.c...
+../../../Core/Inc/main.h(30): error:  #5: cannot open source input file "stm32f4xx_hal.h": No such file or directory
+  #include "stm32f4xx_hal.h"
+../../Src/a3_gps_air.c: 0 warnings, 1 error
+compiling station_probe.c...
+../../../Station/Src/station_probe.c(4): error:  #5: cannot open source input file "stm32f4xx_hal.h": No such file or directory
+  #include "stm32f4xx_hal.h"
+../../../Station/Src/station_probe.c: 0 warnings, 1 error
+compiling station.c...
+compiling tf_disk.c...
+../../../../F407_TF_Validation/Core/Src/tf_disk.c(1): error:  #5: cannot open source input file "tf_disk.h": No such file or directory
+  #include "tf_disk.h"
+../../../../F407_TF_Validation/Core/Src/tf_disk.c: 0 warnings, 1 error
+compiling tf_logic.c...
+../../../../F407_TF_Validation/Core/Src/tf_logic.c(1): error:  #5: cannot open source input file "tf_logic.h": No such file or directory
+  #include "tf_logic.h"
+../../../../F407_TF_Validation/Core/Src/tf_logic.c: 0 warnings, 1 error
+compiling a2_air.c...
+../../../Core/Inc/main.h(30): error:  #5: cannot open source input file "stm32f4xx_hal.h": No such file or directory
+  #include "stm32f4xx_hal.h"
+../../Src/a2_air.c: 0 warnings, 1 error
+compiling station_time.c...
+../../../Station/Src/station_time.c(5): error:  #5: cannot open source input file "stm32f4xx_hal.h": No such file or directory
+  #include "stm32f4xx_hal.h"
+../../../Station/Src/station_time.c: 0 warnings, 1 error
+compiling system_stm32f4xx.c...
+../../../../F407_TF_Validation/Core/Src/system_stm32f4xx.c(48): error:  #5: cannot open source input file "stm32f4xx.h": No such file or directory
+  #include "stm32f4xx.h"
+../../../../F407_TF_Validation/Core/Src/system_stm32f4xx.c: 0 warnings, 1 error
+compiling a2_wire.c...
+compiling a2_upload.c...
+compiling a3_camera.c...
+../../Src/a3_camera.c(4): error:  #5: cannot open source input file "ff.h": No such file or directory
+  #include "ff.h"
+../a3_camera.c: 0 warnings, 1 error
+compiling a3_ui.c...
+../../Src/a3_ui.c(11): error:  #5: cannot open source input file "screen_lcd.h": No such file or directory
+  #include "screen_lcd.h"
+../../Src/a3_ui.c: 0 warnings, 1 error
+compiling a3_ui_jpeg.c...
+../../Src/a3_ui_jpeg.c(5): error:  #5: cannot open source input file "screen_lcd.h": No such file or directory
+  #include "screen_lcd.h"
+../../Src/a3_ui_jpeg.c: 0 warnings, 1 error
+compiling a3_codec.c...
+compiling a3_gps.c...
+../../../Core/Inc/main.h(30): error:  #5: cannot open source input file "stm32f4xx_hal.h": No such file or directory
+  #include "stm32f4xx_hal.h"
+../Next/gps.c: 0 warnings, 1 error
+compiling tf_runtime.c...
+compiling a3_state.c...
+../Next/store.c(106): error:  #5: cannot open source input file "ff.h": No such file or directory
+  #include "ff.h"
+../Next/store.c: 0 warnings, 1 error
+compiling a3_power.c...
+../../../Core/Inc/main.h(30): error:  #5: cannot open source input file "stm32f4xx_hal.h": No such file or directory
+  #include "stm32f4xx_hal.h"
+../../Src/a3_power.c: 0 warnings, 1 error
+compiling a3_app.c...
+compiling jpeg_find.c...
+compiling i2c.c...
+../../../Core/Inc/main.h(30): error:  #5: cannot open source input file "stm32f4xx_hal.h": No such file or directory
+  #include "stm32f4xx_hal.h"
+../../../Core/Src/i2c.c: 0 warnings, 1 error
+compiling meter.c...
+../../../Core/Inc/main.h(30): error:  #5: cannot open source input file "stm32f4xx_hal.h": No such file or directory
+  #include "stm32f4xx_hal.h"
+../../../../F407_Power_Validation/Src/meter.c: 0 warnings, 1 error
+compiling stm32f4xx_hal_i2c.c...
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c(301): error:  #5: cannot open source input file "stm32f4xx_hal.h": No such file or directory
+  #include "stm32f4xx_hal.h"
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c: 0 warnings, 1 error
+compiling photo_rx...
+compiling photo_v1...
+../photo_v1.c(3): error:  #5: cannot open source input file "tf_logic.h": No such file or directory
+  #include "tf_logic.h"
+../photo_v1.c: 0 warnings, 1 error
+compiling invariants...
+compiling photo_receipt...
+compiling media_v1...
+../media_v1.c(13): error:  #5: cannot open source input file "tf_logic.h": No such file or directory
+  #include "tf_logic.h"
+../media_v1.c: 0 warnings, 1 error
+compiling stm32f4xx_hal.c...
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c(36): error:  #5: cannot open source input file "stm32f4xx_hal.h": No such file or directory
+  #include "stm32f4xx_hal.h"
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c: 0 warnings, 1 error
+compiling ff.c...
+../../../../F407_TF_Validation/Middlewares/FatFs/ff.h(29): error:  #5: cannot open source input file "ffconf.h": No such file or directory
+  #include "ffconf.h"		/* FatFs configuration options */
+../../../../F407_TF_Validation/Middlewares/FatFs/ff.c: 0 warnings, 1 error
+compiling stm32f4xx_hal_cortex.c...
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c(81): error:  #5: cannot open source input file "stm32f4xx_hal.h": No such file or directory
+  #include "stm32f4xx_hal.h"
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c: 0 warnings, 1 error
+compiling stm32f4xx_hal_flash_ramfunc.c...
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c(47): error:  #5: cannot open source input file "stm32f4xx_hal.h": No such file or directory
+  #include "stm32f4xx_hal.h"
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c: 0 warnings, 1 error
+compiling stm32f4xx_hal_flash_ex.c...
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c(62): error:  #5: cannot open source input file "stm32f4xx_hal.h": No such file or directory
+  #include "stm32f4xx_hal.h"
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c: 0 warnings, 1 error
+compiling stm32f4xx_hal_rcc_ex.c...
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c(23): error:  #5: cannot open source input file "stm32f4xx_hal.h": No such file or directory
+  #include "stm32f4xx_hal.h"
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c: 0 warnings, 1 error
+compiling stm32f4xx_hal_flash.c...
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c(76): error:  #5: cannot open source input file "stm32f4xx_hal.h": No such file or directory
+  #include "stm32f4xx_hal.h"
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c: 0 warnings, 1 error
+compiling stm32f4xx_hal_rcc.c...
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c(67): error:  #5: cannot open source input file "stm32f4xx_hal.h": No such file or directory
+  #include "stm32f4xx_hal.h"
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c: 0 warnings, 1 error
+compiling stm32f4xx_hal_pwr.c...
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c(24): error:  #5: cannot open source input file "stm32f4xx_hal.h": No such file or directory
+  #include "stm32f4xx_hal.h"
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c: 0 warnings, 1 error
+compiling stm32f4xx_hal_pwr_ex.c...
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c(23): error:  #5: cannot open source input file "stm32f4xx_hal.h": No such file or directory
+  #include "stm32f4xx_hal.h"
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c: 0 warnings, 1 error
+compiling stm32f4xx_hal_gpio.c...
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c(108): error:  #5: cannot open source input file "stm32f4xx_hal.h": No such file or directory
+  #include "stm32f4xx_hal.h"
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c: 0 warnings, 1 error
+compiling stm32f4xx_hal_dma.c...
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c(97): error:  #5: cannot open source input file "stm32f4xx_hal.h": No such file or directory
+  #include "stm32f4xx_hal.h"
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c: 0 warnings, 1 error
+compiling stm32f4xx_hal_dma_ex.c...
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c(39): error:  #5: cannot open source input file "stm32f4xx_hal.h": No such file or directory
+  #include "stm32f4xx_hal.h"
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c: 0 warnings, 1 error
+compiling stm32f4xx_hal_uart.c...
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c(258): error:  #5: cannot open source input file "stm32f4xx_hal.h": No such file or directory
+  #include "stm32f4xx_hal.h"
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c: 0 warnings, 1 error
+compiling stm32f4xx_hal_sd.c...
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sd.c(259): error:  #5: cannot open source input file "stm32f4xx_hal.h": No such file or directory
+  #include "stm32f4xx_hal.h"
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sd.c: 0 warnings, 1 error
+compiling stm32f4xx_ll_sdmmc.c...
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_sdmmc.c(159): error:  #5: cannot open source input file "stm32f4xx_hal.h": No such file or directory
+  #include "stm32f4xx_hal.h"
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_sdmmc.c: 0 warnings, 1 error
+compiling stm32f4xx_hal_spi.c...
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c(202): error:  #5: cannot open source input file "stm32f4xx_hal.h": No such file or directory
+  #include "stm32f4xx_hal.h"
+../../../../F407_TF_Validation/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c: 0 warnings, 1 error
+compiling monocypher.c...
+".\Objects_R2\F407_Station_A3_R2_LAB_NOHEX.axf" - 39 Error(s), 0 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32F4xx_DFP.3.1.1.pack
+                Keil::STM32F4xx_DFP@3.1.1
+                STMicroelectronics STM32F4 Series Device Support
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/_F407_Station_A3_R2_LAB_NOHEX
+
+<h2>Collection of Component Files used:</h2>
+Target not created.
+Build Time Elapsed:  00:00:03
+</pre>
+</body>
+</html>

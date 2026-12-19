@@ -1,0 +1,92 @@
+[STATUS] ready=1 mount=0 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=1 bad=0 worst_chunk=49ms endure_rounds=0 endure_fail=0 scan_ok=0 scan_bad=0
+[STATUS] ready=1 mount=0 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=1 bad=0 worst_chunk=49ms endure_rounds=0 endure_fail=0 scan_ok=0 scan_bad=0
+[STATUS] ready=1 mount=0 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=1 bad=0 worst_chunk=49ms endure_rounds=0 endure_fail=0 scan_ok=0 scan_bad=0
+[STATUS] ready=1 mount=0 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=1 bad=0 worst_chunk=49ms endure_rounds=0 endure_fail=0 scan_ok=0 scan_bad=0
+[STATUS] ready=1 mount=0 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=1 bad=0 worst_chunk=49ms endure_rounds=0 endure_fail=0 scan_ok=0 scan_bad=0
+[STATUS] ready=1 mount=0 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=1 bad=0 worst_chunk=49ms endure_rounds=0 endure_fail=0 scan_ok=0 scan_bad=0
+[STATUS] ready=1 mount=0 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=1 bad=0 worst_chunk=49ms endure_rounds=0 endure_fail=0 scan_ok=0 scan_bad=0
+[STATUS] ready=1 mount=0 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=1 bad=0 worst_chunk=49ms endure_rounds=0 endure_fail=0 scan_ok=0 scan_bad=0
+[STATUS] ready=1 mount=0 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=1 bad=0 worst_chunk=49ms endure_rounds=0 endure_fail=0 scan_ok=0 scan_bad=0
+[STATUS] ready=1 mount=0 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=1 bad=0 worst_chunk=49ms endure_rounds=0 endure_fail=0 scan_ok=0 scan_bad=0
+» i
+« [INIT] mode=2 4-bit 4MHz multi-block; SDIO_CK=4000000Hz nominal; identification ~281kHz. No card writes.
+[CARD] type=1 version=1 class=1461 sectors=61067264 sector_bytes=512 capacity_MiB=29818 RCA=1
+[CID] MID=FE OEM=3432 NAME_HEX=5344000000 REV=20 SN=000003A1 DATE=0177
+[MOUNT] FR=0 (0=OK,13=no supported filesystem); formatting disabled
+[ROOT] FILE TFV00000.BIN size=16421
+[ROOT] DIR  SYSTEM~1 size=0
+[ROOT] FILE T2000000.BIN size=4194304
+[ROOT] read-only listing shown=3 total=3 FR=0
+[FREE] free_MiB=29806 total_MiB=29810 cluster_KiB=32 FR=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=1 bad=0 worst_chunk=49ms endure_rounds=0 endure_fail=0 scan_ok=0 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=1 bad=0 worst_chunk=49ms endure_rounds=0 endure_fail=0 scan_ok=0 scan_bad=0
+» b
+« [SPEED] mode=2 4-bit 4MHz multi-block, 4194304 bytes
+[T2] PASS file=T2000001.BIN bytes=4194304 write=649KiB/s read=1415KiB/s worst_chunk=24ms
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=2 bad=0 worst_chunk=49ms endure_rounds=0 endure_fail=0 scan_ok=0 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=2 bad=0 worst_chunk=49ms endure_rounds=0 endure_fail=0 scan_ok=0 scan_bad=0
+[STATUS] ready=1 mount=1 mode=2 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=2 bad=0 worst_chunk=49ms endure_rounds=0 endure_fail=0 scan_ok=0 scan_bad=0
+» m
+« [MODE] next mode=3 4-bit 9MHz multi-block; send i to apply
+» i
+« [INIT] mode=3 4-bit 9MHz multi-block; SDIO_CK=9000000Hz nominal; identification ~281kHz. No card writes.
+[CARD] type=1 version=1 class=1461 sectors=61067264 sector_bytes=512 capacity_MiB=29818 RCA=1
+[CID] MID=FE OEM=3432 NAME_HEX=5344000000 REV=20 SN=000003A1 DATE=0177
+[MOUNT] FR=0 (0=OK,13=no supported filesystem); formatting disabled
+[ROOT] FILE TFV00000.BIN size=16421
+[ROOT] DIR  SYSTEM~1 size=0
+[ROOT] FILE T2000000.BIN size=4194304
+[ROOT] FILE T2000001.BIN size=4194304
+[ROOT] read-only listing shown=4 total=4 FR=0
+[FREE] free_MiB=29802 total_MiB=29810 cluster_KiB=32 FR=0
+[STATUS] ready=1 mount=1 mode=3 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=2 bad=0 worst_chunk=49ms endure_rounds=0 endure_fail=0 scan_ok=0 scan_bad=0
+[STATUS] ready=1 mount=1 mode=3 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=2 bad=0 worst_chunk=49ms endure_rounds=0 endure_fail=0 scan_ok=0 scan_bad=0
+[STATUS] ready=1 mount=1 mode=3 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=2 bad=0 worst_chunk=49ms endure_rounds=0 endure_fail=0 scan_ok=0 scan_bad=0
+» b
+« [SPEED] mode=3 4-bit 9MHz multi-block, 4194304 bytes
+[T2] PASS file=T2000002.BIN bytes=4194304 write=795KiB/s read=2495KiB/s worst_chunk=23ms
+[STATUS] ready=1 mount=1 mode=3 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=3 bad=0 worst_chunk=49ms endure_rounds=0 endure_fail=0 scan_ok=0 scan_bad=0
+» m
+« [MODE] next mode=4 4-bit 12MHz multi-block; send i to apply
+» i
+« [INIT] mode=4 4-bit 12MHz multi-block; SDIO_CK=12000000Hz nominal; identification ~281kHz. No card writes.
+[CARD] type=1 version=1 class=1461 sectors=61067264 sector_bytes=512 capacity_MiB=29818 RCA=1
+[CID] MID=FE OEM=3432 NAME_HEX=5344000000 REV=20 SN=000003A1 DATE=0177
+[MOUNT] FR=0 (0=OK,13=no supported filesystem); formatting disabled
+[ROOT] FILE TFV00000.BIN size=16421
+[ROOT] DIR  SYSTEM~1 size=0
+[ROOT] FILE T2000000.BIN size=4194304
+[ROOT] FILE T2000001.BIN size=4194304
+[ROOT] FILE T2000002.BIN size=4194304
+[ROOT] read-only listing shown=5 total=5 FR=0
+[FREE] free_MiB=29798 total_MiB=29810 cluster_KiB=32 FR=0
+[STATUS] ready=1 mount=1 mode=4 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=3 bad=0 worst_chunk=49ms endure_rounds=0 endure_fail=0 scan_ok=0 scan_bad=0
+[STATUS] ready=1 mount=1 mode=4 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=3 bad=0 worst_chunk=49ms endure_rounds=0 endure_fail=0 scan_ok=0 scan_bad=0
+[STATUS] ready=1 mount=1 mode=4 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=3 bad=0 worst_chunk=49ms endure_rounds=0 endure_fail=0 scan_ok=0 scan_bad=0
+» b
+« [SPEED] mode=4 4-bit 12MHz multi-block, 4194304 bytes
+[T2] PASS file=T2000003.BIN bytes=4194304 write=798KiB/s read=2973KiB/s worst_chunk=32ms
+[STATUS] ready=1 mount=1 mode=4 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=4 bad=0 worst_chunk=49ms endure_rounds=0 endure_fail=0 scan_ok=0 scan_bad=0

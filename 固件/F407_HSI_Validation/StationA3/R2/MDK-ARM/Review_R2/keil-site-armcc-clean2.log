@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\17922\Documents\PROJECT\水土信息检测系统\固件\F407_HSI_Validation\StationA3\R2\MDK-ARM\check_armcc.py", line 18, in <module>
+    tree = ET.parse(project)
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\17922\AppData\Local\Programs\Python\Python311\Lib\xml\etree\ElementTree.py", line 1219, in parse
+    tree.parse(source, parser)
+  File "C:\Users\17922\AppData\Local\Programs\Python\Python311\Lib\xml\etree\ElementTree.py", line 581, in parse
+    self._root = parser._parse_whole(source)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+xml.etree.ElementTree.ParseError: mismatched tag: line 557, column 12

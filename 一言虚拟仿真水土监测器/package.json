@@ -1,0 +1,22 @@
+{
+  "name": "yiyan-virtual-soil-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "一言虚拟仿真水土监测器：用 OpenSCAD 三维模型 + 动态可视化模拟真实设备运行，并与监测网站通信",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "models": "node scad/build.mjs",
+    "selftest": "node tools/selftest.mjs",
+    "headless": "node tools/headless.mjs"
+  },
+  "dependencies": {
+    "@noble/ciphers": "^1.2.1",
+    "jpeg-js": "^0.4.4",
+    "mqtt": "^5.18.0",
+    "three": "^0.187.0"
+  }
+}

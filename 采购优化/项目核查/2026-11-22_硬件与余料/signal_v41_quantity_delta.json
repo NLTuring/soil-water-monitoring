@@ -1,0 +1,265 @@
+{
+  "v41_source": "C:\\Users\\17922\\Documents\\PROJECT\\水土信息检测系统\\Air780EG信号板\\验证\\2026-11-20_V4.1首测\\V4.1_EDA实时元件与焊盘.json",
+  "v40_source": "C:\\Users\\17922\\Documents\\PROJECT\\水土信息检测系统\\采购优化\\中间资料\\信号板.xlsx",
+  "v41_component_count": 36,
+  "v40_designator_count": 36,
+  "added_refs": [],
+  "deleted_refs": [],
+  "changed_models": [],
+  "procurement_quantity_delta": 0,
+  "conclusion": "36个位号及型号完全一致；本次补USB/UART焊盘未增加可采购元件。旧信号板和V4.1可用相同名义BOM计数，实装DNP/回收另计。",
+  "per_ref_verification": [
+    {
+      "ref": "C1",
+      "v41_model": "CL05B104KO5NNNC",
+      "v40_model": "CL05B104KO5NNNC",
+      "part": "C1525",
+      "quote_source_row": 13
+    },
+    {
+      "ref": "C10",
+      "v41_model": "CSA0603X7R104K500JT",
+      "v40_model": "CSA0603X7R104K500JT",
+      "part": "C3012381",
+      "quote_source_row": 25
+    },
+    {
+      "ref": "C11",
+      "v41_model": "CSA0603X7R104K500JT",
+      "v40_model": "CSA0603X7R104K500JT",
+      "part": "C3012381",
+      "quote_source_row": 25
+    },
+    {
+      "ref": "C2",
+      "v41_model": "TLJB227M006R0500",
+      "v40_model": "TLJB227M006R0500",
+      "part": "C30242",
+      "quote_source_row": 14
+    },
+    {
+      "ref": "C3",
+      "v41_model": "CL05B104KO5NNNC",
+      "v40_model": "CL05B104KO5NNNC",
+      "part": "C1525",
+      "quote_source_row": 13
+    },
+    {
+      "ref": "C6",
+      "v41_model": "GRM1555C1H471JA01D",
+      "v40_model": "GRM1555C1H471JA01D",
+      "part": "C76971",
+      "quote_source_row": 19
+    },
+    {
+      "ref": "C7",
+      "v41_model": "CL05A106MP5NUNC",
+      "v40_model": "CL05A106MP5NUNC",
+      "part": "C315248",
+      "quote_source_row": 8
+    },
+    {
+      "ref": "C8",
+      "v41_model": "FCC0805X106K100FT",
+      "v40_model": "FCC0805X106K100FT",
+      "part": "C5137471",
+      "quote_source_row": 23
+    },
+    {
+      "ref": "C9",
+      "v41_model": "CL21A226MAQNNNE",
+      "v40_model": "CL21A226MAQNNNE",
+      "part": "C45783",
+      "quote_source_row": 24
+    },
+    {
+      "ref": "CARD1",
+      "v41_model": "SMN-305-ARP7",
+      "v40_model": "SMN-305-ARP7",
+      "part": "C720512",
+      "quote_source_row": 12
+    },
+    {
+      "ref": "CN2",
+      "v41_model": "B06B-XASK-1(LF)(SN)",
+      "v40_model": "B06B-XASK-1(LF)(SN)",
+      "part": "C264995",
+      "quote_source_row": 26
+    },
+    {
+      "ref": "D1",
+      "v41_model": "BZT52C5V1S",
+      "v40_model": "BZT52C5V1S",
+      "part": "C2910089",
+      "quote_source_row": 22
+    },
+    {
+      "ref": "D5",
+      "v41_model": "SS34",
+      "v40_model": "SS34",
+      "part": "C8678",
+      "quote_source_row": 28
+    },
+    {
+      "ref": "D6",
+      "v41_model": "SS34",
+      "v40_model": "SS34",
+      "part": "C8678",
+      "quote_source_row": 28
+    },
+    {
+      "ref": "D7",
+      "v41_model": "TPD2EUSB30ADRTR",
+      "v40_model": "TPD2EUSB30ADRTR",
+      "part": "C94934",
+      "quote_source_row": 29
+    },
+    {
+      "ref": "F1",
+      "v41_model": "SMD1812P200TF",
+      "v40_model": "SMD1812P200TF",
+      "part": "C21010",
+      "quote_source_row": 30
+    },
+    {
+      "ref": "L1",
+      "v41_model": "BWGNSCNX20-20W4",
+      "v40_model": "BWGNSCNX20-20W4",
+      "part": "C784396",
+      "quote_source_row": 20
+    },
+    {
+      "ref": "L2",
+      "v41_model": "SDCL1005C6N8JTDF",
+      "v40_model": "SDCL1005C6N8JTDF",
+      "part": "C32041",
+      "quote_source_row": 18
+    },
+    {
+      "ref": "LED1",
+      "v41_model": "KT-0603R",
+      "v40_model": "KT-0603R",
+      "part": "C2286",
+      "quote_source_row": 31
+    },
+    {
+      "ref": "R1",
+      "v41_model": "0402WGF2001TCE",
+      "v40_model": "0402WGF2001TCE",
+      "part": "C4109",
+      "quote_source_row": 16
+    },
+    {
+      "ref": "R10",
+      "v41_model": "FRC0603F1001TS",
+      "v40_model": "FRC0603F1001TS",
+      "part": "C2907002",
+      "quote_source_row": 34
+    },
+    {
+      "ref": "R11",
+      "v41_model": "FRC0603F1001TS",
+      "v40_model": "FRC0603F1001TS",
+      "part": "C2907002",
+      "quote_source_row": 34
+    },
+    {
+      "ref": "R2",
+      "v41_model": "0402WGF1002TCE",
+      "v40_model": "0402WGF1002TCE",
+      "part": "C25744",
+      "quote_source_row": 9
+    },
+    {
+      "ref": "R3",
+      "v41_model": "0402WGF0000TCE",
+      "v40_model": "0402WGF0000TCE",
+      "part": "C17168",
+      "quote_source_row": 10
+    },
+    {
+      "ref": "R6",
+      "v41_model": "FRC0603F5101TS",
+      "v40_model": "FRC0603F5101TS",
+      "part": "C2907044",
+      "quote_source_row": 27
+    },
+    {
+      "ref": "R7",
+      "v41_model": "FRC0603F5101TS",
+      "v40_model": "FRC0603F5101TS",
+      "part": "C2907044",
+      "quote_source_row": 27
+    },
+    {
+      "ref": "R8",
+      "v41_model": "FRC0603F1603TS",
+      "v40_model": "FRC0603F1603TS",
+      "part": "C2930068",
+      "quote_source_row": 32
+    },
+    {
+      "ref": "R9",
+      "v41_model": "0603WAF3002T5E",
+      "v40_model": "0603WAF3002T5E",
+      "part": "C22984",
+      "quote_source_row": 33
+    },
+    {
+      "ref": "RF1",
+      "v41_model": "BWIPX-1-001E",
+      "v40_model": "BWIPX-1-001E",
+      "part": "C496552",
+      "quote_source_row": 21
+    },
+    {
+      "ref": "SW1",
+      "v41_model": "GT-TC029B-H025-L1N",
+      "v40_model": "GT-TC029B-H025-L1N",
+      "part": "C843669",
+      "quote_source_row": 7
+    },
+    {
+      "ref": "SW3",
+      "v41_model": "GT-TC029B-H025-L1N",
+      "v40_model": "GT-TC029B-H025-L1N",
+      "part": "C843669",
+      "quote_source_row": 7
+    },
+    {
+      "ref": "U1",
+      "v41_model": "AIR780EG",
+      "v40_model": "AIR780EG",
+      "part": "C9900082903",
+      "quote_source_row": 11
+    },
+    {
+      "ref": "U4",
+      "v41_model": "AT2659S",
+      "v40_model": "AT2659S",
+      "part": "C883443",
+      "quote_source_row": 17
+    },
+    {
+      "ref": "U5",
+      "v41_model": "SY8089A1AAC",
+      "v40_model": "SY8089A1AAC",
+      "part": "C479074",
+      "quote_source_row": 35
+    },
+    {
+      "ref": "U6",
+      "v41_model": "SMS252010-2R2MT",
+      "v40_model": "SMS252010-2R2MT",
+      "part": "C19267875",
+      "quote_source_row": 36
+    },
+    {
+      "ref": "USB1",
+      "v41_model": "TYPE-C-31-M-12",
+      "v40_model": "TYPE-C-31-M-12",
+      "part": "C165948",
+      "quote_source_row": 15
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+ui.c
+a3_ui_jpeg.c
+station_time.c
+tf_logic.c
+正在生成代码...
+PASS FT6336, K2/K3, PWM, sleep/wake, time, settings, conflict, TF, GPS, camera, U, tick wrap
+PASS 1280x960 baseline 4:2:2 160x120 gray RGB565 checks
+PASS 11 live rows, stable paint, tick zero, shortcuts, K1/K2/K3 and touch wake consumption
+PASS stepped TF history, record and Beijing time, filtered paging, append, cancellation, I/O errors
+PASS I/O guard, seal acceptance, apply rejection, brightness rollback, save retry and conflict
+PASS bad CRC, short EOI, read and header errors; 4 archived 640x480 photos; state 892 bytes
+

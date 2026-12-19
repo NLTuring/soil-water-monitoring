@@ -1,0 +1,38 @@
+integrated.c
+station.c
+station_probe.c
+station_time.c
+station_log.c
+a2_store.c
+a2_upload.c
+a2_wire.c
+a3_app.c
+a3_link.c
+a3_state.c
+a3_codec.c
+monocypher.c
+a3_camera.c
+jpeg_find.c
+a3_power.c
+tf_logic.c
+ff.c
+�������ɴ���...
+PASS A2 two offline 20-minute windows, 80/80, RTC and RAM FAT32 readback
+PASS A2 reboot, S1 capability, 38/40 then only slots 7+39, 40/40, sampling during LTE
+PASS A2 manual 5-slot batch, recovery of unsealed tail, no replay of completed batches
+PASS A3 scheduler running A2 baseline, air boundary simulated
+PASS A3 reconnect after 38/40, query before repair, independent GNSS receipt during S1
+PASS A3 history date, leap year, snapshot during append, fault and unset, end of data
+PASS A3 reject stale/invalid, display-only no seal, period switch, frozen identity, config and history survive RTC loss
+PASS A3 10 s / 1 min, six timed requests and six durable probe faults without UTC
+PASS A3 failed sync never reported applied, ambiguous state append blocked
+PASS A3 injected 7 ms lateness, Air service gap and diagnostic counters
+PASS A3 orphan W2LOG detected without creating replacement binding
+PASS A3 live edits 30s/20m -> 30s/1m -> 10s/1m, O36 preserved, 36+6+6 valid S1 deliveries, O1
+PASS A3 timed sampling with GNSS fixture receipt and 1+4 indexed synthetic frames on RAM FAT32
+PASS A3 restore 30s/20m, next request at 30s, config, tail and album survive remount
+MATCH a100000100000001 已存=40 有效=40 已校时=40 未校时=0
+仅已提供批次的 TF 副本和网页导出一致；不能证明其他批次、屏幕显示、RTC 精度或断电过程。
+PASS C FAT32 -> Python W2LOG/W2ACK: 3 boots, 87 rows, 86 stored in 4 batches, Q0 + 1 unsealed
+PASS actual C frames -> in-memory Store -> C2 history: 40 rows, 4 negative controls
+

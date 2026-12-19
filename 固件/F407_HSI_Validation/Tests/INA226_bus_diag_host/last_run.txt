@@ -1,0 +1,22 @@
+﻿Actual source: C:\Users\17922\Documents\STUDY\STM32\STM32_F407_VET6_Project\F407_HSI_Validation\Core\Src\ina226_bus_diag.c
+SHA256: D33ED0B9F22487FDBAFA437003E65B59041233FCC04B0A71657E64073A4B8436
+Run time: 2026-11-24 18:12:55 +08:00
+ina226_bus_diag.c
+ina226_bus_diag_host.c
+正在生成代码...
+PASS startup_delay_and_registers (probe=1 soft=0 recovery=1 normalMem=0)
+PASS probe_failure_evidence (probe=1 soft=2 recovery=1 normalMem=0)
+PASS hardware_success_once (probe=1 soft=8 recovery=0 normalMem=0)
+PASS init_failure_still_soft (probe=0 soft=2 recovery=1 normalMem=0)
+PASS recovery_failure_still_soft (probe=1 soft=2 recovery=1 normalMem=0)
+PASS wrong_manufacturer (probe=1 soft=2 recovery=1 normalMem=0)
+PASS wrong_die (probe=1 soft=2 recovery=1 normalMem=0)
+PASS manufacturer_transfer_failure (probe=1 soft=2 recovery=1 normalMem=0)
+PASS die_transfer_failure (probe=1 soft=2 recovery=1 normalMem=0)
+PASS die_revision_accepted (probe=1 soft=2 recovery=1 normalMem=0)
+PASS stage_spacing (probe=1 soft=2 recovery=1 normalMem=0)
+PASS retry_from_completion (probe=1 soft=4 recovery=1 normalMem=0)
+PASS stale_round_id_cleared (probe=1 soft=4 recovery=1 normalMem=0)
+PASS startup_tick_wrap (probe=1 soft=2 recovery=1 normalMem=0)
+PASS retry_tick_wrap (probe=1 soft=4 recovery=1 normalMem=0)
+PASS: 15 independent process scenarios. Host mocks only; no hardware validation.

@@ -1,0 +1,19 @@
+site_mount.c
+store.c
+gps.c
+invariants.c
+flash_anchor.c
+site_camera.c
+jpeg_find.c
+a3_codec.c
+monocypher.c
+tf_logic.c
+ff.c
+正在生成代码...
+PASS config readback, local display unchanged, lost K and duplicate after reboot
+PASS four slots, power cut before index, reconnect, lost terminal K, album contains four only
+PASS single, cut after shutter does not re-expose, missing sensor reports failure
+PASS site seed, RAM FAT remount, review, session start, bad Flash seal locks control
+PASS mismatched enrollment rejected before control
+PASS mismatched enrollment rejected before control
+PASS mismatched enrollment rejected before control

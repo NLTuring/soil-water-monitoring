@@ -1,0 +1,33 @@
+{
+  "server": { "host": "127.0.0.1", "port": 8791, "open": true },
+  "dataDir": "data",
+  "sim": {
+    "timeScale": 1,
+    "autoSetClock": true,
+    "autoPowerOn": true,
+    "screenAlwaysOn": true
+  },
+  "link": {
+    "mode": "r2",
+    "mqttUrl": "mqtt://127.0.0.1:1883",
+    "deviceId": "ws_dev_demo",
+    "username": "ws_dev_demo",
+    "clientId": "ws_air_demo",
+    "password": "",
+    "keepalive": 60,
+    "publishIntervalMs": 700,
+    "controlKeyHex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+    "photo": { "url": "", "auth": "bearer", "token": "", "path": "/lab/photos" }
+  },
+  "env": {
+    "baseTemp": 24,
+    "baseMoisture": 28,
+    "baseEc": 420,
+    "basePh": 6.8,
+    "lat": 30.2591,
+    "lon": 120.1302,
+    "alt": 12.5,
+    "signal": 0.9,
+    "skyView": 1
+  }
+}

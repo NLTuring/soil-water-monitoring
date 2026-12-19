@@ -1,0 +1,45 @@
+{
+  "format": "xlsx",
+  "verdict": "pass",
+  "checks": [
+    {
+      "id": "package",
+      "status": "pass"
+    }
+  ],
+  "summary": {
+    "sheets": [
+      {
+        "name": "\u4f7f\u7528\u8bf4\u660e",
+        "cells": 22,
+        "formulas": 0
+      },
+      {
+        "name": "\u539f\u59cb\u914d\u5355\u9010\u884c",
+        "cells": 4743,
+        "formulas": 0
+      },
+      {
+        "name": "\u66ff\u6362\u4e0e\u7edf\u4e00\u660e\u7ec6",
+        "cells": 143,
+        "formulas": 0
+      },
+      {
+        "name": "\u5408\u5e76\u91c7\u8d2d\u4e3b\u8868",
+        "cells": 1612,
+        "formulas": 0
+      },
+      {
+        "name": "\u5f02\u5e38\u4e0e\u5f85\u786e\u8ba4",
+        "cells": 112,
+        "formulas": 0
+      },
+      {
+        "name": "\u65b0\u5019\u9009_\u672a\u81ea\u52a8\u91c7\u7528",
+        "cells": 30,
+        "formulas": 0
+      }
+    ],
+    "formulas_evaluated": false
+  }
+}

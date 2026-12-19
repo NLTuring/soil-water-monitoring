@@ -1,0 +1,24 @@
+[Unit]
+Description=ws-monitor MQTT ingest for the soil monitoring nodes
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/ws-monitor/app
+Environment=NODE_ENV=production
+ExecStart=/opt/ws-monitor/runtime/bin/node --max-old-space-size=96 /opt/ws-monitor/app/server.js /opt/ws-monitor/config/config.json
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=10
+# Hard ceilings so this service can never crowd out the owner's services.
+MemoryHigh=160M
+MemoryMax=200M
+TasksMax=64
+# Only the memory and pids controllers are delegated to user services on this
+# host, so CPUQuota would be ignored; Nice lowers CPU priority instead.
+Nice=10
+NoNewPrivileges=yes
+UMask=0077
+
+[Install]
+WantedBy=default.target

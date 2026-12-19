@@ -1,0 +1,9 @@
+camera.c
+jpeg_find.c
+tf_logic.c
+ff.c
+正在生成代码...
+PASS camera RAM FAT16/32 56 images each, CRC/range, history, restart, no duplicate shutter
+PASS power loss before write/index, torn index, failed sync, bad CRC and card loss during DMA
+PASS missing OV5640, wrong dimensions, truncated JPEG, DMA timeout, overflow/retry, standby, tick wrap
+

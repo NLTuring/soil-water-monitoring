@@ -1,0 +1,121 @@
+{
+  "audit_date": "2026-11-22",
+  "scope": "天线、底板与信号板板间连接、核心板 TF、联网遗漏项；不修改 EDA 或生产原件",
+  "source_priority": "用户当前实板的 2026-10-25 核心最终生产资料、2026-11-07 底板 BOM、信号 V4.1 实时快照与生产文件；不使用其他参考核心板的引脚定义",
+  "citation_note": "本轮 web 工具未可靠返回来源；不提供或使用异常引用 ID。下列已下载原始制造商资料及 HTTP 记录可核验。制造商数据手册通过立创附件托管取得，仍按其封面制造商归属识别。淘宝实时库存、价格、默认 SKU 未核验。",
+  "local_sources": {
+    "baseboard_bom": "C:\\Users\\17922\\Documents\\PROJECT\\水土信息检测系统\\水土信息采集底板\\BOM配单\\BOM（4）_底板_底板原理图_2026-11-07.xlsx",
+    "signal_v41_snapshot": "C:\\Users\\17922\\Documents\\PROJECT\\水土信息检测系统\\Air780EG信号板\\验证\\2026-11-20_V4.1首测\\V4.1_EDA实时元件与焊盘.json",
+    "signal_v41_nets": "C:\\Users\\17922\\Documents\\PROJECT\\水土信息检测系统\\Air780EG信号板\\验证\\2026-11-20_V4.1首测\\V4.1_关键电路实时复核.json",
+    "core_final_bom": "C:\\Users\\17922\\Documents\\PROJECT\\水土信息检测系统\\STM32F407VET6核心板\\10.25晚最终版\\BOM_F407 Core V1.0_F407 Core V1.0 PCB_2026-10-25.xlsx",
+    "core_final_schematic_archive": "C:\\Users\\17922\\Documents\\PROJECT\\水土信息检测系统\\STM32F407VET6核心板\\10.25晚最终版\\PDF_F407 Core V1.0_2026-10-25.zip",
+    "core_schematic_extracted_for_audit": "C:\\Users\\17922\\Documents\\PROJECT\\水土信息检测系统\\项目核查\\2026-11-22_硬件与余料\\core_final.pdf",
+    "firmware_r6_r7_status": "C:\\Users\\17922\\Documents\\STUDY\\STM32\\STM32_F407_VET6_Project\\F407_HSI_Validation\\README_Air780验证.md"
+  },
+  "manufacturer_sources": [
+    {
+      "name": "亿佰特 TX4G-FPC-8226 产品页",
+      "url": "https://www.ebyte.com/product/1792.html",
+      "http_status": 200,
+      "verified_at": "2026-11-22",
+      "saved_file": "ebyte_TX4G_FPC_8226.html",
+      "readable_file": "ebyte_TX4G_FPC_8226.txt",
+      "verified_specs": ["4G/LTE", "698–960 MHz 与 1710–2700 MHz", "50 Ω", "IPEX-Ⅰ代接口", "82×26 mm FPC", "馈线 112 mm（可定制）"],
+      "text_evidence_lines": "541–546、569–605",
+      "recommended_taobao_keywords": ["亿佰特 TX4G-FPC-8226 IPEX一代", "4G LTE 全频 FPC 贴片天线 IPEX一代 50欧"]
+    },
+    {
+      "name": "深圳市蝙蝠无线 BWIPX-1-001E 制造商规格书",
+      "url": "https://atta.szlcsc.com/upload/public/pdf/source/20201223/C496552_05E5A9956EAE1A8819C5051D085B1DED.pdf",
+      "http_status": 200,
+      "saved_file": "BWIPX_1_001E.pdf",
+      "readable_file": "BWIPX_1_001E.txt",
+      "verified_specs": ["第 1 页型号表明确 BWIPX-1-001E 为一代板端座子"],
+      "note": "明确为一代，不凭焊盘形状猜测一代或四代。天线线端需能扣合此板端座子。"
+    },
+    {
+      "name": "JST XA 制造商系列规格书（立创托管）",
+      "url": "https://atta.szlcsc.com/upload/public/pdf/source/20190411/C264995_364C4325BA220FCDD66B568A104F804D.pdf",
+      "http_status": 200,
+      "saved_file": "JST_XA_LCSC.pdf",
+      "readable_file": "JST_XA_LCSC.txt",
+      "visual_check": "JST_XA_LCSC_page2.png",
+      "verified_specs": ["2.5 mm XA 系列", "6P 配套胶壳 XAP-06V-1", "SXA-001T-P0.6 端子适用 AWG 28–22、绝缘外径 0.8–1.9 mm", "SXA-01T-P0.6 端子适用 AWG 24–20", "3 A 额定值基于 AWG 22/20，不能泛化为所有细线均可承载 3 A"],
+      "verification_method": "第 2 页 PDF 渲染后目视核对接触端子线规与 6P 胶壳；官方站两个 URL 尝试为 403/SSL 失败，故以制造商原始 PDF 的立创附件为实证"
+    }
+  ],
+  "board_interconnect": {
+    "board_end_part": "B06B-XASK-1(LF)(SN)",
+    "series": "JST XA 2.5 mm 6P 立式板端插座",
+    "supplier_part": "C264995",
+    "positions": ["底板 CN1 × 1", "信号板 CN2 × 1"],
+    "quantity_per_set": 2,
+    "actual_purchased_or_soldered_status": "用户说连接端口未买；两板已焊的具体范围不确定。若两个位置均空，买 2 只板端座；若已焊，仅另购线束。PCB BOM 不证明采购完成。",
+    "harness": {
+      "recommended": "购买预压接 JST XA 2.5 mm 6P 双端一一对应线束，建议 15–30 cm、AWG 22 或 24 铜线",
+      "needed_quantity": 1,
+      "optional_spare_quantity": 1,
+      "housing_per_harness": {"part": "XAP-06V-1", "quantity": 2},
+      "contacts_per_harness": {"part": "SXA-001T-P0.6", "quantity": 12, "wire": "AWG 28–22；推荐 AWG 22/24"},
+      "hand_assembly_note": "若自行压接，另备至少 4 只端子，且需合适压接工具。优先购买已压接线束。不能只凭卖家正反向名称判断线序，应要求按端子编号 1↔1 至 6↔6。",
+      "keywords": ["JST XA 2.5 6P 双头线 XAP-06V-1 1对1 22AWG", "B06B-XASK-1 LF SN C264995", "XAP-06V-1 SXA-001T-P0.6"]
+    },
+    "pinout": [
+      {"base_CN1_pin": 1, "signal_CN2_pin": 1, "net": "5 V"},
+      {"base_CN1_pin": 2, "signal_CN2_pin": 2, "net": "5 V"},
+      {"base_CN1_pin": 3, "signal_CN2_pin": 3, "net": "GND"},
+      {"base_CN1_pin": 4, "signal_CN2_pin": 4, "net": "GND"},
+      {"base_CN1_pin": 5, "signal_CN2_pin": 5, "net": "STM32 PA0/UART4_TX → Air MAIN_RXD"},
+      {"base_CN1_pin": 6, "signal_CN2_pin": 6, "net": "Air MAIN_TXD → STM32 PA1/UART4_RX"}
+    ],
+    "important_selection_conditions": ["保留 1/2 两根 5 V、3/4 两根 GND，不省为单根供电", "信号板此接口输入 5 V；底板 12 V 输入不能直接接入", "XA 2.5 mm 与 PH 2.0 / XH 2.54 不是同系列；采购应认型号、锁扣与端子", "线束安装前全断电，万用表逐芯确认编号和无相邻短路"]
+  },
+  "lte_antenna": {
+    "board_position": "信号板 RF1",
+    "board_part": "BWIPX-1-001E",
+    "supplier_part": "C496552",
+    "board_net": "LET_ANT（设计拼写，实际 LTE 主天线）",
+    "connector": "IPEX 一代板端座子；天线选对应一代线端扣头",
+    "impedance_ohms": 50,
+    "recommended_model": "亿佰特 TX4G-FPC-8226",
+    "needed_quantity": 1,
+    "optional_spare_quantity": 1,
+    "keywords": "亿佰特 TX4G-FPC-8226 IPEX一代",
+    "selection_conditions": ["页面汇集多个型号时必须选 8226 / IPEX Ⅰ；让卖家确认可扣合 BWIPX-1-001E", "不是 IPEX 四代、仅 GPS/GNSS 或仅 Wi-Fi 天线", "FPC 尺寸 82×26 mm，馈线约 112 mm，实际布局需留空间；桌面验证可用，长期户外位置/外壳/防水需后续选型", "天线按厂家说明远离金属、屏蔽罩；线端沿垂直方向对准扣合，避免硬拉馈线"]
+  },
+  "tf_card": {
+    "board_position": "核心板 CARD1",
+    "socket_part": "XKTF-015-G",
+    "socket_footprint": "TF-SMD_XKTF-015-N",
+    "socket_supplier_part": "C1121874",
+    "socket_bom_quantity": 1,
+    "purchase_status": "最终 BOM 已列卡座，不代表实际订单或卡座焊接已确认；存储卡本体不在 PCB BOM，用户明确尚未买",
+    "interface": "3.3 V SDIO 四位 microSD/TF",
+    "production_schematic_verified_pages": [1, 4],
+    "pins": {"PC8": "DAT0 / 卡脚7", "PC9": "DAT1 / 卡脚8", "PC10": "DAT2 / 卡脚1", "PC11": "CD/DAT3 / 卡脚2", "PC12": "CLK 经 R7=22 Ω / 卡脚5", "PD2": "CMD / 卡脚3", "PD3": "SD_CARD_DET / 卡脚9", "card_pin4": "+3V3", "card_pin6": "GND"},
+    "supporting_circuit": "CMD、DAT0–3 的 47 kΩ 上拉，检测脚 47 kΩ 上拉，10 µF+100 nF 去耦、信号 ESD 与卡座壳接地已在最终图中具备",
+    "recommended_purchase": "正规品牌 16 GB 或 32 GB microSDHC / TF、Class 10 或 U1，首测 FAT32",
+    "needed_quantity": 1,
+    "optional_spare_quantity": 1,
+    "keywords": ["金士顿 microSDHC 32GB C10 U1 TF卡 正品", "闪迪 microSDHC 16GB 32GB TF卡 正品", "USB microSD TF 读卡器"],
+    "reader": {"needed_quantity_if_none_owned": 1, "purpose": "电脑读取实板产生的文件、核对记录内容"},
+    "no_external_tf_module_needed": true,
+    "test_plan": ["确认板上 CARD1 实装和无短路，断电插卡", "先确认无卡/插卡检测状态，再以 400 kHz 初始 SDIO 识别 CID/CSD/容量", "先 1 位初始化读写，再切 4 位检查；最终用 FatFs FAT32 写入固定文本和带序号样本", "刷新、关闭文件并卸载后取卡，用读卡器核对内容；避免运行中拔卡", "断电重启后追加记录，确认旧文件可读，之后再设计掉电缓存与异常恢复"],
+    "note": "16/32 GB 与 FAT32 是本项目初次联调建议；本轮 SD 协会页面访问失败，未将其标成已下载证据。此处未声称卡座或卡片已实物验证。"
+  },
+  "other_open_items": [
+    {"item": "SIM", "status": "用户尚无专用 SIM；可按已保存合宙硬件环境说明借用能上网的 NanoSIM 手机卡，暂不强制新购", "conditions": "板上 CARD1=SMN-305-ARP7 NanoSIM；手机先确认该卡移动数据和套餐可用，PIN需关闭或由程序处理，整板断电插卡", "saved_official_evidence": "C:\\Users\\17922\\Documents\\STUDY\\STM32\\STM32_F407_VET6_Project\\F407_HSI_Validation\\References\\Air780_R6_20261121\\official_hwenv.txt"},
+    {"item": "GNSS 天线", "status": "仅做探针数据 LTE 上云不需要采购；要验证定位时另行按 GNSS_ANT 与 GNSS_VCC 实板接口选购，不能把 LTE RF1 当 GNSS"},
+    {"item": "Type-C 正反插", "status": "仅一个方向可枚举，仍未验收；设计和 Gerber 检查显示两面数据与 CC 电阻均已连接，需后续实物线缆/座子/焊接排查；不阻塞 UART4 联调"},
+    {"item": "真实 LTE 上云", "status": "R7 通过 UART 回显只能证明探针→核心→Air 串口→核心→CH340，本地固件 CFUN=4 关闭射频；网络注册、PDP、远端 MQTT/HTTP 收数未验证", "next_step": "购置并连接 LTE 天线、插可用 NanoSIM 后，再实现并验证真实网络及远端消息回收；可以先使用公共测试服务或临时电脑服务，无需先租云服务器"}
+  ],
+  "recommended_minimum_shopping": [
+    {"item": "TX4G-FPC-8226 / IPEX 一代 LTE 天线", "quantity": 1, "priority": "上云前必需"},
+    {"item": "XA 2.5 mm 6P 双端 1:1 线束", "quantity": 1, "priority": "正式板间互连必需"},
+    {"item": "B06B-XASK-1(LF)(SN) 板端座", "quantity": "最多 2，只补两板尚未焊接的位置", "priority": "按实物"},
+    {"item": "16/32 GB microSDHC / TF C10 U1", "quantity": 1, "priority": "TF验证必需"},
+    {"item": "USB TF读卡器", "quantity": "1，已有则不买", "priority": "文件验证用"},
+    {"item": "新 SIM", "quantity": "0，可先借手机 NanoSIM", "priority": "可选长期专用"},
+    {"item": "GNSS 天线", "quantity": 0, "priority": "当前 LTE 上云阶段无需"}
+  ]
+}

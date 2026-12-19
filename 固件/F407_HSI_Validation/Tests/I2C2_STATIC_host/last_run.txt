@@ -1,0 +1,82 @@
+﻿Actual source: C:\Users\17922\Documents\STUDY\STM32\STM32_F407_VET6_Project\F407_HSI_Validation\Core\Src\i2c2_static_diag.c
+SHA256: 20D9835988A9DBBD5899E8BCCDBDE10C13FF37B587CD68F78E112B22A055C8EA
+Actual source: C:\Users\17922\Documents\STUDY\STM32\STM32_F407_VET6_Project\F407_HSI_Validation\Core\Src\usart1_test.c
+SHA256: 204602F006F435A0F40157D027B30F5EC8195A8BCBBBDB400F2B857582D682F2
+Run time: 2026-11-24 18:12:52 +08:00
+i2c2_static_diag.c
+usart1_test.c
+static_diag_host.c
+正在生成代码...
+i2c2_static_diag.c
+usart1_test.c
+static_diag_host.c
+正在生成代码...
+R7 PASS boot_release: state=0 request=0 ODR=C00 IDR=C00 match=1 blocked=0 writes=1 edges=0/0 RX=0 TXchunks=5/5
+R7 PASS transition_0_0: state=0 request=0 ODR=C00 IDR=C00 match=1 blocked=0 writes=1 edges=0/0 RX=3 TXchunks=6/5
+R7 PASS transition_0_1: state=1 request=1 ODR=800 IDR=800 match=1 blocked=0 writes=4 edges=1/0 RX=3 TXchunks=6/5
+R7 PASS transition_0_2: state=2 request=2 ODR=0 IDR=0 match=1 blocked=0 writes=4 edges=1/1 RX=3 TXchunks=6/5
+R7 PASS transition_0_3: state=3 request=3 ODR=400 IDR=400 match=1 blocked=0 writes=4 edges=2/1 RX=3 TXchunks=6/5
+R7 PASS transition_1_0: state=0 request=0 ODR=C00 IDR=C00 match=1 blocked=0 writes=7 edges=2/0 RX=3 TXchunks=6/5
+R7 PASS transition_1_1: state=1 request=1 ODR=800 IDR=800 match=1 blocked=0 writes=4 edges=1/0 RX=3 TXchunks=6/5
+R7 PASS transition_1_2: state=2 request=2 ODR=0 IDR=0 match=1 blocked=0 writes=7 edges=1/1 RX=3 TXchunks=6/5
+R7 PASS transition_1_3: state=3 request=3 ODR=400 IDR=400 match=1 blocked=0 writes=7 edges=2/1 RX=3 TXchunks=6/5
+R7 PASS transition_2_0: state=0 request=0 ODR=C00 IDR=C00 match=1 blocked=0 writes=7 edges=2/2 RX=3 TXchunks=6/5
+R7 PASS transition_2_1: state=1 request=1 ODR=800 IDR=800 match=1 blocked=0 writes=7 edges=1/2 RX=3 TXchunks=6/5
+R7 PASS transition_2_2: state=2 request=2 ODR=0 IDR=0 match=1 blocked=0 writes=4 edges=1/1 RX=3 TXchunks=6/5
+R7 PASS transition_2_3: state=3 request=3 ODR=400 IDR=400 match=1 blocked=0 writes=7 edges=2/1 RX=3 TXchunks=6/5
+R7 PASS transition_3_0: state=0 request=0 ODR=C00 IDR=C00 match=1 blocked=0 writes=7 edges=4/2 RX=3 TXchunks=6/5
+R7 PASS transition_3_1: state=1 request=1 ODR=800 IDR=800 match=1 blocked=0 writes=7 edges=3/2 RX=3 TXchunks=6/5
+R7 PASS transition_3_2: state=2 request=2 ODR=0 IDR=0 match=1 blocked=0 writes=7 edges=3/1 RX=3 TXchunks=6/5
+R7 PASS transition_3_3: state=3 request=3 ODR=400 IDR=400 match=1 blocked=0 writes=4 edges=2/1 RX=3 TXchunks=6/5
+R7 PASS hold_0: state=0 request=0 ODR=C00 IDR=C00 match=1 blocked=0 writes=1 edges=0/0 RX=1 TXchunks=67/67
+R7 PASS hold_1: state=1 request=1 ODR=800 IDR=800 match=1 blocked=0 writes=4 edges=1/0 RX=1 TXchunks=67/67
+R7 PASS hold_2: state=2 request=2 ODR=0 IDR=0 match=1 blocked=0 writes=4 edges=1/1 RX=1 TXchunks=67/67
+R7 PASS hold_3: state=3 request=3 ODR=400 IDR=400 match=1 blocked=0 writes=4 edges=2/1 RX=1 TXchunks=67/67
+R7 PASS scl_low_failure: state=4 request=2 ODR=800 IDR=C00 match=0 blocked=1 writes=2 edges=0/0 RX=1 TXchunks=6/5
+R7 PASS scl_fault_release: state=0 request=0 ODR=C00 IDR=C00 match=1 blocked=0 writes=8 edges=2/2 RX=3 TXchunks=6/5
+R7 PASS sda_low_failure: state=2 request=2 ODR=0 IDR=800 match=0 blocked=0 writes=4 edges=1/0 RX=1 TXchunks=6/5
+R7 PASS external_scl_low: state=0 request=0 ODR=C00 IDR=800 match=0 blocked=0 writes=1 edges=1/0 RX=0 TXchunks=5/5
+R7 PASS external_sda_low: state=0 request=0 ODR=C00 IDR=400 match=0 blocked=0 writes=1 edges=0/1 RX=0 TXchunks=5/5
+R7 PASS config_mismatch: state=0 request=0 ODR=C00 IDR=C00 match=1 blocked=0 writes=1 edges=0/0 RX=0 TXchunks=5/5
+R7 PASS tick_wrap: state=2 request=2 ODR=0 IDR=0 match=1 blocked=0 writes=4 edges=1/1 RX=1 TXchunks=67/67
+R7 PASS uart_main_only: state=2 request=2 ODR=0 IDR=0 match=1 blocked=0 writes=4 edges=1/1 RX=4 TXchunks=6/6
+R7 PASS tx_full_release: state=0 request=0 ODR=C00 IDR=C00 match=1 blocked=0 writes=7 edges=2/2 RX=13 TXchunks=40/40
+R7 PASS raw_echo_handler_null: state=2 request=2 ODR=0 IDR=0 match=1 blocked=0 writes=4 edges=1/1 RX=5 TXchunks=7/7
+R7 PASS uart_poll_budget: state=3 request=3 ODR=400 IDR=400 match=1 blocked=0 writes=4 edges=2/1 RX=129 TXchunks=6/5
+R7 PASS uart2_callback_routing: state=0 request=0 ODR=C00 IDR=C00 match=1 blocked=0 writes=1 edges=0/0 RX=1 TXchunks=6/5
+R7 PASS uart4_callback_routing: state=0 request=0 ODR=C00 IDR=C00 match=1 blocked=0 writes=1 edges=0/0 RX=1 TXchunks=6/5
+R8 PASS boot_release: state=0 request=0 ODR=C00 IDR=C00 match=1 blocked=0 writes=1 edges=0/0 RX=0 TXchunks=5/5
+R8 PASS transition_0_0: state=0 request=0 ODR=C00 IDR=C00 match=1 blocked=0 writes=1 edges=0/0 RX=3 TXchunks=6/5
+R8 PASS transition_0_1: state=1 request=1 ODR=800 IDR=800 match=1 blocked=0 writes=4 edges=1/0 RX=3 TXchunks=6/5
+R8 PASS transition_0_2: state=2 request=2 ODR=0 IDR=0 match=1 blocked=0 writes=4 edges=1/1 RX=3 TXchunks=6/5
+R8 PASS transition_0_3: state=3 request=3 ODR=400 IDR=400 match=1 blocked=0 writes=4 edges=2/1 RX=3 TXchunks=6/5
+R8 PASS transition_1_0: state=0 request=0 ODR=C00 IDR=C00 match=1 blocked=0 writes=7 edges=2/0 RX=3 TXchunks=6/5
+R8 PASS transition_1_1: state=1 request=1 ODR=800 IDR=800 match=1 blocked=0 writes=4 edges=1/0 RX=3 TXchunks=6/5
+R8 PASS transition_1_2: state=2 request=2 ODR=0 IDR=0 match=1 blocked=0 writes=7 edges=1/1 RX=3 TXchunks=6/5
+R8 PASS transition_1_3: state=3 request=3 ODR=400 IDR=400 match=1 blocked=0 writes=7 edges=2/1 RX=3 TXchunks=6/5
+R8 PASS transition_2_0: state=0 request=0 ODR=C00 IDR=C00 match=1 blocked=0 writes=7 edges=2/2 RX=3 TXchunks=6/5
+R8 PASS transition_2_1: state=1 request=1 ODR=800 IDR=800 match=1 blocked=0 writes=7 edges=1/2 RX=3 TXchunks=6/5
+R8 PASS transition_2_2: state=2 request=2 ODR=0 IDR=0 match=1 blocked=0 writes=4 edges=1/1 RX=3 TXchunks=6/5
+R8 PASS transition_2_3: state=3 request=3 ODR=400 IDR=400 match=1 blocked=0 writes=7 edges=2/1 RX=3 TXchunks=6/5
+R8 PASS transition_3_0: state=0 request=0 ODR=C00 IDR=C00 match=1 blocked=0 writes=7 edges=4/2 RX=3 TXchunks=6/5
+R8 PASS transition_3_1: state=1 request=1 ODR=800 IDR=800 match=1 blocked=0 writes=7 edges=3/2 RX=3 TXchunks=6/5
+R8 PASS transition_3_2: state=2 request=2 ODR=0 IDR=0 match=1 blocked=0 writes=7 edges=3/1 RX=3 TXchunks=6/5
+R8 PASS transition_3_3: state=3 request=3 ODR=400 IDR=400 match=1 blocked=0 writes=4 edges=2/1 RX=3 TXchunks=6/5
+R8 PASS hold_0: state=0 request=0 ODR=C00 IDR=C00 match=1 blocked=0 writes=1 edges=0/0 RX=1 TXchunks=67/67
+R8 PASS hold_1: state=1 request=1 ODR=800 IDR=800 match=1 blocked=0 writes=4 edges=1/0 RX=1 TXchunks=67/67
+R8 PASS hold_2: state=2 request=2 ODR=0 IDR=0 match=1 blocked=0 writes=4 edges=1/1 RX=1 TXchunks=67/67
+R8 PASS hold_3: state=3 request=3 ODR=400 IDR=400 match=1 blocked=0 writes=4 edges=2/1 RX=1 TXchunks=67/67
+R8 PASS scl_low_failure: state=4 request=2 ODR=800 IDR=C00 match=0 blocked=1 writes=2 edges=0/0 RX=1 TXchunks=6/5
+R8 PASS scl_fault_release: state=0 request=0 ODR=C00 IDR=C00 match=1 blocked=0 writes=8 edges=2/2 RX=3 TXchunks=6/5
+R8 PASS sda_low_failure: state=2 request=2 ODR=0 IDR=800 match=0 blocked=0 writes=4 edges=1/0 RX=1 TXchunks=6/5
+R8 PASS external_scl_low: state=0 request=0 ODR=C00 IDR=800 match=0 blocked=0 writes=1 edges=1/0 RX=0 TXchunks=5/5
+R8 PASS external_sda_low: state=0 request=0 ODR=C00 IDR=400 match=0 blocked=0 writes=1 edges=0/1 RX=0 TXchunks=5/5
+R8 PASS config_mismatch: state=0 request=0 ODR=C00 IDR=C00 match=1 blocked=0 writes=1 edges=0/0 RX=0 TXchunks=5/5
+R8 PASS tick_wrap: state=2 request=2 ODR=0 IDR=0 match=1 blocked=0 writes=4 edges=1/1 RX=1 TXchunks=67/67
+R8 PASS uart_main_only: state=2 request=2 ODR=0 IDR=0 match=1 blocked=0 writes=4 edges=1/1 RX=4 TXchunks=6/6
+R8 PASS tx_full_release: state=0 request=0 ODR=C00 IDR=C00 match=1 blocked=0 writes=7 edges=2/2 RX=13 TXchunks=40/40
+R8 PASS raw_echo_handler_null: state=2 request=2 ODR=0 IDR=0 match=1 blocked=0 writes=4 edges=1/1 RX=5 TXchunks=7/7
+R8 PASS uart_poll_budget: state=3 request=3 ODR=400 IDR=400 match=1 blocked=0 writes=4 edges=2/1 RX=129 TXchunks=6/5
+R8 PASS uart2_callback_routing: state=0 request=0 ODR=C00 IDR=C00 match=1 blocked=0 writes=1 edges=0/0 RX=1 TXchunks=6/5
+R8 PASS uart4_callback_routing: state=0 request=0 ODR=C00 IDR=C00 match=1 blocked=0 writes=1 edges=0/0 RX=1 TXchunks=6/5
+PASS: 68 runs (34 per UART4 owner: R7, R8); simulated HAL callbacks.

@@ -1,0 +1,23 @@
+{
+  "name": "ws-monitor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "@noble/ciphers": "2.5.0",
+    "aedes": "1.2.0",
+    "jpeg-js": "0.4.4",
+    "leaflet": "1.9.4",
+    "pdfkit": "0.15.2",
+    "qrcode": "1.5.4"
+  },
+  "devDependencies": {
+    "mqtt": "5.14.1"
+  }
+}

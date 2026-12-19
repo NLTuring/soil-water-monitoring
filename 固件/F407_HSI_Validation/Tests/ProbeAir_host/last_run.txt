@@ -1,0 +1,33 @@
+﻿Actual source SHA256: FBB1B980FEB05CE16CE894806F3662CA7A6216B9BB7B17B097EEE765BB4D1DCE
+Run time: 2026-11-24 18:12:59 +08:00
+probe_air_chain.c
+probe_air_host.c
+正在生成代码...
+PASS probe_absent_no_send
+PASS startup_waits_for_air
+PASS exact_return_success
+PASS sample_only_sent_once
+PASS busy_keeps_latest_sample
+PASS inflight_snapshot_and_latest_queue
+PASS cached_sample_expires
+PASS probe_invalid_cancels_unsent
+PASS probe_invalid_during_inflight
+PASS wrong_token
+PASS changed_data_with_valid_crc
+PASS bad_crc
+PASS bare_ok_is_not_data
+PASS unterminated_return
+PASS transport_error_no_resend
+PASS late_result_rejected
+PASS watchdog_then_orphan
+PASS submit_error_no_retry_old_sample
+PASS negative_temperature
+PASS numeric_boundaries_and_sample_wrap
+PASS tick_wrap_cached_expiry
+PASS ten_real_sample_roundtrips
+PASS status_and_other_commands
+PASS air_failure_clears_current_valid
+PASS log_backpressure_counted
+PASS overflowing_return_number
+PASS future_irq_tick_is_not_expired
+PASS: 27 independent-process probe/Air bridge scenarios. UART and physical probe are mocked.

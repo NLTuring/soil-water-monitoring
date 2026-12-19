@@ -1,0 +1,23 @@
+control_host.c
+store.c
+gps.c
+invariants.c
+media_v1.c
+photo_v1.c
+a3_codec.c
+monocypher.c
+tf_logic.c
+ff.c
+正在生成代码...
+FAIL line 248 !ctrl.installed && !ctrl.proven && !starts && ctrl.prior==105 frame=12 phase=1 tip=5 error=-
+S35 active fixture wire=A3.KRILKLeDM_nbfwJsdtVk1QcAAADcV1IRZGuPyLXhL5ZIQBdal9_ZL5Btb5VWQeZqWudLISfSzNEYKxBPZCwhtI0uOWvHRWdH7yAkWjgyBISd-ye6TvmfpNGez9gglIeyIdX9aqyaSb7uP2k1CJyScXljDVtXODCOs-w6rv1BM7CnLP2cuk2W8A
+PASS integrated C replay, S/V/G=18, delivered down=22, lost=#11, L=1 local=459 n=464 starts=1 high=105 K+Q(0) idle
+PASS 17/18 up identical with active G2; #35 differs only at S[5] 03->0B (receiver busy); re-encoded match
+sizeof state=108 journal=820 permit=28 obs=416
+PASS power loss after L before first G -> Q105/K, V/v, query absent, same local, reserve+confirm, one start
+Traceback (most recent call last):
+  File "C:\Users\17922\Documents\PROJECT\姘村湡淇℃伅妫�娴嬬郴缁焅鍥轰欢\F407_HSI_Validation\StationA3\Tests\Next\control.py", line 23, in <module>
+    subprocess.run([Path(work)/'run.exe'],input=data,cwd=work,check=True,timeout=150)
+  File "C:\Users\17922\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '[WindowsPath('C:/Users/17922/AppData/Local/Temp/a3s3-phy72ft3/run.exe')]' returned non-zero exit status 2.

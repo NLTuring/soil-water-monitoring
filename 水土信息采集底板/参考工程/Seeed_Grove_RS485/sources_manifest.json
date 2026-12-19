@@ -1,0 +1,20 @@
+[
+  {
+    "file": "C:\\Users\\17922\\Documents\\PROJECT\\水土信息检测系统\\水土信息采集底板\\参考工程_2026-10-30\\Seeed_Grove_RS485\\Grove-RS485-Eagle-source.zip",
+    "bytes": 120115,
+    "sha256": "fa72ce0a02b9d011dc77eba9cf367a07d95771e1dba52af8cb50276e50a7efd0",
+    "source_url": "https://files.seeedstudio.com/wiki/Grove-RS485/res/Grove%20-%20RS485.zip",
+    "members": [
+      "Grove - RS485/",
+      "Grove - RS485/Grove-RS485.brd",
+      "Grove - RS485/Grove-RS485.pdf",
+      "Grove - RS485/Grove-RS485.sch"
+    ]
+  },
+  {
+    "file": "C:\\Users\\17922\\Documents\\PROJECT\\水土信息检测系统\\水土信息采集底板\\参考工程_2026-10-30\\Seeed_Grove_RS485\\Grove-RS485-schematic.pdf",
+    "bytes": 40990,
+    "sha256": "29baf396c8b4655291397191eafa0f1646204aa624c9feadd7d7e693005bf0b6",
+    "source_url": "https://files.seeedstudio.com/wiki/Grove-RS485/res/Grove%20-%20RS485.zip"
+  }
+]

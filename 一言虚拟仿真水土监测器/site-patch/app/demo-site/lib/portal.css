@@ -1,0 +1,112 @@
+/* 登录注册 · 个人中心 · 统一简报。沿用主站的纸张、叶片与赭石配色。 */
+:root{--portal-ink:#20211c;--portal-drop:#3d7a6b;--portal-drop-2:#8fc7a4}
+
+/* 水滴小言形象 */
+.drop{display:block;overflow:visible}
+.drop-body{fill:var(--portal-drop)}
+.drop-shine{fill:none;stroke:#fff;stroke-opacity:.62;stroke-width:3;stroke-linecap:round}
+.drop-eye{fill:#20211c}
+.drop-smile{fill:none;stroke:#20211c;stroke-width:2.6;stroke-linecap:round}
+.mini-drop{width:44px;flex:none}
+
+/* ───────── 登录 / 注册 ───────── */
+body.auth-page{background:var(--paper)}
+.auth{min-height:100vh;display:grid;grid-template-columns:1.08fr minmax(360px,.92fr)}
+.auth-brand{position:relative;overflow:hidden;padding:clamp(28px,4.4vw,72px);display:flex;flex-direction:column;justify-content:space-between;gap:32px;
+  background:radial-gradient(120% 90% at 12% 8%,#e4f2bf 0%,transparent 55%),radial-gradient(90% 80% at 92% 96%,var(--sand) 0%,transparent 60%),linear-gradient(155deg,#f3f8e4 0%,#f7f8f3 62%)}
+.auth-brand:after{content:'';position:absolute;inset:auto -12% -28% -12%;height:52%;border-radius:50%;background:radial-gradient(closest-side,#d9edaa55,transparent 70%);pointer-events:none}
+.auth-brand h1{font-size:clamp(40px,5.2vw,78px);line-height:1.04;letter-spacing:-.035em;margin:18px 0 14px;max-width:11em}
+.auth-brand h1 em{font-style:normal;background:linear-gradient(100deg,var(--portal-drop),var(--graph));-webkit-background-clip:text;background-clip:text;color:transparent}
+.auth-brand p.lead{font-size:clamp(17px,1.5vw,21px);color:var(--ink-2);max-width:26em}
+.auth-points{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:12px;font-size:var(--label);color:var(--ink-2)}
+.auth-points li{display:flex;align-items:center;gap:11px}
+.auth-points b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:9px;background:var(--panel);border:1px solid var(--line);font:600 13px var(--number)}
+.auth-stamp{position:relative;z-index:1;display:inline-flex;align-items:center;gap:8px;align-self:flex-start;padding:7px 13px;border:1px solid var(--line-strong);border-radius:999px;color:var(--ochre);font-size:var(--small);font-weight:600;background:#fff9}
+.auth-drop{width:clamp(84px,9vw,132px);filter:drop-shadow(0 18px 26px #2c5a4a2e);animation:drop-float 5s ease-in-out infinite}
+@keyframes drop-float{50%{transform:translateY(-9px) rotate(-2deg)}}
+
+.auth-main{display:grid;place-items:center;padding:clamp(22px,4vw,56px)}
+.auth-card{width:min(430px,100%);background:var(--panel);border:1px solid var(--line);border-radius:26px;padding:clamp(22px,2.6vw,34px);box-shadow:0 30px 70px -40px #20211c55}
+.auth-tabs{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:5px;border-radius:14px;background:var(--plot);margin-bottom:22px}
+.auth-tabs button{min-height:46px;border-radius:10px;background:transparent;color:var(--muted);font-size:var(--base);font-weight:600}
+.auth-tabs button:hover{background:var(--hover);color:var(--ink)}
+.auth-tabs button[aria-selected=true]{background:var(--ink);color:var(--panel)}
+.auth-form{display:grid;gap:15px}
+.auth-form[hidden]{display:none}
+.auth-form h2{font-size:clamp(24px,2.2vw,30px);letter-spacing:-.02em}
+.auth-form .hint{margin-top:-6px}
+.field{display:grid;gap:7px}
+.field span{font-size:var(--small);color:var(--muted);font-weight:600;letter-spacing:.02em}
+.field input{min-height:52px;padding:12px 15px;border:1.5px solid var(--line);border-radius:13px;background:var(--field);font-size:var(--base);transition:border-color var(--motion),box-shadow var(--motion)}
+.field input:focus{outline:0;border-color:var(--graph);box-shadow:0 0 0 4px #748e3526}
+.field input[aria-invalid=true]{border-color:#b4472c}
+.auth-meter{display:flex;align-items:center;gap:12px}
+.auth-meter .track{flex:1;height:8px;border-radius:99px;background:var(--plot);overflow:hidden}
+.auth-meter .track i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--ochre),var(--graph));transition:width 220ms ease}
+.auth-meter small{min-width:5.5em;font-size:var(--small);color:var(--muted)}
+.auth-submit{min-height:54px;border-radius:14px;font-size:var(--base);background:var(--ink)}
+.auth-submit:hover{background:var(--leaf);color:#20211c}
+.auth-msg{min-height:22px;margin:0;font-size:var(--label);color:#b4472c}
+.auth-msg:empty{display:none}
+.auth-foot{margin-top:18px;font-size:var(--small);color:var(--muted);line-height:1.6}
+@media(max-width:900px){.auth{grid-template-columns:1fr}.auth-brand{padding-block:34px}.auth-points{display:none}}
+
+/* ───────── 个人中心 ───────── */
+.portal-hero{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:16px 24px;margin-bottom:24px}
+.portal-hero h1{font-size:clamp(34px,4vw,58px);letter-spacing:-.03em;line-height:1.08}
+.portal-hero .who{display:flex;align-items:center;gap:10px;font-size:var(--label);color:var(--muted)}
+.portal-hero .who b{color:var(--ink);font-size:var(--base)}
+.portal-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px;align-items:start}
+.wallet{position:relative;overflow:hidden;background:linear-gradient(150deg,#20211c 0%,#34372c 58%,#47503a 100%);color:#faf9f3;border:0}
+.wallet .eyebrow{color:#cfd3c2}
+.wallet-amount{display:flex;align-items:baseline;gap:8px;margin:10px 0 4px}
+.wallet-amount b{font:600 clamp(46px,5.4vw,76px)/1 var(--number);letter-spacing:-.03em}
+.wallet-amount span{font-size:20px;color:#cfd3c2}
+.wallet-bar{height:10px;border-radius:99px;background:#ffffff22;overflow:hidden;margin:18px 0 12px}
+.wallet-bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#d9edaa,#8fc7a4);transition:width 420ms ease}
+.wallet-split{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:var(--small);color:#d7dacb}
+.wallet-split b{color:#fff;font-weight:600}
+.wallet-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.wallet-actions button,.wallet-actions .button{background:#d9edaa;color:#20211c}
+.wallet-actions button:hover,.wallet-actions .button:hover{background:#fff}
+.wallet .tag{background:#ffffff1f;color:#faf9f3}
+.ledger{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border-radius:14px;overflow:hidden;margin-top:4px}
+@media(max-width:620px){.ledger{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ledger div{background:var(--panel);padding:14px 16px}
+.ledger span{display:block;font-size:var(--small);color:var(--muted)}
+.ledger b{display:block;font:600 clamp(19px,1.7vw,24px)/1.3 var(--number);margin-top:4px}
+.recharge-amounts{display:flex;flex-wrap:wrap;gap:9px;margin:6px 0 14px}
+.recharge-amounts button{min-height:46px;padding:8px 18px;border-radius:12px;background:var(--plot);color:var(--ink);border:1.5px solid var(--line);font-weight:600}
+.recharge-amounts button:hover{background:var(--hover)}
+.recharge-amounts button[aria-pressed=true]{background:var(--leaf);border-color:var(--graph)}
+.recharge-row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.recharge-row label{display:grid;gap:6px;font-size:var(--small);color:var(--muted);font-weight:600}
+.recharge-row input{min-height:48px;width:9.5em;padding:10px 13px;border:1.5px solid var(--line);border-radius:12px;background:var(--field);font-size:var(--base)}
+.recharge-row input:focus{outline:0;border-color:var(--graph);box-shadow:0 0 0 4px #748e3526}
+.pay{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;margin-top:18px;padding:18px;border:1px dashed var(--line-strong);border-radius:16px;background:var(--plot)}
+.pay[hidden]{display:none}
+.pay-qr{display:grid;place-items:center;width:196px;height:196px;padding:10px;background:#fff;border-radius:14px;border:1px solid var(--line)}
+.pay-qr svg{width:100%;height:100%;display:block}
+.pay-qr:empty:after{content:'二维码生成中…';color:var(--muted);font-size:var(--small)}
+.pay h3{margin:0 0 6px;font-size:19px}
+.pay ol{margin:8px 0 0;padding-left:1.2em;font-size:var(--small);color:var(--muted);line-height:1.7}
+.pay-status{margin-top:10px;font-size:var(--label);font-weight:600}
+.pay-status[data-state=paid]{color:#3f6b2a}
+.pay-status[data-state=fail]{color:#b4472c}
+.pay-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}
+.pay-actions button,.pay-actions .button{min-height:42px;font-size:var(--small)}
+.pay-url{width:100%;min-height:54px;margin-top:10px;padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:var(--panel);font:12px var(--mono-face);color:var(--muted);resize:vertical}
+@media(max-width:980px){.portal-grid{grid-template-columns:1fr}.pay{grid-template-columns:1fr}}
+
+/* ───────── 统一简报 ───────── */
+.brief{position:relative;background:linear-gradient(180deg,#fffdf6 0%,var(--panel) 46%);border-style:dashed}
+.brief-head{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.brief-head .mini-drop{width:44px;flex:none}
+.brief-out{min-height:120px;padding:18px 20px;border-radius:14px;background:var(--plot);font-size:var(--base);line-height:1.75;white-space:pre-wrap;overflow-wrap:anywhere}
+.brief-out:empty{display:grid;place-items:center;color:var(--muted);font-size:var(--label)}
+.brief-out:empty:before{content:'点击「让小言生成简报」，我会按统一格式汇总当前筛选范围的数据。'}
+.brief-out strong{color:var(--graph)}
+.brief-tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.brief-tools .button{background:var(--plot);color:var(--ink);border:1.5px solid var(--line)}
+.brief-tools .button:hover{background:var(--leaf)}
+.note-strip{display:flex;align-items:center;gap:10px;padding:12px 16px;border-radius:14px;background:var(--sand);color:var(--ochre);font-size:var(--small);font-weight:600;margin-bottom:18px}

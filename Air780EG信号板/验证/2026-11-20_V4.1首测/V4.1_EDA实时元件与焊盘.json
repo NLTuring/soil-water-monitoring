@@ -1,0 +1,1854 @@
+{
+  "success": true,
+  "result": {
+    "pcb": {
+      "itemType": "PCB",
+      "uuid": "6855af216869469faab0319372a1aa11",
+      "name": "EG定位器V4.1",
+      "parentProjectUuid": "f6e12ae74a94099689657e21d4babf9d671e30f59da9e1af9af725861dab0c81",
+      "parentBoardName": "72fef470d1783d27"
+    },
+    "components": [
+      {
+        "id": "e1",
+        "ref": "SW1",
+        "name": "={Manufacturer Part}",
+        "part": "GT-TC029B-H025-L1N",
+        "value": {
+          "Footprint": "SW-SMD_L3.9-W3.0-P4.45",
+          "LCSC Part Name": "立式两脚小龟H2.5 250gf 无柱",
+          "Supplier Footprint": "SMD,342.5mm",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20201014/C843665_B07D254A2E90B746498E934B945CCD5F.pdf",
+          "3D Model": "b26698b69f274ffabef8a26c7d0e5dd1",
+          "3D Model Title": "SW-SMD_L3.9-W2.9-H2.0-LS4.8",
+          "3D Model Transform": "188.976,114.174,0,0,0,0,0,0,0",
+          "Contact Current": "50mA",
+          "Voltage Rating (DC)": "12V",
+          "Insulation Resistance": "100MΩ",
+          "Circuit": "单刀单掷",
+          "Mounting Style": "立贴",
+          "Actuator Style": "圆形按钮",
+          "Actuator/Cap Color": "黑色",
+          "With Lamp": "无",
+          "Operating Force": "250gf@±30gf",
+          "Mechanical Life": "100000",
+          "Operating Temperature": "-30℃~+85℃",
+          "Pin Style": "SMD接片",
+          "Switch Length": "3.9mm",
+          "Switch Width": "2.9mm",
+          "Switch Height": "2.5mm",
+          "Strike Gundam": "否",
+          "Description": "触点电流:50mA;额定电压(DC):12V;绝缘电阻:100MΩ;电路结构:单刀单掷;安装方式:立贴;按钮形状:圆形按钮;按钮/盖帽颜色:黑色;带灯:无;作用力:250gf@±30gf;机械寿命:100000;工作温度:-30℃~+85℃;引脚样式:SMD接片;开关长度:3.9mm;开关宽度:2.9mm;开关高度:2.5mm;带支架:否;",
+          "Device": "GT-TC029B-H025-L1N",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1e32037"
+        },
+        "pads": [
+          {
+            "primitiveId": "e5",
+            "net": "GND",
+            "padNumber": "1"
+          },
+          {
+            "primitiveId": "e6",
+            "net": "RESET",
+            "padNumber": "2"
+          }
+        ]
+      },
+      {
+        "id": "e2",
+        "ref": "C7",
+        "name": "={Value}",
+        "part": "CL05A106MP5NUNC",
+        "value": {
+          "Footprint": "C0402",
+          "LCSC Part Name": "10uF ±20% 10V",
+          "Supplier Footprint": "0402",
+          "JLCPCB Part Class": "扩展库",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20231220/1EF805BAE1520675928CC4638D279E74.pdf",
+          "3D Model": "36a51122f27c49738f86b3bfa98863e0",
+          "3D Model Title": "C0402_L1.0-W0.5-H0.5",
+          "3D Model Transform": "39.37,19.685,0,0,0,0,0,0,0",
+          "Value": "10uF",
+          "Tolerance": "±20%",
+          "Voltage Rated": "10V",
+          "Temperature Coefficient": "X5R",
+          "Description": "容值:10uF;精度:±20%;额定电压:10V;材质(温度系数):X5R;",
+          "Device": "CL05A106MP5NUNC",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1e28578"
+        },
+        "pads": [
+          {
+            "primitiveId": "e16",
+            "net": "GND",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e17",
+            "net": "GNSS_VCC",
+            "padNumber": "1"
+          }
+        ]
+      },
+      {
+        "id": "e40",
+        "ref": "R2",
+        "name": "={Value}",
+        "part": "0402WGF1002TCE",
+        "value": {
+          "Footprint": "R0402",
+          "LCSC Part Name": "10kΩ ±1% 62.5mW 厚膜电阻",
+          "Supplier Footprint": "0402",
+          "JLCPCB Part Class": "基础库",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf",
+          "3D Model": "671aefced39d4c318694bba8bd8efd39",
+          "3D Model Title": "R0402_L1.0-W0.5-H0.5",
+          "3D Model Transform": "39.37,19.685,0,0,0,0,0,0.0005,0",
+          "Type": "厚膜电阻",
+          "Value": "10kΩ",
+          "Tolerance": "±1%",
+          "Power(Watts)": "62.5mW",
+          "Overload Voltage (Max)": "50V",
+          "Temperature Coefficient": "±100ppm/℃",
+          "Operating Temperature Range": "-55℃~+155℃",
+          "Description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:62.5mW;最大工作电压:50V;温度系数:±100ppm/℃;",
+          "Device": "0402WGF1002TCE",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1e35588"
+        },
+        "pads": [
+          {
+            "primitiveId": "e12",
+            "net": "SIM_DATA",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e13",
+            "net": "SIM_VDD",
+            "padNumber": "1"
+          }
+        ]
+      },
+      {
+        "id": "e47",
+        "ref": "R3",
+        "name": "={Value}",
+        "part": "0402WGF0000TCE",
+        "value": {
+          "Footprint": "R0402",
+          "LCSC Part Name": "0Ω ±1% 62.5mW 厚膜电阻",
+          "Supplier Footprint": "0402",
+          "JLCPCB Part Class": "基础库",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf",
+          "3D Model": "671aefced39d4c318694bba8bd8efd39",
+          "3D Model Title": "R0402_L1.0-W0.5-H0.5",
+          "3D Model Transform": "39.37,19.685,0,0,0,0,0,0.0005,0",
+          "Type": "厚膜电阻",
+          "Value": "0Ω",
+          "Tolerance": "±1%",
+          "Power(Watts)": "62.5mW",
+          "Overload Voltage (Max)": "50V",
+          "Temperature Coefficient": "±800ppm/℃",
+          "Operating Temperature Range": "-55℃~+155℃",
+          "Description": "电阻类型:厚膜电阻;阻值:0Ω;精度:±1%;功率:62.5mW;最大工作电压:50V;温度系数:±800ppm/℃;",
+          "Device": "0402WGF0000TCE",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1e35664"
+        },
+        "pads": [
+          {
+            "primitiveId": "e12",
+            "net": "PWRKEY",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e13",
+            "net": "GND",
+            "padNumber": "1"
+          }
+        ]
+      },
+      {
+        "id": "e89",
+        "ref": "CARD1",
+        "name": "={Manufacturer Part}",
+        "part": "SMN-305-ARP7",
+        "value": {
+          "Footprint": "NANO-SIM-SMD_SMN-305-ARP7",
+          "LCSC Part Name": "翻盖式 NanoSIM卡 卡座",
+          "Supplier Footprint": "SMD",
+          "JLCPCB Part Class": "扩展库",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20210906/1E62678A42BE1E594705537ECE0FD854.pdf",
+          "3D Model": "02c9baf8567248eb932d21f89b751e31",
+          "3D Model Title": "NANO-SIM-SMD_SMN-305-ARP7",
+          "3D Model Transform": "488.188,555.117,0,0,0,0,-0.002,-9.608,0",
+          "Card Connection Mode": "翻盖式",
+          "Card Type": "NanoSIM卡",
+          "Connector Type": "卡座",
+          "Body Height (Max)": "1.4mm",
+          "Contact Material": "磷铜",
+          "Contact Plating": "金",
+          "Operating Temperature Range": "-25℃~+85℃",
+          "Soldering Temperature(Max)": "260℃",
+          "Description": "卡连接方式:翻盖式;卡类型:NanoSIM卡;连接器类型:卡座;本体最大高度:1.4mm;触头材质:磷铜;触头镀层:金;工作温度范围:-25℃~+85℃;焊接温度(最大值):260℃;",
+          "Device": "SMN-305-ARP7",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1e1256"
+        },
+        "pads": [
+          {
+            "primitiveId": "e14",
+            "net": "SIM_VDD",
+            "padNumber": "1"
+          },
+          {
+            "primitiveId": "e15",
+            "net": "SIM_RST",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e16",
+            "net": "SIM_CLK",
+            "padNumber": "3"
+          },
+          {
+            "primitiveId": "e17",
+            "net": "GND",
+            "padNumber": "5"
+          },
+          {
+            "primitiveId": "e19",
+            "net": "SIM_DATA",
+            "padNumber": "7"
+          },
+          {
+            "primitiveId": "e20",
+            "net": "",
+            "padNumber": "8"
+          },
+          {
+            "primitiveId": "e21",
+            "net": "GND",
+            "padNumber": "9"
+          },
+          {
+            "primitiveId": "e22",
+            "net": "GND",
+            "padNumber": "10"
+          },
+          {
+            "primitiveId": "e23",
+            "net": "GND",
+            "padNumber": "11"
+          }
+        ]
+      },
+      {
+        "id": "e114",
+        "ref": "C1",
+        "name": "={Value}",
+        "part": "CL05B104KO5NNNC",
+        "value": {
+          "Footprint": "C0402",
+          "LCSC Part Name": "100nF ±10% 16V",
+          "Supplier Footprint": "0402",
+          "JLCPCB Part Class": "基础库",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20160218/1457707763339.pdf",
+          "3D Model": "36a51122f27c49738f86b3bfa98863e0",
+          "3D Model Title": "C0402_L1.0-W0.5-H0.5",
+          "3D Model Transform": "39.37,19.685,0,0,0,0,0,0,0",
+          "Value": "100nF",
+          "Tolerance": "±10%",
+          "Voltage Rated": "16V",
+          "Temperature Coefficient": "X7R",
+          "Description": "容值:100nF;精度:±10%;额定电压:16V;材质(温度系数):X7R;",
+          "Device": "CL05B104KO5NNNC",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1e1628"
+        },
+        "pads": [
+          {
+            "primitiveId": "e16",
+            "net": "SIM_VDD",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e17",
+            "net": "GND",
+            "padNumber": "1"
+          }
+        ]
+      },
+      {
+        "id": "e115",
+        "ref": "C2",
+        "name": "={Value}",
+        "part": "TLJB227M006R0500",
+        "value": {
+          "Footprint": "CASE-B_3528",
+          "LCSC Part Name": "220uF ±20% 6.3V",
+          "Supplier Footprint": "CASE-B-3528",
+          "JLCPCB Part Class": "扩展库",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20181016/C313517_95E099C94D57B8A6005DAF15C3058A23.pdf",
+          "3D Model": "b77bd53aeda446d2bdd09b0fdaf9418a",
+          "3D Model Title": "CASE-B_L3.5-W2.8-H1.9",
+          "3D Model Transform": "145.669,110.236,0,0,0,0,0,0,0",
+          "Value": "220uF",
+          "Tolerance": "±20%",
+          "Rated Voltage": "6.3V",
+          "Equivalent Series Resistance(ESR)": "500mΩ@100kHz",
+          "Operating Temperature": "-55℃~+125℃",
+          "Description": "容值:220uF;精度:±20%;额定电压:6.3V;等效串联电阻:500mΩ@100kHz;",
+          "Device": "TLJB227M006R0500",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1e2255"
+        },
+        "pads": [
+          {
+            "primitiveId": "e15",
+            "net": "MODEM_VBAT",
+            "padNumber": "1"
+          },
+          {
+            "primitiveId": "e16",
+            "net": "GND",
+            "padNumber": "2"
+          }
+        ]
+      },
+      {
+        "id": "e116",
+        "ref": "C3",
+        "name": "={Value}",
+        "part": "CL05B104KO5NNNC",
+        "value": {
+          "Footprint": "C0402",
+          "LCSC Part Name": "100nF ±10% 16V",
+          "Supplier Footprint": "0402",
+          "JLCPCB Part Class": "基础库",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20160218/1457707763339.pdf",
+          "3D Model": "36a51122f27c49738f86b3bfa98863e0",
+          "3D Model Title": "C0402_L1.0-W0.5-H0.5",
+          "3D Model Transform": "39.37,19.685,0,0,0,0,0,0,0",
+          "Value": "100nF",
+          "Tolerance": "±10%",
+          "Voltage Rated": "16V",
+          "Temperature Coefficient": "X7R",
+          "Description": "容值:100nF;精度:±10%;额定电压:16V;材质(温度系数):X7R;",
+          "Device": "CL05B104KO5NNNC",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1e2325"
+        },
+        "pads": [
+          {
+            "primitiveId": "e16",
+            "net": "MODEM_VBAT",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e17",
+            "net": "GND",
+            "padNumber": "1"
+          }
+        ]
+      },
+      {
+        "id": "e137",
+        "ref": "SW3",
+        "name": "={Manufacturer Part}",
+        "part": "GT-TC029B-H025-L1N",
+        "value": {
+          "Footprint": "SW-SMD_L3.9-W3.0-P4.45",
+          "LCSC Part Name": "立式两脚小龟H2.5 250gf 无柱",
+          "Supplier Footprint": "SMD,342.5mm",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20201014/C843665_B07D254A2E90B746498E934B945CCD5F.pdf",
+          "3D Model": "b26698b69f274ffabef8a26c7d0e5dd1",
+          "3D Model Title": "SW-SMD_L3.9-W2.9-H2.0-LS4.8",
+          "3D Model Transform": "188.976,114.174,0,0,0,0,0,0,0",
+          "Contact Current": "50mA",
+          "Voltage Rating (DC)": "12V",
+          "Insulation Resistance": "100MΩ",
+          "Circuit": "单刀单掷",
+          "Mounting Style": "立贴",
+          "Actuator Style": "圆形按钮",
+          "Actuator/Cap Color": "黑色",
+          "With Lamp": "无",
+          "Operating Force": "250gf@±30gf",
+          "Mechanical Life": "100000",
+          "Operating Temperature": "-30℃~+85℃",
+          "Pin Style": "SMD接片",
+          "Switch Length": "3.9mm",
+          "Switch Width": "2.9mm",
+          "Switch Height": "2.5mm",
+          "Strike Gundam": "否",
+          "Description": "触点电流:50mA;额定电压(DC):12V;绝缘电阻:100MΩ;电路结构:单刀单掷;安装方式:立贴;按钮形状:圆形按钮;按钮/盖帽颜色:黑色;带灯:无;作用力:250gf@±30gf;机械寿命:100000;工作温度:-30℃~+85℃;引脚样式:SMD接片;开关长度:3.9mm;开关宽度:2.9mm;开关高度:2.5mm;带支架:否;",
+          "Device": "GT-TC029B-H025-L1N",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1e8463"
+        },
+        "pads": [
+          {
+            "primitiveId": "e5",
+            "net": "USB_BOOT",
+            "padNumber": "1"
+          },
+          {
+            "primitiveId": "e6",
+            "net": "VDD_EXT",
+            "padNumber": "2"
+          }
+        ]
+      },
+      {
+        "id": "e166",
+        "ref": "USB1",
+        "name": "",
+        "part": "TYPE-C-31-M-12",
+        "value": {
+          "Footprint": "USB-C_SMD-TYPE-C-31-M-12",
+          "LCSC Part Name": "TYPE-C-31-M-12",
+          "Supplier Footprint": "-",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20210111/C2682493_D8CCFED08835E878D16ACCF4460E43B8.pdf",
+          "3D Model": "35058e297fd54ee2afd2de30c3ce7155",
+          "3D Model Title": "USB-C_SMD-TYPE-C-31-M-12",
+          "3D Model Transform": "351.9678,311.023,0,180,0,0,0,-44.647,-39.37",
+          "Connector Type": "Type-C",
+          "Standard": "-",
+          "Gender": "母座",
+          "Number of Contacts": "16",
+          "Number of Ports": "1",
+          "Current Rating - Power (Max)": "250mA",
+          "Description": "连接器类型:Type-C;标准:-;公母:母座;触点数量:16;端口数量:1;额定电流 - 电源:250mA;",
+          "Device": "TYPE-C-31-M-12",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1e14666"
+        },
+        "pads": [
+          {
+            "primitiveId": "e8",
+            "net": "D-",
+            "padNumber": "B7"
+          },
+          {
+            "primitiveId": "e9",
+            "net": "D+",
+            "padNumber": "A6"
+          },
+          {
+            "primitiveId": "e10",
+            "net": "D-",
+            "padNumber": "A7"
+          },
+          {
+            "primitiveId": "e11",
+            "net": "D+",
+            "padNumber": "B6"
+          },
+          {
+            "primitiveId": "e14",
+            "net": "GND",
+            "padNumber": "A1"
+          },
+          {
+            "primitiveId": "e15",
+            "net": "GND",
+            "padNumber": "B12"
+          },
+          {
+            "primitiveId": "e16",
+            "net": "MODEM_USB_5V",
+            "padNumber": "A4"
+          },
+          {
+            "primitiveId": "e17",
+            "net": "MODEM_USB_5V",
+            "padNumber": "B9"
+          },
+          {
+            "primitiveId": "e18",
+            "net": "MODEM_USB_5V",
+            "padNumber": "B4"
+          },
+          {
+            "primitiveId": "e19",
+            "net": "MODEM_USB_5V",
+            "padNumber": "A9"
+          },
+          {
+            "primitiveId": "e20",
+            "net": "GND",
+            "padNumber": "B1"
+          },
+          {
+            "primitiveId": "e21",
+            "net": "GND",
+            "padNumber": "A12"
+          },
+          {
+            "primitiveId": "e24",
+            "net": "GND",
+            "padNumber": "0"
+          },
+          {
+            "primitiveId": "e25",
+            "net": "GND",
+            "padNumber": "0"
+          },
+          {
+            "primitiveId": "e26",
+            "net": "GND",
+            "padNumber": "0"
+          },
+          {
+            "primitiveId": "e27",
+            "net": "GND",
+            "padNumber": "0"
+          },
+          {
+            "primitiveId": "49b000835f376486",
+            "net": "$1N35931",
+            "padNumber": "B5"
+          },
+          {
+            "primitiveId": "e72f45e3c4194642",
+            "net": "$1N35933",
+            "padNumber": "A5"
+          }
+        ]
+      },
+      {
+        "id": "e171",
+        "ref": "R1",
+        "name": "={Value}",
+        "part": "0402WGF2001TCE",
+        "value": {
+          "Footprint": "R0402",
+          "LCSC Part Name": "2kΩ ±1% 62.5mW 厚膜电阻",
+          "Supplier Footprint": "0402",
+          "JLCPCB Part Class": "基础库",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf",
+          "3D Model": "671aefced39d4c318694bba8bd8efd39",
+          "3D Model Title": "R0402_L1.0-W0.5-H0.5",
+          "3D Model Transform": "39.37,19.685,0,0,0,0,0,0.0005,0",
+          "Type": "厚膜电阻",
+          "Value": "2kΩ",
+          "Tolerance": "±1%",
+          "Power(Watts)": "62.5mW",
+          "Overload Voltage (Max)": "50V",
+          "Temperature Coefficient": "±100ppm/℃",
+          "Operating Temperature Range": "-55℃~+155℃",
+          "Description": "电阻类型:厚膜电阻;阻值:2kΩ;精度:±1%;功率:62.5mW;最大工作电压:50V;温度系数:±100ppm/℃;",
+          "Device": "0402WGF2001TCE",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1e20318"
+        },
+        "pads": [
+          {
+            "primitiveId": "e12",
+            "net": "$1N20392",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e13",
+            "net": "NET_LED",
+            "padNumber": "1"
+          }
+        ]
+      },
+      {
+        "id": "e179",
+        "ref": "U4",
+        "name": "={Manufacturer Part}",
+        "part": "AT2659S",
+        "value": {
+          "Footprint": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR",
+          "LCSC Part Name": "L1频段卫星导航射频前端低噪声放大器芯片",
+          "Supplier Footprint": "SOT-23-6",
+          "JLCPCB Part Class": "扩展库",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20210918/7991F10054B7CD619D693C120CAE9FC9.pdf",
+          "3D Model": "18da8f6c14a34920b3e136b5c401a119",
+          "3D Model Title": "SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95",
+          "3D Model Transform": "110.73671,114.173,0,180,0,0,0.001,-0.003,0",
+          "Supply Voltage": "1.4V~3.6V",
+          "Supply Current": "4.4mA",
+          "Gain": "20dB",
+          "P1dB": "-15dBm",
+          "Noise Figure": "0.8dB",
+          "Operating Temperature": "-40℃~+85℃",
+          "Description": "电源电压:1.4V~3.6V;供电电流:4.4mA;增益:20dB;P1dB:-15dBm;噪声系数:0.8dB;",
+          "Device": "AT2659S",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1e24669"
+        },
+        "pads": [
+          {
+            "primitiveId": "e7",
+            "net": "GND",
+            "padNumber": "3"
+          },
+          {
+            "primitiveId": "e8",
+            "net": "GND",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e9",
+            "net": "$1N24871",
+            "padNumber": "1"
+          },
+          {
+            "primitiveId": "e10",
+            "net": "GNSS_VCC",
+            "padNumber": "6"
+          },
+          {
+            "primitiveId": "e11",
+            "net": "GNSS_VCC",
+            "padNumber": "5"
+          },
+          {
+            "primitiveId": "e12",
+            "net": "GNSS_ANT",
+            "padNumber": "4"
+          }
+        ]
+      },
+      {
+        "id": "e180",
+        "ref": "L2",
+        "name": "={Value}",
+        "part": "SDCL1005C6N8JTDF",
+        "value": {
+          "Footprint": "L0402",
+          "LCSC Part Name": "6.8nH ±5%",
+          "Supplier Footprint": "0402",
+          "JLCPCB Part Class": "扩展库",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20231027/6126A3AAC5912C34388756BE22DEE00C.pdf",
+          "3D Model": "d8d36575a3234d4790bfa765c88664a7",
+          "3D Model Title": "L0402_L1.0-W0.5-H0.5_BEAD",
+          "3D Model Transform": "39.37,19.685,0,0,0,0,0,0.0005,0",
+          "Value": "6.8nH",
+          "Tolerance": "±5%",
+          "Rated Current": "300mA",
+          "Saturation Current (Isat)": "-",
+          "DC Resistance (DCR)": "300mΩ",
+          "Q @ Freq": "8@100MHz",
+          "Frequency - Self Resonant": "3.9GHz",
+          "Ratings": "-",
+          "Description": "电感值:6.8nH;精度:±5%;额定电流:300mA;饱和电流(Isat):-;直流电阻(DCR):300mΩ;",
+          "Device": "SDCL1005C6N8JTDF",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1e24765"
+        },
+        "pads": [
+          {
+            "primitiveId": "e16",
+            "net": "$1N24871",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e17",
+            "net": "$1N24873",
+            "padNumber": "1"
+          }
+        ]
+      },
+      {
+        "id": "e181",
+        "ref": "C6",
+        "name": "={Value}",
+        "part": "GRM1555C1H471JA01D",
+        "value": {
+          "Footprint": "C0402",
+          "LCSC Part Name": "470pF ±5% 50V",
+          "Supplier Footprint": "0402",
+          "JLCPCB Part Class": "扩展库",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20180326/C76971_10CF798BC60F3673B41FEFE466F897EA.pdf",
+          "3D Model": "36a51122f27c49738f86b3bfa98863e0",
+          "3D Model Title": "C0402_L1.0-W0.5-H0.5",
+          "3D Model Transform": "39.37,19.685,0,0,0,0,0,0,0",
+          "Value": "470pF",
+          "Tolerance": "±5%",
+          "Voltage Rated": "50V",
+          "Temperature Coefficient": "C0G",
+          "Description": "容值:470pF;精度:±5%;额定电压:50V;材质(温度系数):C0G;",
+          "Device": "GRM1555C1H471JA01D",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1e24803"
+        },
+        "pads": [
+          {
+            "primitiveId": "e16",
+            "net": "$1N24873",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e17",
+            "net": "$1N26341",
+            "padNumber": "1"
+          }
+        ]
+      },
+      {
+        "id": "e188",
+        "ref": "L1",
+        "name": "={Manufacturer Part}",
+        "part": "BWGNSCNX20-20W4",
+        "value": {
+          "Footprint": "ant-th_bwgnscnx20-20w4",
+          "Device": "BWGNSCNX20-20W4",
+          "LCSC Part Name": "GNSS无源陶瓷片天线厚款",
+          "Supplier Footprint": "插件,20x20mm",
+          "JLCPCB Part Class": "扩展库",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200915/C784396_DB4E4042841CCD0AD2DB11EB3339A66F.pdf",
+          "3D Model": "dd518c2582ca436599a23d0dabf0b602",
+          "3D Model Title": "ANT-TH_BWGNSCNX20-20W4",
+          "3D Model Transform": "787.4,787.4,235.83,0,0,0,0,78.74,-59.050000000000004",
+          "Description": "GSP陶瓷天线 陶瓷片天线 无源定位天线 北斗天线",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1e26312"
+        },
+        "pads": [
+          {
+            "primitiveId": "e188-e1",
+            "net": "$1N26341",
+            "padNumber": "1"
+          }
+        ]
+      },
+      {
+        "id": "e193",
+        "ref": "RF1",
+        "name": "={Manufacturer Part}",
+        "part": "BWIPX-1-001E",
+        "value": {
+          "Footprint": "IPEX-SMD_BWIPX-1-001E",
+          "LCSC Part Name": "IPEX 内针",
+          "Supplier Footprint": "SMD",
+          "JLCPCB Part Class": "扩展库",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20201223/C496552_05E5A9956EAE1A8819C5051D085B1DED.pdf",
+          "3D Model": "e9910d1cc3f644ef905f39c3184653d7",
+          "3D Model Title": "IPEX-SMD_BWIPX-1-001E",
+          "3D Model Transform": "122.047,118.11,0,180,0,0,29.921,0,0",
+          "Connector Type": "板端",
+          "Interface Type": "内针",
+          "Number of Ports": "1",
+          "Interface Diameter": "-",
+          "Interface Length/Height": "-",
+          "Frequency-Max": "6GHz",
+          "RF Series": "IPEX",
+          "Impedance": "50Ω",
+          "Style": "-",
+          "Operating Temperature Range": "-",
+          "Description": "连接器类型:板端;接口类型:内针;端口数量:1;接口直径:-;接口长度/高度:-;频率-最大值:6GHz;射频系列:IPEX;阻抗:50Ω;样式:-;工作温度范围:-;",
+          "Device": "BWIPX-1-001E",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1e26183"
+        },
+        "pads": [
+          {
+            "primitiveId": "e15",
+            "net": "LET_ANT",
+            "padNumber": "1"
+          },
+          {
+            "primitiveId": "e16",
+            "net": "GND",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e17",
+            "net": "GND",
+            "padNumber": "3"
+          }
+        ]
+      },
+      {
+        "id": "e687",
+        "ref": "D1",
+        "name": "={Manufacturer Part}",
+        "part": "BZT52C5V1S",
+        "value": {
+          "Footprint": "SOD-323_L1.7-W1.3-LS2.6-RD",
+          "LCSC Part Name": "BZT52C5V1S",
+          "Supplier Footprint": "SOD-323",
+          "JLCPCB Part Class": "扩展库",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20211110/D3916CAEFF634E4581A8A1E0064012E0.pdf",
+          "3D Model": "8f7582057468434a979d3a4d6e318d8a",
+          "3D Model Title": "SOD-323_L1.7-W1.3-LS2.6-RD",
+          "3D Model Transform": "100.394,49.2125,0,0,0,0,0,0,0",
+          "Diode Configuration": "独立式",
+          "Zener Voltage (Nom)": "5.1V",
+          "Reverse Leakage Current (Ir)": "2uA@2V",
+          "Zener Voltage (Range)": "4.8V~5.4V",
+          "Power Dissipation": "200mW",
+          "Zener Impedance (Zzt)": "60Ω",
+          "Tolerance": "-",
+          "Description": "二极管配置:独立式;稳压值(标称值):5.1V;稳压值(范围):4.8V~5.4V;功率:200mW;精度:-;",
+          "Device": "BZT52C5V1S_C2910089",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1e35715"
+        },
+        "pads": [
+          {
+            "primitiveId": "e31",
+            "net": "GND",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e32",
+            "net": "MODEM_USB_5V",
+            "padNumber": "1"
+          }
+        ]
+      },
+      {
+        "id": "ded43635facd9283",
+        "ref": "C8",
+        "name": "={Value}",
+        "part": "FCC0805X106K100FT",
+        "value": {
+          "Footprint": "C0805",
+          "LCSC Part Name": "10uF ±10% 10V",
+          "Supplier Footprint": "0805",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/FCC0805X106K100FT/5746973.html",
+          "3D Model": "1ba041120af144c991958decab20d241|0819f05c4eef4c71ace90d822a990e87",
+          "3D Model Title": "C0805_L2.0-W1.3-H1.3",
+          "3D Model Transform": "78.74,51.181,0,0,0,0,0,0.0005,0",
+          "Value": "10uF",
+          "Tolerance": "±10%",
+          "Voltage Rating": "10V",
+          "Temperature Coefficient": "X5R",
+          "Operating Temperature": "-55℃~+85℃",
+          "Description": "容值:10uF;精度:±10%;额定电压:10V;温度系数:X5R;",
+          "Device": "FCC0805X106K100FT",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1I35928"
+        },
+        "pads": [
+          {
+            "primitiveId": "e15",
+            "net": "MODEM_PWR_IN",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e16",
+            "net": "GND",
+            "padNumber": "1"
+          }
+        ]
+      },
+      {
+        "id": "abb77dce8a6e2184",
+        "ref": "C9",
+        "name": "={Value}",
+        "part": "CL21A226MAQNNNE",
+        "value": {
+          "Footprint": "C0805",
+          "LCSC Part Name": "22uF ±20% 25V",
+          "Supplier Footprint": "0805",
+          "JLCPCB Part Class": "Basic Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/CL21A226MAQNNNE/46786.html",
+          "3D Model": "1ba041120af144c991958decab20d241|0819f05c4eef4c71ace90d822a990e87",
+          "3D Model Title": "C0805_L2.0-W1.3-H1.3",
+          "3D Model Transform": "78.74,51.181,0,0,0,0,0,0.0005,0",
+          "Value": "22uF",
+          "Tolerance": "±20%",
+          "Voltage Rating": "25V",
+          "Temperature Coefficient": "X5R",
+          "Description": "容值:22uF;精度:±20%;额定电压:25V;温度系数:X5R;",
+          "Device": "CL21A226MAQNNNE",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1I35929"
+        },
+        "pads": [
+          {
+            "primitiveId": "e15",
+            "net": "MODEM_VBAT",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e16",
+            "net": "GND",
+            "padNumber": "1"
+          }
+        ]
+      },
+      {
+        "id": "009d1571c80a78f5",
+        "ref": "C10",
+        "name": "={Value}",
+        "part": "CSA0603X7R104K500JT",
+        "value": {
+          "Footprint": "C0603",
+          "LCSC Part Name": "100nF ±10% 50V",
+          "Supplier Footprint": "0603",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/CSA0603X7R104K500JT/3517029.html",
+          "3D Model": "ac125912035d415993ca9572d50418b1|0819f05c4eef4c71ace90d822a990e87",
+          "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+          "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+          "Value": "100nF",
+          "Tolerance": "±10%",
+          "Voltage Rating": "50V",
+          "Temperature Coefficient": "X7R",
+          "Description": "容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+          "Device": "CSA0603X7R104K500JT",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1I35930"
+        },
+        "pads": [
+          {
+            "primitiveId": "e14",
+            "net": "MODEM_VBAT",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e15",
+            "net": "GND",
+            "padNumber": "1"
+          }
+        ]
+      },
+      {
+        "id": "c1e0870ff66f15c5",
+        "ref": "C11",
+        "name": "={Value}",
+        "part": "CSA0603X7R104K500JT",
+        "value": {
+          "Footprint": "C0603",
+          "LCSC Part Name": "100nF ±10% 50V",
+          "Supplier Footprint": "0603",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/CSA0603X7R104K500JT/3517029.html",
+          "3D Model": "ac125912035d415993ca9572d50418b1|0819f05c4eef4c71ace90d822a990e87",
+          "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+          "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+          "Value": "100nF",
+          "Tolerance": "±10%",
+          "Voltage Rating": "50V",
+          "Temperature Coefficient": "X7R",
+          "Description": "容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+          "Device": "CSA0603X7R104K500JT",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1I35931"
+        },
+        "pads": [
+          {
+            "primitiveId": "e14",
+            "net": "MODEM_PWR_IN",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e15",
+            "net": "GND",
+            "padNumber": "1"
+          }
+        ]
+      },
+      {
+        "id": "291e5dd15c8cfc41",
+        "ref": "CN2",
+        "name": "={Manufacturer Part}",
+        "part": "B06B-XASK-1(LF)(SN)",
+        "value": {
+          "Footprint": "CONN-TH_6P-P2.50_B06B-XASK-1-LF-SN",
+          "LCSC Part Name": "1x6P 间距:2.5mm 直插 系列:XA",
+          "Supplier Footprint": "插件,P=2.5mm",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20190411/C264995_364C4325BA220FCDD66B568A104F804D.pdf",
+          "3D Model": "8fa98cb9b67240ccb4c467b89ef1c71d|0819f05c4eef4c71ace90d822a990e87",
+          "3D Model Title": "CONN-TH_6P-P2.50_B06B-XASK-1-LF-SN",
+          "3D Model Transform": "688.975,251.968,0,0,0,0,0,0,-137.795",
+          "Pins Structure": "1x6P",
+          "Pitch": "2.5mm",
+          "Mounting Style": "直插",
+          "Reference Series": "XA",
+          "Number of Pins": "6P",
+          "Number of Rows": "1",
+          "Number of PINs Per Row": "6",
+          "Row Spacing": "-",
+          "Current Rating (Max)": "3A",
+          "Contact Material": "铜合金",
+          "Contact Plating": "锡",
+          "Operating Temperature Range": "-25℃~+85℃",
+          "Rated Voltage (Max)": "250V",
+          "Plastic Material": "玻纤增强PA66",
+          "Flame Retardant Rating": "UL94V-0",
+          "Supplementary Features": "打K脚",
+          "Colour": "白色",
+          "Z-Height of the Board": "8.8mm",
+          "X-Length of Bottom Edge on Board (Spacing Line)": "17.5mm",
+          "Y-Width of Bottom Edge on Board": "6.4mm",
+          "Description": "插针结构:1x6P;间距:2.5mm;安装方式:直插;参考系列:XA;总PIN数:6P;排数:1;每排PIN数:6;行距:-;额定电流:3A;触头材质:铜合金;触头镀层:锡;工作温度范围:-25℃~+85℃;",
+          "Device": "B06B-XASK-1(LF)(SN)",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1I35917"
+        },
+        "pads": [
+          {
+            "primitiveId": "e35",
+            "net": "MAIN_TXD",
+            "padNumber": "6"
+          },
+          {
+            "primitiveId": "e36",
+            "net": "MAIN_RXD",
+            "padNumber": "5"
+          },
+          {
+            "primitiveId": "e37",
+            "net": "GND",
+            "padNumber": "4"
+          },
+          {
+            "primitiveId": "e38",
+            "net": "GND",
+            "padNumber": "3"
+          },
+          {
+            "primitiveId": "e39",
+            "net": "BASE_5V",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e40",
+            "net": "BASE_5V",
+            "padNumber": "1"
+          }
+        ]
+      },
+      {
+        "id": "24989dd3dd3690cb",
+        "ref": "R6",
+        "name": "={Value}",
+        "part": "FRC0603F5101TS",
+        "value": {
+          "Footprint": "R0603",
+          "LCSC Part Name": "5.1kΩ ±1% 100mW 厚膜电阻",
+          "Supplier Footprint": "0603",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+          "3D Model Title": "R0603",
+          "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+          "Type": "厚膜电阻",
+          "Value": "5.1kΩ",
+          "Tolerance": "±1%",
+          "Power(Watts)": "100mW",
+          "Voltage-Supply(Max)": "75V",
+          "Temperature Coefficient": "±100ppm/℃",
+          "Operating Temperature": "-55℃~+155℃",
+          "Description": "电阻类型:厚膜电阻;阻值:5.1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+          "Device": "FRC0603F5101TS",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1I35915"
+        },
+        "pads": [
+          {
+            "primitiveId": "e7",
+            "net": "$1N35931",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e8",
+            "net": "GND",
+            "padNumber": "1"
+          }
+        ]
+      },
+      {
+        "id": "8d7fe1b8d7b35677",
+        "ref": "R7",
+        "name": "={Value}",
+        "part": "FRC0603F5101TS",
+        "value": {
+          "Footprint": "R0603",
+          "LCSC Part Name": "5.1kΩ ±1% 100mW 厚膜电阻",
+          "Supplier Footprint": "0603",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+          "3D Model Title": "R0603",
+          "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+          "Type": "厚膜电阻",
+          "Value": "5.1kΩ",
+          "Tolerance": "±1%",
+          "Power(Watts)": "100mW",
+          "Voltage-Supply(Max)": "75V",
+          "Temperature Coefficient": "±100ppm/℃",
+          "Operating Temperature": "-55℃~+155℃",
+          "Description": "电阻类型:厚膜电阻;阻值:5.1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+          "Device": "FRC0603F5101TS",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1I35916"
+        },
+        "pads": [
+          {
+            "primitiveId": "e7",
+            "net": "GND",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e8",
+            "net": "$1N35933",
+            "padNumber": "1"
+          }
+        ]
+      },
+      {
+        "id": "7732c51a0b6880ac",
+        "ref": "D5",
+        "name": "={Manufacturer Part}",
+        "part": "SS34",
+        "value": {
+          "Footprint": "SMA_L4.3-W2.6-LS5.2-RD",
+          "LCSC Part Name": "电压:40V 电流:3A",
+          "Supplier Footprint": "SMA(DO-214AC)",
+          "JLCPCB Part Class": "Basic Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/SS34/9178.html",
+          "3D Model": "e3551acb3c5a4975a5e9d36087fe1fa2|0819f05c4eef4c71ace90d822a990e87",
+          "3D Model Title": "SMA_L4.3-W2.6-LS5.2-RD",
+          "3D Model Transform": "185.039,102.362,0,0,0,0,0,0,0",
+          "Diode Configuration": "独立式",
+          "Voltage - Forward(Vf@If)": "550mV@3A",
+          "Voltage - DC Reverse(Vr)": "40V",
+          "Current - Rectified": "3A",
+          "Reverse Leakage Current (Ir)": "500uA@40V",
+          "Operating Junction Temperature Range": "-55℃~+125℃",
+          "Non-Repetitive Peak Forward Surge Current": "80A",
+          "Power Dissipation": "-",
+          "Description": "二极管配置:独立式;正向压降(Vf):550mV@3A;直流反向耐压(Vr):40V;整流电流:3A;",
+          "Device": "SS34_C8678",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1I35919"
+        },
+        "pads": [
+          {
+            "primitiveId": "e12",
+            "net": "$1N35942",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e13",
+            "net": "MODEM_PWR_IN",
+            "padNumber": "1"
+          }
+        ]
+      },
+      {
+        "id": "2cb3b7c398ea47a8",
+        "ref": "D6",
+        "name": "={Manufacturer Part}",
+        "part": "SS34",
+        "value": {
+          "Footprint": "SMA_L4.3-W2.6-LS5.2-RD",
+          "LCSC Part Name": "电压:40V 电流:3A",
+          "Supplier Footprint": "SMA(DO-214AC)",
+          "JLCPCB Part Class": "Basic Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/SS34/9178.html",
+          "3D Model": "e3551acb3c5a4975a5e9d36087fe1fa2|0819f05c4eef4c71ace90d822a990e87",
+          "3D Model Title": "SMA_L4.3-W2.6-LS5.2-RD",
+          "3D Model Transform": "185.039,102.362,0,0,0,0,0,0,0",
+          "Diode Configuration": "独立式",
+          "Voltage - Forward(Vf@If)": "550mV@3A",
+          "Voltage - DC Reverse(Vr)": "40V",
+          "Current - Rectified": "3A",
+          "Reverse Leakage Current (Ir)": "500uA@40V",
+          "Operating Junction Temperature Range": "-55℃~+125℃",
+          "Non-Repetitive Peak Forward Surge Current": "80A",
+          "Power Dissipation": "-",
+          "Description": "二极管配置:独立式;正向压降(Vf):550mV@3A;直流反向耐压(Vr):40V;整流电流:3A;",
+          "Device": "SS34_C8678",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1I35920"
+        },
+        "pads": [
+          {
+            "primitiveId": "e12",
+            "net": "BASE_5V",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e13",
+            "net": "MODEM_PWR_IN",
+            "padNumber": "1"
+          }
+        ]
+      },
+      {
+        "id": "8e9c108ead7f6bed",
+        "ref": "D7",
+        "name": "={Manufacturer Part}",
+        "part": "TPD2EUSB30ADRTR",
+        "value": {
+          "Footprint": "SOT-9X3-3_L1.0-W0.8-P0.35-LS1.0-BR",
+          "LCSC Part Name": "单向ESD 3.6V截止 峰值脉冲电流：5A@8/20us",
+          "Supplier Footprint": "SOT(9x3)",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://www.ti.com/cn/lit/ds/symlink/tpd2eusb30a.pdf",
+          "3D Model": "79d73b47911b4bd5936cf94fb8ee3c25|0819f05c4eef4c71ace90d822a990e87",
+          "3D Model Title": "SOT-9X3-3_L1.0-W0.8-H0.5-LD1.0-P0.35",
+          "3D Model Transform": "39.22,39.37,0,90,0,0,0,0,0",
+          "Polarity": "单向",
+          "Reverse Stand-Off Voltage (Vrwm)": "3.6V",
+          "Clamping Voltage": "8V",
+          "Peak Pulse Current (Ipp)": "5A@8/20us",
+          "Peak Pulse Power Dissipation (Ppp)": "45W@8/20us",
+          "Voltage - Breakdown": "4.5V",
+          "Number of Channels": "双路",
+          "Operating Temperature": "-40℃~+85℃",
+          "level of protection": "IEC 61000-4-5；IEC 61000-4-2",
+          "Type": "ESD",
+          "Junction Capacitance": "0.7pF",
+          "Description": "极性:单向;反向截止电压(Vrwm):3.6V;钳位电压:8V;峰值脉冲电流(Ipp):5A@8/20us;峰值脉冲功率(Ppp):45W@8/20us;击穿电压(VBR):4.5V;",
+          "Device": "TPD2EUSB30ADRTR",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1I35936"
+        },
+        "pads": [
+          {
+            "primitiveId": "e6",
+            "net": "D+",
+            "padNumber": "1"
+          },
+          {
+            "primitiveId": "e7",
+            "net": "D-",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e8",
+            "net": "GND",
+            "padNumber": "3"
+          }
+        ]
+      },
+      {
+        "id": "de6f8841cfa633da",
+        "ref": "F1",
+        "name": "={Manufacturer Part}",
+        "part": "SMD1812P200TF",
+        "value": {
+          "Footprint": "F1812",
+          "LCSC Part Name": "8V 2A 1812自恢复",
+          "Supplier Footprint": "1812",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/SMD1812P200TF/21722.html",
+          "3D Model": "bca21e458c564d38b781621ca22e660b|0819f05c4eef4c71ace90d822a990e87",
+          "3D Model Title": "F1812_L4.5-W3.2-H1.0",
+          "3D Model Transform": "177.165,125.984,0,0,0,0,0.0005,0,0",
+          "Voltage - Max": "8V",
+          "Current - Max": "35A",
+          "Hold Current": "2A",
+          "Trip Current": "4A",
+          "Power Dissipation": "800mW",
+          "Resistance - Initial (Ri) (Min)": "20mΩ",
+          "Resistance - Post Trip (R1) (Max)": "100mΩ",
+          "Time to Trip(Max)": "2s",
+          "Operating Temperature": "-40℃~+85℃",
+          "Length": "4.73mm",
+          "Width": "3.41mm",
+          "Height": "1.1mm",
+          "Pitch": "-",
+          "Description": "耐压(Vmax):8V;最大电流(Imax):35A;保持电流(Ihold):2A;跳闸电流(Itrip):4A;",
+          "Device": "SMD1812P200TF_C21010",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1I35921"
+        },
+        "pads": [
+          {
+            "primitiveId": "e7",
+            "net": "MODEM_USB_5V",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e8",
+            "net": "$1N35942",
+            "padNumber": "1"
+          }
+        ]
+      },
+      {
+        "id": "0b38ab33f83339b6",
+        "ref": "LED1",
+        "name": "={Manufacturer Part}",
+        "part": "KT-0603R",
+        "value": {
+          "Device": "KT-0603R_1",
+          "Footprint": "LED-SMD_L1.6-W0.8-R-RD",
+          "LCSC Part Name": "0603 红灯 高亮",
+          "Supplier Footprint": "0603",
+          "JLCPCB Part Class": "Basic Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/KT-0603R/2659.html",
+          "3D Model": "866a33bb88064d05820867a448e6f5fc|0819f05c4eef4c71ace90d822a990e87",
+          "3D Model Title": "LED0603_L1.6-W0.8-H0.6",
+          "3D Model Transform": "63.7794,31.496,0,0,0,0,-4.528,0,0",
+          "Lamp Holder Type": "1.6mmx0.8mm方形灯头",
+          "Illumination Color": "红色",
+          "Voltage - Forward(Vf)": "1.8V~2.4V",
+          "Power(Watts)": "40mW",
+          "Forward Current": "20mA",
+          "Wavelength - Dominant": "615nm~630nm",
+          "Peak Wavelength": "645nm",
+          "Diode Configuration": "独立二极管",
+          "Lens Color": "无色透明透镜",
+          "Color Temperature": "-",
+          "Luminous Intensity": "300mcd",
+          "Viewing Angle": "120°",
+          "Mounting Style": "-",
+          "Operating Temperature": "-40℃~+85℃",
+          "Description": "灯头类型:1.6mmx0.8mm方形灯头;发光颜色:红色;正向压降(Vf):1.8V~2.4V;功率:40mW;正向电流:20mA;波长:615nm~630nm;二极管配置:独立二极管;透镜颜色:无色透明透镜;色温:-;发光强度:300mcd;发光角度:120°;载带方式:-;工作温度:-40℃~+85℃;",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1e2879"
+        },
+        "pads": [
+          {
+            "primitiveId": "e15",
+            "net": "GND",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e16",
+            "net": "$1N20392",
+            "padNumber": "1"
+          }
+        ]
+      },
+      {
+        "id": "9b3b607d7e18ab4e",
+        "ref": "R8",
+        "name": "={Value}",
+        "part": "FRC0603F1603TS",
+        "value": {
+          "Footprint": "R0603",
+          "LCSC Part Name": "160kΩ ±1% 100mW 厚膜电阻",
+          "Supplier Footprint": "0603",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/FRC0603F1603TS/3267001.html",
+          "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+          "3D Model Title": "R0603",
+          "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+          "Type": "厚膜电阻",
+          "Value": "160kΩ",
+          "Tolerance": "±1%",
+          "Power(Watts)": "100mW",
+          "Voltage-Supply(Max)": "75V",
+          "Temperature Coefficient": "±100ppm/℃",
+          "Operating Temperature": "-55℃~+155℃",
+          "Description": "电阻类型:厚膜电阻;阻值:160kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+          "Device": "FRC0603F1603TS",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1I35925"
+        },
+        "pads": [
+          {
+            "primitiveId": "e7",
+            "net": "MODEM_VBAT",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e8",
+            "net": "$1N35950",
+            "padNumber": "1"
+          }
+        ]
+      },
+      {
+        "id": "59f603cdf85d3923",
+        "ref": "R9",
+        "name": "={Value}",
+        "part": "0603WAF3002T5E",
+        "value": {
+          "Footprint": "R0603",
+          "LCSC Part Name": "30kΩ ±1% 100mW 厚膜电阻",
+          "Supplier Footprint": "0603",
+          "JLCPCB Part Class": "Basic Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF3002T5E/23711.html",
+          "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+          "3D Model Title": "R0603",
+          "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+          "Type": "厚膜电阻",
+          "Value": "30kΩ",
+          "Tolerance": "±1%",
+          "Power(Watts)": "100mW",
+          "Voltage-Supply(Max)": "75V",
+          "Temperature Coefficient": "±100ppm/℃",
+          "Operating Temperature": "-55℃~+155℃",
+          "Description": "电阻类型:厚膜电阻;阻值:30kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+          "Device": "0603WAF3002T5E",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1I35926"
+        },
+        "pads": [
+          {
+            "primitiveId": "e7",
+            "net": "GND",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e8",
+            "net": "$1N35950",
+            "padNumber": "1"
+          }
+        ]
+      },
+      {
+        "id": "3f67eb4977a61cd3",
+        "ref": "R10",
+        "name": "={Value}",
+        "part": "FRC0603F1001TS",
+        "value": {
+          "Footprint": "R0603",
+          "LCSC Part Name": "1kΩ ±1% 100mW 厚膜电阻",
+          "Supplier Footprint": "0603",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/FRC0603F1001TS/3180515.html",
+          "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+          "3D Model Title": "R0603",
+          "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+          "Type": "厚膜电阻",
+          "Value": "1kΩ",
+          "Tolerance": "±1%",
+          "Power(Watts)": "100mW",
+          "Voltage-Supply(Max)": "75V",
+          "Temperature Coefficient": "±100ppm/℃",
+          "Operating Temperature": "-55℃~+155℃",
+          "Description": "电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+          "Device": "FRC0603F1001TS",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1I35934"
+        },
+        "pads": [
+          {
+            "primitiveId": "e7",
+            "net": "MAIN_RXD",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e8",
+            "net": "AIR_RXD",
+            "padNumber": "1"
+          }
+        ]
+      },
+      {
+        "id": "b400bf571d8468cf",
+        "ref": "R11",
+        "name": "={Value}",
+        "part": "FRC0603F1001TS",
+        "value": {
+          "Footprint": "R0603",
+          "LCSC Part Name": "1kΩ ±1% 100mW 厚膜电阻",
+          "Supplier Footprint": "0603",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/FRC0603F1001TS/3180515.html",
+          "3D Model": "fc143cca1e79419f9cd78b61e9279f08|0819f05c4eef4c71ace90d822a990e87",
+          "3D Model Title": "R0603",
+          "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+          "Type": "厚膜电阻",
+          "Value": "1kΩ",
+          "Tolerance": "±1%",
+          "Power(Watts)": "100mW",
+          "Voltage-Supply(Max)": "75V",
+          "Temperature Coefficient": "±100ppm/℃",
+          "Operating Temperature": "-55℃~+155℃",
+          "Description": "电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+          "Device": "FRC0603F1001TS",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1I35935"
+        },
+        "pads": [
+          {
+            "primitiveId": "e7",
+            "net": "MAIN_TXD",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e8",
+            "net": "AIR_TXD",
+            "padNumber": "1"
+          }
+        ]
+      },
+      {
+        "id": "40cccf8ae3446e0a",
+        "ref": "U5",
+        "name": "={Manufacturer Part}",
+        "part": "SY8089A1AAC",
+        "value": {
+          "Footprint": "TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR_1",
+          "LCSC Part Name": "降压型 2A 2.5V~5.5V",
+          "Supplier Footprint": "SOT-23-5",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/SY8089A1AAC/486366.html",
+          "3D Model": "b5108020abe84f7bb0f3c398b43b6e0b|0819f05c4eef4c71ace90d822a990e87",
+          "3D Model Title": "TSOT-23-5_L2.9-W1.6-H1.00-LS2.8-P0.95",
+          "3D Model Transform": "110.45568,114.173,0,180,0,0,0,0.004,0",
+          "Function": "降压型",
+          "Voltage - Supply": "2.5V~5.5V",
+          "Output Voltage": "-",
+          "Output Current": "2A",
+          "Frequency - Switching": "1.5MHz",
+          "Operating Temperature": "-40℃~+125℃@(TA/TJ)",
+          "Synchronous Rectifier": "是",
+          "Number of Outputs": "1",
+          "Topology": "降压式",
+          "Quiescent Current": "50uA",
+          "Switch tube (built-in/external)": "内置",
+          "Output Type": "可调",
+          "Features": "输出放电；打嗝限流",
+          "Description": "功能类型:降压型;工作电压:2.5V~5.5V;输出电压:-;输出电流:2A;输出类型:可调;",
+          "Device": "SY8089A1AAC",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1I35922",
+          "Check": "false"
+        },
+        "pads": [
+          {
+            "primitiveId": "e10",
+            "net": "MODEM_PWR_IN",
+            "padNumber": "1"
+          },
+          {
+            "primitiveId": "e11",
+            "net": "GND",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e12",
+            "net": "$1N35947",
+            "padNumber": "3"
+          },
+          {
+            "primitiveId": "e13",
+            "net": "MODEM_PWR_IN",
+            "padNumber": "4"
+          },
+          {
+            "primitiveId": "e14",
+            "net": "$1N35950",
+            "padNumber": "5"
+          }
+        ]
+      },
+      {
+        "id": "624f7a9d77f133ec",
+        "ref": "U6",
+        "name": "={Manufacturer Part}",
+        "part": "SMS252010-2R2MT",
+        "value": {
+          "Footprint": "IND-SMD_L2.5-W2.0-B",
+          "LCSC Part Name": "2.2uH ±20% 3A",
+          "Supplier Footprint": "1008",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/SMS252010-2R2MT/20525002.html",
+          "3D Model": "6c384b2749f042c9a9ea23ccf20f0241|0819f05c4eef4c71ace90d822a990e87",
+          "3D Model Title": "IND-SMD_L2.5-W2.0-B",
+          "3D Model Transform": "98.425,78.74,0,0,0,0,0,0,0",
+          "Description": "温升电流(Irms):2.1A，合金一体成型电感，2.5×2.0×1.0mmmm",
+          "Device": "SMS252010-2R2MT",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1I35924"
+        },
+        "pads": [
+          {
+            "primitiveId": "e3",
+            "net": "$1N35947",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e4",
+            "net": "MODEM_VBAT",
+            "padNumber": "1"
+          }
+        ]
+      },
+      {
+        "id": "b15094a05b4ec4b7",
+        "ref": "U1",
+        "name": "={Manufacturer Part}",
+        "part": "AIR780EG",
+        "value": {
+          "Footprint": "LCC-109_L17.7-W15.8-P1.10_EC800M-CN_2",
+          "LCSC Part Name": "AIR780EG",
+          "Supplier Footprint": "AIR780EG",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "3D Model": "7f9a04a30f2042ad940e428250351dd7|常用元件库",
+          "3D Model Title": "LCC-109_L17.7-W15.8-P1.10_EC800M-CN",
+          "3D Model Transform": "622.833,697.63648,0,0,0,0,0,0,0",
+          "Description": "",
+          "Device": "AIR780EG_C9900082903_1",
+          "Reuse Block": "",
+          "Group ID": "",
+          "Channel ID": "$1e37"
+        },
+        "pads": [
+          {
+            "primitiveId": "e0",
+            "net": "RESET",
+            "padNumber": "15"
+          },
+          {
+            "primitiveId": "e112",
+            "net": "GND",
+            "padNumber": "1"
+          },
+          {
+            "primitiveId": "e113",
+            "net": "GNSS_ANT",
+            "padNumber": "2"
+          },
+          {
+            "primitiveId": "e118",
+            "net": "PWRKEY",
+            "padNumber": "7"
+          },
+          {
+            "primitiveId": "e119",
+            "net": "GNSS_VCC",
+            "padNumber": "8"
+          },
+          {
+            "primitiveId": "e121",
+            "net": "GND",
+            "padNumber": "10"
+          },
+          {
+            "primitiveId": "e122",
+            "net": "SIM_DATA",
+            "padNumber": "11"
+          },
+          {
+            "primitiveId": "e123",
+            "net": "SIM_RST",
+            "padNumber": "12"
+          },
+          {
+            "primitiveId": "e124",
+            "net": "SIM_CLK",
+            "padNumber": "13"
+          },
+          {
+            "primitiveId": "e125",
+            "net": "SIM_VDD",
+            "padNumber": "14"
+          },
+          {
+            "primitiveId": "e127",
+            "net": "NET_LED",
+            "padNumber": "16"
+          },
+          {
+            "primitiveId": "e135",
+            "net": "VDD_EXT",
+            "padNumber": "24"
+          },
+          {
+            "primitiveId": "e138",
+            "net": "GND",
+            "padNumber": "27"
+          },
+          {
+            "primitiveId": "e145",
+            "net": "GND",
+            "padNumber": "34"
+          },
+          {
+            "primitiveId": "e146",
+            "net": "LET_ANT",
+            "padNumber": "35"
+          },
+          {
+            "primitiveId": "e147",
+            "net": "GND",
+            "padNumber": "36"
+          },
+          {
+            "primitiveId": "e148",
+            "net": "GND",
+            "padNumber": "37"
+          },
+          {
+            "primitiveId": "e151",
+            "net": "GND",
+            "padNumber": "40"
+          },
+          {
+            "primitiveId": "e152",
+            "net": "GND",
+            "padNumber": "41"
+          },
+          {
+            "primitiveId": "e153",
+            "net": "MODEM_VBAT",
+            "padNumber": "42"
+          },
+          {
+            "primitiveId": "e154",
+            "net": "MODEM_VBAT",
+            "padNumber": "43"
+          },
+          {
+            "primitiveId": "e156",
+            "net": "GND",
+            "padNumber": "45"
+          },
+          {
+            "primitiveId": "e157",
+            "net": "GND",
+            "padNumber": "46"
+          },
+          {
+            "primitiveId": "e158",
+            "net": "GND",
+            "padNumber": "47"
+          },
+          {
+            "primitiveId": "e159",
+            "net": "GND",
+            "padNumber": "48"
+          },
+          {
+            "primitiveId": "e170",
+            "net": "D+",
+            "padNumber": "59"
+          },
+          {
+            "primitiveId": "e171",
+            "net": "D-",
+            "padNumber": "60"
+          },
+          {
+            "primitiveId": "e181",
+            "net": "GND",
+            "padNumber": "70"
+          },
+          {
+            "primitiveId": "e182",
+            "net": "GND",
+            "padNumber": "71"
+          },
+          {
+            "primitiveId": "e183",
+            "net": "GND",
+            "padNumber": "72"
+          },
+          {
+            "primitiveId": "e184",
+            "net": "GND",
+            "padNumber": "73"
+          },
+          {
+            "primitiveId": "e193",
+            "net": "USB_BOOT",
+            "padNumber": "82"
+          },
+          {
+            "primitiveId": "e199",
+            "net": "GND",
+            "padNumber": "88"
+          },
+          {
+            "primitiveId": "e200",
+            "net": "GND",
+            "padNumber": "89"
+          },
+          {
+            "primitiveId": "e201",
+            "net": "GND",
+            "padNumber": "90"
+          },
+          {
+            "primitiveId": "e202",
+            "net": "GND",
+            "padNumber": "91"
+          },
+          {
+            "primitiveId": "e203",
+            "net": "GND",
+            "padNumber": "92"
+          },
+          {
+            "primitiveId": "e204",
+            "net": "GND",
+            "padNumber": "93"
+          },
+          {
+            "primitiveId": "e205",
+            "net": "GND",
+            "padNumber": "94"
+          },
+          {
+            "primitiveId": "e206",
+            "net": "GND",
+            "padNumber": "95"
+          },
+          {
+            "primitiveId": "e207",
+            "net": "",
+            "padNumber": "96"
+          },
+          {
+            "primitiveId": "e211",
+            "net": "GND",
+            "padNumber": "100"
+          },
+          {
+            "primitiveId": "0f97a7b5f810e520",
+            "net": "AIR_RXD",
+            "padNumber": "17"
+          },
+          {
+            "primitiveId": "308450fae9eddbd6",
+            "net": "AIR_TXD",
+            "padNumber": "18"
+          }
+        ]
+      }
+    ]
+  },
+  "windowId": "9b4a85df-7006-474f-94e3-7a527209b5f7"
+}

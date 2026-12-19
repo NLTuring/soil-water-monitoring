@@ -1,0 +1,24 @@
+﻿Actual source: C:\Users\17922\Documents\STUDY\STM32\STM32_F407_VET6_Project\F407_HSI_Validation\Core\Src\i2c.c
+SHA256: 0BDEDA8E235E6ADE2309BB621FFD956739D91979657C16844C50D6F3B54E8236
+Run time: 2026-11-24 18:12:50 +08:00
+i2c.c
+i2c2_host.c
+正在生成代码...
+PASS already_idle: pulses=0 stops=1 init=1 deinit=1 elapsed=6ms
+PASS mcu_holds_sda: pulses=0 stops=1 init=1 deinit=1 elapsed=6ms
+PASS slave_releases_1: pulses=1 stops=1 init=1 deinit=1 elapsed=8ms
+PASS slave_releases_5: pulses=5 stops=1 init=1 deinit=1 elapsed=16ms
+PASS slave_releases_9: pulses=9 stops=1 init=1 deinit=1 elapsed=24ms
+PASS sda_stuck: pulses=9 stops=0 init=0 deinit=2 elapsed=19ms
+PASS scl_stuck: pulses=0 stops=0 init=0 deinit=2 elapsed=6ms
+PASS clock_stretch: pulses=3 stops=1 init=1 deinit=1 elapsed=24ms
+PASS clock_stretch_timeout: pulses=1 stops=0 init=0 deinit=2 elapsed=7ms
+PASS stop_scl_stuck: pulses=0 stops=0 init=0 deinit=2 elapsed=8ms
+PASS stop_sda_stuck: pulses=0 stops=0 init=0 deinit=2 elapsed=9ms
+PASS init_failure: pulses=0 stops=1 init=1 deinit=2 elapsed=5ms
+PASS af_sda_low: pulses=0 stops=1 init=1 deinit=2 elapsed=6ms
+PASS af_scl_low: pulses=0 stops=1 init=1 deinit=2 elapsed=6ms
+PASS tick_wrap: pulses=3 stops=1 init=1 deinit=1 elapsed=24ms
+PASS diagnostic_snapshot: pulses=0 stops=0 init=0 deinit=0 elapsed=0ms
+PASS repeat_recovery: pulses=0 stops=2 init=2 deinit=2 elapsed=12ms
+PASS: 17 independent process scenarios against actual i2c.c. No board/hardware validation performed.

@@ -1,0 +1,10 @@
+✔ server-side demo samples persist, advance once per slot and survive reopen (4207.1914ms)
+✔ original pages render demo labels, filters and history without any network (615.6109ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4912.2376

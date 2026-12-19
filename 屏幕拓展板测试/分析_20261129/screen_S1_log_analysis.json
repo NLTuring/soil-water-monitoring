@@ -1,0 +1,925 @@
+{
+  "source": "C:\\Users\\17922\\Documents\\PROJECT\\水土信息检测系统\\屏幕拓展板测试\\Serial Debug 2026-11-29 112459.txt",
+  "sha256": "7dd403355a577a385f9f6754d3b529755c765f4b201beef10bf649c6eae34b52",
+  "line_number_basis": "1-based line numbers after removing CR characters; original LF separators retained",
+  "total_lines": 2312,
+  "boot_count": 2,
+  "segments": [
+    {
+      "boot": 1,
+      "header_line": 2,
+      "end_line": 1686,
+      "first_live": {
+        "line": 16,
+        "ms": 1240,
+        "touch_ok": 1,
+        "n": 0,
+        "x": 0,
+        "y": 0,
+        "light_ok": 1,
+        "ALS": 1,
+        "IR": 1,
+        "PS": 1,
+        "IRbad": 0,
+        "PSbad": 0
+      },
+      "last_live": {
+        "line": 1685,
+        "ms": 1480060,
+        "touch_ok": 0,
+        "n": 0,
+        "x": 0,
+        "y": 0,
+        "light_ok": 0,
+        "ALS": 258,
+        "IR": 6,
+        "PS": 18,
+        "IRbad": 0,
+        "PSbad": 0
+      },
+      "live_count": 1469,
+      "paired_state_counts": {
+        "(1, 1)": 543,
+        "(0, 0)": 926
+      },
+      "first_touch_failure": {
+        "line": 717,
+        "ms": 545494,
+        "touch_ok": 0,
+        "n": 0,
+        "x": 0,
+        "y": 0,
+        "light_ok": 0,
+        "ALS": 258,
+        "IR": 6,
+        "PS": 18,
+        "IRbad": 0,
+        "PSbad": 0
+      },
+      "first_light_failure": {
+        "line": 717,
+        "ms": 545494,
+        "touch_ok": 0,
+        "n": 0,
+        "x": 0,
+        "y": 0,
+        "light_ok": 0,
+        "ALS": 258,
+        "IR": 6,
+        "PS": 18,
+        "IRbad": 0,
+        "PSbad": 0
+      },
+      "state_runs": [
+        {
+          "state": [
+            1,
+            1
+          ],
+          "start_line": 16,
+          "start_ms": 1240,
+          "last_line": 716,
+          "last_ms": 544469,
+          "sample_count": 543,
+          "sample_span_ms": 543229,
+          "next_state_ms": 545494,
+          "observed_until_end_of_boot": false
+        },
+        {
+          "state": [
+            0,
+            0
+          ],
+          "start_line": 717,
+          "start_ms": 545494,
+          "last_line": 1685,
+          "last_ms": 1480060,
+          "sample_count": 926,
+          "sample_span_ms": 934566,
+          "next_state_ms": null,
+          "observed_until_end_of_boot": true
+        }
+      ],
+      "status": [
+        {
+          "line": 6,
+          "text": "[STATUS] ms=895 mode=0 BL=0 LCD_tx_ready=1 SPI_errors=0 FT_present=1 AP_present=1"
+        },
+        {
+          "line": 1674,
+          "text": "[STATUS] ms=1471043 mode=0 BL=100 LCD_tx_ready=1 SPI_errors=0 FT_present=0 AP_present=0"
+        }
+      ],
+      "bus": [
+        {
+          "line": 7,
+          "text": "[BUS] SCL=1 SDA=1 TP_INT=1 touch_err=0 light_err=0 UART_err=0 rx_drop=0 target_mask=00 range_err=0"
+        },
+        {
+          "line": 1675,
+          "text": "[BUS] SCL=1 SDA=1 TP_INT=1 touch_err=24108 light_err=3434 UART_err=0 rx_drop=0 target_mask=1F range_err=0"
+        }
+      ],
+      "i2c": [
+        {
+          "line": 1670,
+          "text": "« [I2C2] scan 7-bit 0x01..0x7E, ACK is not device identity."
+        },
+        {
+          "line": 1671,
+          "text": "[I2C2] scan complete; ACK count=0"
+        },
+        {
+          "line": 1672,
+          "text": "[TOUCH] identity read FAIL i2c_error=0x00000020"
+        },
+        {
+          "line": 1673,
+          "text": "[LIGHT] AP3216C software reset FAIL"
+        }
+      ],
+      "key_summary": {
+        "1": {
+          "event_counts": {
+            "PRESS": 9,
+            "RELEASE": 9,
+            "LONG": 4
+          },
+          "last": {
+            "line": 1652,
+            "key": 1,
+            "event": "RELEASE",
+            "press": 9,
+            "release": 9,
+            "long": 4,
+            "raw": 0
+          }
+        },
+        "2": {
+          "event_counts": {
+            "PRESS": 6,
+            "RELEASE": 6,
+            "LONG": 4
+          },
+          "last": {
+            "line": 1647,
+            "key": 2,
+            "event": "RELEASE",
+            "press": 6,
+            "release": 6,
+            "long": 4,
+            "raw": 0
+          }
+        },
+        "3": {
+          "event_counts": {
+            "PRESS": 5,
+            "RELEASE": 5,
+            "LONG": 3
+          },
+          "last": {
+            "line": 1641,
+            "key": 3,
+            "event": "RELEASE",
+            "press": 5,
+            "release": 5,
+            "long": 3,
+            "raw": 0
+          }
+        }
+      },
+      "key_events": [
+        {
+          "line": 172,
+          "key": 1,
+          "event": "PRESS",
+          "press": 1,
+          "release": 0,
+          "long": 0,
+          "raw": 1
+        },
+        {
+          "line": 173,
+          "key": 1,
+          "event": "RELEASE",
+          "press": 1,
+          "release": 1,
+          "long": 0,
+          "raw": 0
+        },
+        {
+          "line": 176,
+          "key": 2,
+          "event": "PRESS",
+          "press": 1,
+          "release": 0,
+          "long": 0,
+          "raw": 1
+        },
+        {
+          "line": 177,
+          "key": 2,
+          "event": "RELEASE",
+          "press": 1,
+          "release": 1,
+          "long": 0,
+          "raw": 0
+        },
+        {
+          "line": 179,
+          "key": 3,
+          "event": "PRESS",
+          "press": 1,
+          "release": 0,
+          "long": 0,
+          "raw": 1
+        },
+        {
+          "line": 180,
+          "key": 3,
+          "event": "RELEASE",
+          "press": 1,
+          "release": 1,
+          "long": 0,
+          "raw": 0
+        },
+        {
+          "line": 408,
+          "key": 1,
+          "event": "PRESS",
+          "press": 2,
+          "release": 1,
+          "long": 0,
+          "raw": 1
+        },
+        {
+          "line": 409,
+          "key": 1,
+          "event": "RELEASE",
+          "press": 2,
+          "release": 2,
+          "long": 0,
+          "raw": 0
+        },
+        {
+          "line": 411,
+          "key": 1,
+          "event": "PRESS",
+          "press": 3,
+          "release": 2,
+          "long": 0,
+          "raw": 1
+        },
+        {
+          "line": 413,
+          "key": 1,
+          "event": "LONG",
+          "press": 3,
+          "release": 2,
+          "long": 1,
+          "raw": 1
+        },
+        {
+          "line": 414,
+          "key": 1,
+          "event": "RELEASE",
+          "press": 3,
+          "release": 3,
+          "long": 1,
+          "raw": 0
+        },
+        {
+          "line": 416,
+          "key": 1,
+          "event": "PRESS",
+          "press": 4,
+          "release": 3,
+          "long": 1,
+          "raw": 1
+        },
+        {
+          "line": 418,
+          "key": 1,
+          "event": "RELEASE",
+          "press": 4,
+          "release": 4,
+          "long": 1,
+          "raw": 0
+        },
+        {
+          "line": 420,
+          "key": 1,
+          "event": "PRESS",
+          "press": 5,
+          "release": 4,
+          "long": 1,
+          "raw": 1
+        },
+        {
+          "line": 422,
+          "key": 1,
+          "event": "RELEASE",
+          "press": 5,
+          "release": 5,
+          "long": 1,
+          "raw": 0
+        },
+        {
+          "line": 426,
+          "key": 1,
+          "event": "PRESS",
+          "press": 6,
+          "release": 5,
+          "long": 1,
+          "raw": 1
+        },
+        {
+          "line": 427,
+          "key": 1,
+          "event": "RELEASE",
+          "press": 6,
+          "release": 6,
+          "long": 1,
+          "raw": 0
+        },
+        {
+          "line": 429,
+          "key": 1,
+          "event": "PRESS",
+          "press": 7,
+          "release": 6,
+          "long": 1,
+          "raw": 1
+        },
+        {
+          "line": 431,
+          "key": 1,
+          "event": "LONG",
+          "press": 7,
+          "release": 6,
+          "long": 2,
+          "raw": 1
+        },
+        {
+          "line": 432,
+          "key": 1,
+          "event": "RELEASE",
+          "press": 7,
+          "release": 7,
+          "long": 2,
+          "raw": 0
+        },
+        {
+          "line": 434,
+          "key": 1,
+          "event": "PRESS",
+          "press": 8,
+          "release": 7,
+          "long": 2,
+          "raw": 1
+        },
+        {
+          "line": 436,
+          "key": 1,
+          "event": "LONG",
+          "press": 8,
+          "release": 7,
+          "long": 3,
+          "raw": 1
+        },
+        {
+          "line": 437,
+          "key": 1,
+          "event": "RELEASE",
+          "press": 8,
+          "release": 8,
+          "long": 3,
+          "raw": 0
+        },
+        {
+          "line": 441,
+          "key": 2,
+          "event": "PRESS",
+          "press": 2,
+          "release": 1,
+          "long": 0,
+          "raw": 1
+        },
+        {
+          "line": 442,
+          "key": 2,
+          "event": "RELEASE",
+          "press": 2,
+          "release": 2,
+          "long": 0,
+          "raw": 0
+        },
+        {
+          "line": 444,
+          "key": 2,
+          "event": "PRESS",
+          "press": 3,
+          "release": 2,
+          "long": 0,
+          "raw": 1
+        },
+        {
+          "line": 446,
+          "key": 2,
+          "event": "LONG",
+          "press": 3,
+          "release": 2,
+          "long": 1,
+          "raw": 1
+        },
+        {
+          "line": 447,
+          "key": 2,
+          "event": "RELEASE",
+          "press": 3,
+          "release": 3,
+          "long": 1,
+          "raw": 0
+        },
+        {
+          "line": 449,
+          "key": 2,
+          "event": "PRESS",
+          "press": 4,
+          "release": 3,
+          "long": 1,
+          "raw": 1
+        },
+        {
+          "line": 451,
+          "key": 2,
+          "event": "LONG",
+          "press": 4,
+          "release": 3,
+          "long": 2,
+          "raw": 1
+        },
+        {
+          "line": 452,
+          "key": 2,
+          "event": "RELEASE",
+          "press": 4,
+          "release": 4,
+          "long": 2,
+          "raw": 0
+        },
+        {
+          "line": 454,
+          "key": 2,
+          "event": "PRESS",
+          "press": 5,
+          "release": 4,
+          "long": 2,
+          "raw": 1
+        },
+        {
+          "line": 456,
+          "key": 2,
+          "event": "LONG",
+          "press": 5,
+          "release": 4,
+          "long": 3,
+          "raw": 1
+        },
+        {
+          "line": 458,
+          "key": 2,
+          "event": "RELEASE",
+          "press": 5,
+          "release": 5,
+          "long": 3,
+          "raw": 0
+        },
+        {
+          "line": 460,
+          "key": 3,
+          "event": "PRESS",
+          "press": 2,
+          "release": 1,
+          "long": 0,
+          "raw": 1
+        },
+        {
+          "line": 462,
+          "key": 3,
+          "event": "RELEASE",
+          "press": 2,
+          "release": 2,
+          "long": 0,
+          "raw": 0
+        },
+        {
+          "line": 463,
+          "key": 3,
+          "event": "PRESS",
+          "press": 3,
+          "release": 2,
+          "long": 0,
+          "raw": 1
+        },
+        {
+          "line": 465,
+          "key": 3,
+          "event": "LONG",
+          "press": 3,
+          "release": 2,
+          "long": 1,
+          "raw": 1
+        },
+        {
+          "line": 467,
+          "key": 3,
+          "event": "RELEASE",
+          "press": 3,
+          "release": 3,
+          "long": 1,
+          "raw": 0
+        },
+        {
+          "line": 469,
+          "key": 3,
+          "event": "PRESS",
+          "press": 4,
+          "release": 3,
+          "long": 1,
+          "raw": 1
+        },
+        {
+          "line": 470,
+          "key": 3,
+          "event": "LONG",
+          "press": 4,
+          "release": 3,
+          "long": 2,
+          "raw": 1
+        },
+        {
+          "line": 472,
+          "key": 3,
+          "event": "RELEASE",
+          "press": 4,
+          "release": 4,
+          "long": 2,
+          "raw": 0
+        },
+        {
+          "line": 1638,
+          "key": 3,
+          "event": "PRESS",
+          "press": 5,
+          "release": 4,
+          "long": 2,
+          "raw": 1
+        },
+        {
+          "line": 1640,
+          "key": 3,
+          "event": "LONG",
+          "press": 5,
+          "release": 4,
+          "long": 3,
+          "raw": 1
+        },
+        {
+          "line": 1641,
+          "key": 3,
+          "event": "RELEASE",
+          "press": 5,
+          "release": 5,
+          "long": 3,
+          "raw": 0
+        },
+        {
+          "line": 1644,
+          "key": 2,
+          "event": "PRESS",
+          "press": 6,
+          "release": 5,
+          "long": 3,
+          "raw": 1
+        },
+        {
+          "line": 1645,
+          "key": 2,
+          "event": "LONG",
+          "press": 6,
+          "release": 5,
+          "long": 4,
+          "raw": 1
+        },
+        {
+          "line": 1647,
+          "key": 2,
+          "event": "RELEASE",
+          "press": 6,
+          "release": 6,
+          "long": 4,
+          "raw": 0
+        },
+        {
+          "line": 1649,
+          "key": 1,
+          "event": "PRESS",
+          "press": 9,
+          "release": 8,
+          "long": 3,
+          "raw": 1
+        },
+        {
+          "line": 1651,
+          "key": 1,
+          "event": "LONG",
+          "press": 9,
+          "release": 8,
+          "long": 4,
+          "raw": 1
+        },
+        {
+          "line": 1652,
+          "key": 1,
+          "event": "RELEASE",
+          "press": 9,
+          "release": 9,
+          "long": 4,
+          "raw": 0
+        }
+      ],
+      "target_1F_first": {
+        "line": 274,
+        "text": "[TOUCH] count=1 p1=125,157 p2=0,0 target_mask=1F (all=1F)"
+      },
+      "target_1F_evidence_count": 54,
+      "touch_event_count": 77,
+      "touch_event_first": {
+        "line": 242,
+        "text": "[TOUCH] count=1 p1=0,30 p2=0,0 target_mask=01 (all=1F)"
+      },
+      "touch_event_last": {
+        "line": 343,
+        "text": "[TOUCH] count=0 p1=0,0 p2=0,0 target_mask=1F (all=1F)"
+      },
+      "commands": [
+        {
+          "line": 91,
+          "command": "0"
+        },
+        {
+          "line": 99,
+          "command": "1"
+        },
+        {
+          "line": 113,
+          "command": "3"
+        },
+        {
+          "line": 119,
+          "command": "4"
+        },
+        {
+          "line": 133,
+          "command": "c"
+        },
+        {
+          "line": 164,
+          "command": "g"
+        },
+        {
+          "line": 209,
+          "command": "d"
+        },
+        {
+          "line": 236,
+          "command": "t"
+        },
+        {
+          "line": 394,
+          "command": "d"
+        },
+        {
+          "line": 1228,
+          "command": "R"
+        },
+        {
+          "line": 1238,
+          "command": "G"
+        },
+        {
+          "line": 1247,
+          "command": "B"
+        },
+        {
+          "line": 1259,
+          "command": "W"
+        },
+        {
+          "line": 1268,
+          "command": "N"
+        },
+        {
+          "line": 1278,
+          "command": "d"
+        },
+        {
+          "line": 1622,
+          "command": "d"
+        },
+        {
+          "line": 1667,
+          "command": "i"
+        }
+      ],
+      "light_success_count": 543,
+      "light_exact_repeated_pair_relation_count": 543,
+      "light_relation": "IR = ((ALS>>8 & 3)<<2) | (ALS & 3); PS = ((ALS>>8 & 63)<<4) | (ALS & 15). Exact agreement suggests repeated byte-pair data across three channel register pairs, not independent verified channel values."
+    },
+    {
+      "boot": 2,
+      "header_line": 1687,
+      "end_line": 2312,
+      "first_live": {
+        "line": 1701,
+        "ms": 1240,
+        "touch_ok": 1,
+        "n": 0,
+        "x": 0,
+        "y": 0,
+        "light_ok": 1,
+        "ALS": 0,
+        "IR": 0,
+        "PS": 0,
+        "IRbad": 0,
+        "PSbad": 0
+      },
+      "last_live": {
+        "line": 2312,
+        "ms": 597657,
+        "touch_ok": 1,
+        "n": 0,
+        "x": 0,
+        "y": 0,
+        "light_ok": 1,
+        "ALS": 512,
+        "IR": 8,
+        "PS": 32,
+        "IRbad": 0,
+        "PSbad": 0
+      },
+      "live_count": 596,
+      "paired_state_counts": {
+        "(1, 1)": 551,
+        "(0, 0)": 45
+      },
+      "first_touch_failure": {
+        "line": 1720,
+        "ms": 10438,
+        "touch_ok": 0,
+        "n": 0,
+        "x": 0,
+        "y": 0,
+        "light_ok": 0,
+        "ALS": 257,
+        "IR": 5,
+        "PS": 17,
+        "IRbad": 0,
+        "PSbad": 0
+      },
+      "first_light_failure": {
+        "line": 1720,
+        "ms": 10438,
+        "touch_ok": 0,
+        "n": 0,
+        "x": 0,
+        "y": 0,
+        "light_ok": 0,
+        "ALS": 257,
+        "IR": 5,
+        "PS": 17,
+        "IRbad": 0,
+        "PSbad": 0
+      },
+      "state_runs": [
+        {
+          "state": [
+            1,
+            1
+          ],
+          "start_line": 1701,
+          "start_ms": 1240,
+          "last_line": 1718,
+          "last_ms": 9276,
+          "sample_count": 9,
+          "sample_span_ms": 8036,
+          "next_state_ms": 10438,
+          "observed_until_end_of_boot": false
+        },
+        {
+          "state": [
+            0,
+            0
+          ],
+          "start_line": 1720,
+          "start_ms": 10438,
+          "last_line": 1768,
+          "last_ms": 55114,
+          "sample_count": 45,
+          "sample_span_ms": 44676,
+          "next_state_ms": 56115,
+          "observed_until_end_of_boot": false
+        },
+        {
+          "state": [
+            1,
+            1
+          ],
+          "start_line": 1769,
+          "start_ms": 56115,
+          "last_line": 2312,
+          "last_ms": 597657,
+          "sample_count": 542,
+          "sample_span_ms": 541542,
+          "next_state_ms": null,
+          "observed_until_end_of_boot": true
+        }
+      ],
+      "status": [
+        {
+          "line": 1691,
+          "text": "[STATUS] ms=895 mode=0 BL=0 LCD_tx_ready=1 SPI_errors=0 FT_present=1 AP_present=1"
+        }
+      ],
+      "bus": [
+        {
+          "line": 1692,
+          "text": "[BUS] SCL=1 SDA=1 TP_INT=1 touch_err=0 light_err=0 UART_err=0 rx_drop=0 target_mask=00 range_err=0"
+        }
+      ],
+      "i2c": [],
+      "key_summary": {
+        "1": {
+          "event_counts": {},
+          "last": null
+        },
+        "2": {
+          "event_counts": {},
+          "last": null
+        },
+        "3": {
+          "event_counts": {},
+          "last": null
+        }
+      },
+      "key_events": [],
+      "target_1F_first": null,
+      "target_1F_evidence_count": 0,
+      "touch_event_count": 2,
+      "touch_event_first": {
+        "line": 1785,
+        "text": "[TOUCH] count=1 p1=72,48 p2=0,0 target_mask=00 (all=1F)"
+      },
+      "touch_event_last": {
+        "line": 1786,
+        "text": "[TOUCH] count=0 p1=0,0 p2=0,0 target_mask=00 (all=1F)"
+      },
+      "commands": [],
+      "light_success_count": 551,
+      "light_exact_repeated_pair_relation_count": 549,
+      "light_relation": "IR = ((ALS>>8 & 3)<<2) | (ALS & 3); PS = ((ALS>>8 & 63)<<4) | (ALS & 15). Exact agreement suggests repeated byte-pair data across three channel register pairs, not independent verified channel values."
+    }
+  ],
+  "conclusions": {
+    "paired_failures": "Every LIVE sample has equal touch_ok and light_ok. Both fail and recover together at observed sample granularity.",
+    "boot1": "First paired failure at 545494 ms after last success 544469 ms; remains failed until logged end before next full boot.",
+    "boot2": "First paired failure at 10438 ms after last success 9276 ms; remains failed through 55114 ms, both recover by 56115 ms, and stay successful through 597657 ms.",
+    "scan_caveat": "Boot1 scan ACK count=0, identity read i2c_error=0x20 (HAL timeout), while sampled SCL/SDA are both high. This does not establish a hard stuck-low physical wire and cannot distinguish MCU I2C controller state/transaction errors from cable/buffer/power causes.",
+    "presence_caveat": "FT_present/AP_present reflect initialization state, not continuously verified health; pre-existing sample data remain printed when *_ok=0 and must be treated as stale.",
+    "light_validity": "1092 of 1094 successful light samples (99.82%) satisfy an exact repeated two-byte relation across IR, ALS and PS. Two exceptions occur at boot2 ms=292352 and ms=560620. ACK/mode readback and varying numbers alone do not validate independent sensor channels; register/read transaction implementation should be checked.",
+    "physical_cause": "Not determined from this log. Needs controller state/error visibility and recovery verification before a physical fault claim.",
+    "display_caveat": "SPI_errors=0 only confirms no recorded SPI transmit failure; image/colors/backlight still require user visual observation.",
+    "keys": "All three keys have observed PRESS, RELEASE and LONG events. Boot1 final complete counts: KEY1 press/release=9/9 long=4; KEY2=6/6 long=4; KEY3=5/5 long=3.",
+    "touch": "Boot1 reaches target mask 1F and range_err=0 at later status. Confirms reported touch samples reached all five target regions, not an independent optical proof of axis alignment.",
+    "recovery_caveat": "No logged UART command is present between boot2 failure and recovery at 56115 ms. The file cannot show unlogged manual cable/power manipulation, so recovery must not be asserted to be autonomous firmware repair."
+  },
+  "light_relation_exceptions": [
+    {
+      "boot": 2,
+      "line": 2007,
+      "ms": 292352,
+      "ALS": 0,
+      "IR": 0,
+      "PS": 1
+    },
+    {
+      "boot": 2,
+      "line": 2275,
+      "ms": 560620,
+      "ALS": 2,
+      "IR": 5,
+      "PS": 2
+    }
+  ]
+}

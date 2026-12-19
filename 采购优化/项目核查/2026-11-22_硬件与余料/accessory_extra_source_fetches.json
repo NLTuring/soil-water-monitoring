@@ -1,0 +1,19 @@
+[
+  {
+    "name": "JST_XA_japan",
+    "url": "https://www.jst-mfg.com/product/pdf/eng/eXA.pdf",
+    "verified_at": "2026-11-22T13:42:04.008042+08:00",
+    "error": "URLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)'))"
+  },
+  {
+    "name": "JST_XA_LCSC",
+    "url": "https://atta.szlcsc.com/upload/public/pdf/source/20190411/C264995_364C4325BA220FCDD66B568A104F804D.pdf",
+    "verified_at": "2026-11-22T13:42:04.241978+08:00",
+    "http_status": 200,
+    "final_url": "https://atta.szlcsc.com/upload/public/pdf/source/20190411/C264995_364C4325BA220FCDD66B568A104F804D.pdf",
+    "sha256": "cb69472e031d905c4e024c90086d7b910426fa2a986621e28d7fc243fece4963",
+    "saved_path": "C:\\Users\\17922\\Documents\\PROJECT\\水土信息检测系统\\项目核查\\2026-11-22_硬件与余料\\JST_XA_LCSC.pdf",
+    "text_path": "C:\\Users\\17922\\Documents\\PROJECT\\水土信息检测系统\\项目核查\\2026-11-22_硬件与余料\\JST_XA_LCSC.txt",
+    "bytes": 321378
+  }
+]

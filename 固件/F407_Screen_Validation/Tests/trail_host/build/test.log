@@ -1,0 +1,5 @@
+PASS DOWN/CONTACT/UP, absent touch, and page reset continuity
+PASS read failure and malformed/out-of-range packets break without partial output
+PASS 120 ms inclusive gap, 121 ms break, uint32 time wraparound
+PASS ID-based two-finger array swap, missing ID, mixed UP, and ID change
+RESULT: 133 checks, 0 failures

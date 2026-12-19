@@ -1,0 +1,6 @@
+PASS press/release bounce: exactly one short press and release
+PASS long press: 800 ms boundary, no repeats, next hold rearms
+PASS uint32 tick wrap: debounce, release, and long-hold timing
+PASS three independent key states and nonzero raw normalization
+PASS five touch zones: inclusive edges, adjacent outside, screen overflow
+RESULT: 141 checks, 0 failures

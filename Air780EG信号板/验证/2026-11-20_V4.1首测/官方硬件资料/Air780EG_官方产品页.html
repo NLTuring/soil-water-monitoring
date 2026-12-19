@@ -1,0 +1,5737 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../../air724ug/">
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.34">
+    
+    
+
+   
+       
+   
+   
+       
+         
+         <title>模组开发板等相关资料 - product@air780eg - 合宙模组资料中心</title>
+         
+       
+   
+
+
+    
+
+      <link rel="stylesheet" href="../../assets/stylesheets/main.35f28582.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+<style>
+  /* ===== 侧边栏配色变量：浅色为默认值，深色方案在下方覆盖 ===== */
+  :root {
+    --md-sidebar-width: 15rem;   /* 左侧菜单默认宽度（JS 会按当前页标题长度再调整） */
+    --sb-card-bg: #ffffff;       /* 一级菜单项卡片底色 */
+    --sb-card-border: #e2e8f0;   /* 卡片边框 */
+    --sb-hover-bg: #f5f8fc;      /* 悬停底色 */
+    --sb-active-bg: #f0f6ff;     /* 当前页底色 */
+    --sb-accent: #0066cc;        /* 强调色：当前页文字、左侧标记竖线 */
+    --sb-nested-line: #dce3ec;   /* 子项层级竖线 */
+    --sb-section-fg: #2c3e4e;    /* 分组标题文字 */
+    --sb-icon-fg: #9aaebf;       /* 折叠箭头 */
+  }
+
+  /* 深色方案：Material 把 data-md-color-scheme 挂在 html 或 body 上，两个选择器都覆盖 */
+  :root[data-md-color-scheme="slate"],
+  body[data-md-color-scheme="slate"] {
+    --sb-card-bg: #252932;
+    --sb-card-border: #363b47;
+    --sb-hover-bg: #2f3543;
+    --sb-active-bg: #2c3a55;
+    --sb-accent: #7aa2f7;
+    --sb-nested-line: #3d434f;
+    --sb-section-fg: #c2cbd8;
+    --sb-icon-fg: #7b8494;
+  }
+
+  /* ===== 全局侧边栏文字大小 ===== */
+  .md-sidebar--primary .md-nav {
+    font-size: 0.7rem;           /* 菜单栏所有文字的基础字号 */
+  }
+
+  /* ===== 一级导航项（最外层菜单条目） ===== */
+  .md-sidebar--primary .md-nav__item {
+    border: 1px solid var(--sb-card-border);  /* 每个菜单项四周加浅灰边框，形成卡片效果 */
+    border-radius: 3px;          /* 边框圆角，3px 轻微圆角让卡片看起来柔和 */
+    margin: 1px 0;               /* 上下1px间距，左右为0，让卡片之间有微小间隔 */
+    padding: 0;                  /* 内边距归零，由内部的 link 控制 */
+    background: var(--sb-card-bg);  /* 卡片底色，与页面底色区分 */
+  }
+
+  /* ===== 菜单链接（每条可点击的文字区域） ===== */
+  .md-sidebar--primary .md-nav__link {
+    padding: 0.05rem 0.04rem 0.05rem 0.03rem;  /* 内边距：上 右 下 左，控制文字到边框的距离 */
+    border-radius: 3px;          /* 圆角 */
+    transition: all 0.15s ease;  /* hover 时颜色变化有150ms过渡动画 */
+  }
+
+  /* ===== 菜单链接鼠标悬停 ===== */
+  .md-sidebar--primary .md-nav__link:hover {
+    background-color: var(--sb-hover-bg);  /* 悬停时浅蓝背景 */
+    color: var(--sb-accent);               /* 悬停时文字变蓝 */
+  }
+
+  /* ===== 当前激活的菜单项（用户正在浏览的页面） ===== */
+  .md-sidebar--primary .md-nav__item--active > .md-nav__link {
+    background-color: var(--sb-active-bg);  /* 激活项底色，比 hover 更深一点 */
+    color: var(--sb-accent);                /* 激活项强调色文字 */
+    font-weight: 500;            /* 加粗，突出当前页面 */
+    border-left: 3px solid var(--sb-accent);  /* 左侧粗竖线，标记"你在这里" */
+    border-radius: 3px 0 0 3px;              /* 圆角：左上 右上 右下 左下，左边圆角配合蓝线 */
+    padding-left: calc(0.1rem - 3px);         /* 左侧内边距减去蓝线宽度，保持文字位置不变 */
+  }
+
+  /* ===== 嵌套子项（二级、三级菜单） ===== */
+  .md-sidebar--primary .md-nav__item .md-nav__item {
+    border: none;                /* 去掉四周边框，子项不需要卡片效果 */
+    border-left: 1px solid var(--sb-nested-line);  /* 只用左侧竖线区分层级 */
+    margin: 1px 0 1px 0;         /* 上下各1px间距 */
+    padding-left: 0;             /* 无左内边距，缩进由外层 margin 控制 */
+    border-radius: 0;            /* 无圆角，避免与一级卡片风格冲突 */
+  }
+
+  /* ===== 嵌套子项的链接 ===== */
+  .md-sidebar--primary .md-nav__item .md-nav__link {
+    padding: 0.05rem 0.06rem 0.05rem 0.02rem;  /* 内边距：上 右 下 左，右边稍大给箭头留空间 */
+    font-size: 0.7rem;           /* 字号与一级保持一致 */
+  }
+
+  /* ===== 更深层级（三级及以上）的左缩进 ===== */
+  .md-sidebar--primary .md-nav__item .md-nav__item .md-nav__item {
+    margin-left: 0.1rem;         /* 三级菜单整体向右缩进，靠左竖线区分层级 */
+  }
+
+  /* ===== 分组标题（可展开/折叠的父级菜单） ===== */
+  .md-sidebar--primary .md-nav__item--section {
+    border: none;                /* 分组标题不需要卡片边框 */
+    background: transparent;     /* 透明背景，融入侧边栏 */
+    margin: 1px 0 0 0;          /* 上方1px间距 */
+  }
+
+  /* ===== 分组标题的链接文字 ===== */
+  .md-sidebar--primary .md-nav__item--section > .md-nav__link {
+    display: flex;               /* flex 布局，让文字和箭头可以在水平方向排列 */
+    justify-content: space-between;  /* 文字靠左，箭头推到最右边，两端对齐 */
+    align-items: center;         /* 文字和箭头垂直居中 */
+    font-weight: 700;            /* 加粗，突出分组标题 */
+    font-size: 0.7rem;           /* 字号 */
+    text-transform: uppercase;   /* 字母转大写 */
+    letter-spacing: 0.2px;       /* 字母间距微调，让大写字母不挤 */
+    color: var(--sb-section-fg);  /* 分组标题色，与普通链接区分 */
+    padding-left: 0;             /* 无左内边距 */
+    border-left: none;           /* 无左侧蓝线（激活时才有） */
+  }
+
+  /* ===== 分组标题悬停：保持原色不变 ===== */
+  .md-sidebar--primary .md-nav__item--section > .md-nav__link:hover {
+    background: transparent;     /* 悬停时不改变背景 */
+    color: var(--sb-section-fg); /* 悬停时保持原色 */
+  }
+
+  /* ===== 分组标题被激活（当前页面属于该分组） ===== */
+  .md-sidebar--primary .md-nav__item--section.md-nav__item--active > .md-nav__link {
+    color: var(--sb-accent);     /* 激活时文字变强调色 */
+    border-left: 3px solid var(--sb-accent);   /* 左侧竖线 */
+    padding-left: calc(0.1rem - 3px);          /* 左内边距减去竖线宽度 */
+  }
+
+  /* ===== 展开/折叠箭头图标 ===== */
+  .md-nav__icon {
+    color: var(--sb-icon-fg);    /* 箭头颜色，浅灰蓝 */
+    font-size: 0.6rem;           /* 箭头大小 */
+    margin-left: 0.5rem;         /* 箭头与文字之间的间距 */
+    margin-right: 0;             /* 箭头右边距为0，紧贴右侧边框 */
+    order: 1;                    /* flex子项排序，值越大越靠后，确保箭头排在最右边 */
+  }
+    /* ===== 新增：缩小文字与箭头之间的空隙 ===== */
+  .md-sidebar--primary .md-nav__icon {
+      margin-left: 0.2rem;   /* 调小文字与箭头的距离 */
+  }
+  .md-sidebar--primary .md-nav__link {
+      padding-right: 0.1rem; /* 调小箭头与右边框的距离 */
+  }
+
+  /* ===== 侧边栏拖拽调宽 =====
+     注意：线上 Material 版本的 .md-sidebar 是硬编码 width:12.1rem，
+     并不消费 --md-sidebar-width（该变量原本是死代码）。
+     这里对主侧边栏显式应用变量，拖拽/默认值才能真正生效。 */
+  @media screen and (min-width: 76.25em) {   /* 仅桌面布局，移动端侧边栏是抽屉 */
+    .md-sidebar--primary {
+      width: fit-content(var(--md-sidebar-width));  /* 首屏贴合最长菜单行，无空白 */
+      min-width: 12.1rem;                           /* 不小于 Material 原始宽度，防止过窄 */
+      /* 必须是 sticky，不能改成 relative：
+         Material 给 sidebar 写了 top:4.8rem（配 sticky 用的「粘在页眉下方」），
+         若改成 relative，这条 top 会变成固定向下偏移，侧栏整体被压下约 77px，
+         正文与侧栏顶部错位、且滚动时侧栏不再跟随。sticky 同样是定位上下文，
+         下面的拖拽把手（absolute 定位）不受影响。 */
+      position: sticky;                 /* 作为拖拽把手的定位基准 */
+      transition: width 0.18s ease;     /* 宽度变化时平滑过渡，避免生硬跳动 */
+    }
+    body.sidebar-fixed .md-sidebar--primary {
+      width: var(--md-sidebar-width);   /* JS 按当前页面可见标题测量后的精确宽度 */
+    }
+    /* 测量瞬间：让标题不换行，才能取到「放下一行」所需的真实宽度 */
+    html.sidebar-measuring .md-sidebar--primary .md-nav__link {
+      white-space: nowrap;
+    }
+    .sidebar-resize-handle {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      right: -3px;                      /* 跨在侧边栏与内容的交界处 */
+      width: 7px;
+      cursor: col-resize;
+      z-index: 6;
+    }
+    .sidebar-resize-handle::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 2px;
+      width: 3px;
+      border-radius: 2px;
+      background: transparent;
+      transition: background 0.15s ease;
+    }
+    .sidebar-resize-handle:hover::after,
+    .sidebar-resize-handle.dragging::after {
+      background: var(--sb-accent);     /* 悬停/拖拽时显示强调色竖线 */
+    }
+    body.sidebar-resizing {
+      cursor: col-resize;
+      user-select: none;                /* 拖拽中禁止选中文字 */
+    }
+    body.sidebar-resizing iframe {
+      pointer-events: none;             /* 防止拖拽经过 iframe 时鼠标事件被吞 */
+    }
+  }
+</style>
+<link rel="stylesheet" href="../../assets/stylesheets/rag-search.css?v=14">
+<link rel="stylesheet" href="../../assets/stylesheets/ux.css?v=7">
+<link rel="stylesheet" href="../../assets/stylesheets/chat.css?v=2">
+
+    
+      
+    
+    
+<style>
+  :root {
+    --md-text-font: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --md-code-font: "SF Mono", Monaco, "Cascadia Code", "Roboto Mono", Consolas, "Courier New", monospace;
+  }
+</style>
+
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#air780eg" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../.." title="合宙模组资料中心" class="md-header__button md-logo" aria-label="合宙模组资料中心" data-md-component="logo">
+      
+  <img src="https://docs.openluat.com/image/luat-logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            <a href="/">合宙资料中心</a>
+
+    
+        
+    
+    
+    
+        
+            
+            <a href="/air780eg/">/Air780EG </a>
+        
+    
+    
+        
+            
+            
+            
+        
+    
+
+
+<script src="/cdn/translate.js"></script>
+<script>
+    var _hmt = _hmt || [];
+    (function() {
+      var hm = document.createElement("script");
+      hm.src = "https://hm.baidu.com/hm.js?59ab0b4bbc7abdd9bc16dc9b24d69838";
+      var s = document.getElementsByTagName("script")[0]; 
+      s.parentNode.insertBefore(hm, s);
+    })();
+    function change_a_target(){
+        const aTags = document.querySelectorAll('a');
+        let a_counter = 0;
+        let a_counter2 = 0;
+        aTags.forEach(a => {
+            const href = a.getAttribute('href');
+            // console.log("当前链接", href, a.getAttribute('target'))
+            if (href && href.startsWith("https://") && !href.startsWith("https://docs.openluat.com/")) {
+                a.setAttribute("target", "_blank")
+                a_counter++;
+            }
+            else if (href && href.startsWith("http://") && !href.startsWith("http://docs.openluat.com/")) {
+                a.setAttribute("target", "_blank")
+                a_counter++;
+            }
+            a_counter2++;
+        });
+        //console.log("总共修改了多少个链接", a_counter, a_counter2)
+    };
+
+    function add_luatos_png() {
+        var art = document.getElementsByTagName("article")
+        // console.log(art)
+        if (art[0]) {
+            // 统一添加到正文末尾（与其它页面一致，首页不再置顶）
+            let tips = "<h2 id=_17>给读者的话</h2> <blockquote> <p>合宙官方淘宝店铺: <a href=\"https://luat.taobao.com/\" target=\"_blank\">点击进入</a></p><p><img src=\"https://docs.openluat.com/cdn/wxqrcode.jpg\"></p> </blockquote>"
+            art[0].insertAdjacentHTML("beforeend", tips)
+        }
+    }
+
+    function add_translate_js() {
+        translate.language.setLocal('chinese_simplified'); //设置本地语种（当前网页的语种）。如果不设置，默认自动识别当前网页显示文字的语种。 可填写如 'english'、'chinese_simplified' 等，具体参见文档下方关于此的说明。
+        translate.service.use('client.edge'); //设置机器翻译服务通道，直接客户端本身，不依赖服务端 。相关说明参考 http://translate.zvo.cn/43086.html
+        translate.execute();//进行翻译 
+    }
+
+    setTimeout(change_a_target, 1000)
+    setTimeout(add_luatos_png, 1000)
+    setTimeout(add_translate_js, 100)
+
+    // 页眉 AI 问答入口：chat-embed.js 是 defer 加载，点击时可能尚未就绪，
+    // 短暂轮询 LuatosChat；仍不可用则静默放弃（右下角浮标仍可用）。
+    // 必须用事件委托绑到 document 上：按钮渲染在 header.html 的
+    // .md-header__inner 层，位于本脚本之后，直接 getElementById 时
+    // 按钮还不存在，绑不上（且翻译脚本重建 DOM 也会丢绑定）。
+    document.addEventListener('click', function (ev) {
+        var t = ev.target;
+        if (!t || !t.closest || !t.closest('#ux-hdr-ai')) return;
+        if (window.LuatosChat && typeof window.LuatosChat.open === 'function') {
+            window.LuatosChat.open();
+            return;
+        }
+        var tries = 0;
+        var timer = setInterval(function () {
+            tries++;
+            if (window.LuatosChat && typeof window.LuatosChat.open === 'function') {
+                clearInterval(timer);
+                window.LuatosChat.open();
+            } else if (tries >= 24) {
+                clearInterval(timer);
+            }
+        }, 250);
+    });
+</script>
+<style>
+    .md-header__topic{
+        width:100%
+    }
+    .md-ellipsis{
+        display: inline-block;
+        width:100%;
+        position: relative;
+    }
+    .translateSelectLanguage{
+        position: absolute;
+        top: 10px;
+        right:20px;
+        width:240px;
+        z-index: 100;
+        height: 1.4rem;
+        border-radius: 5px;
+        padding:0px 10px 0px 5px;
+    }
+    .md-search{
+        margin-right: 270px;
+    }
+    
+    @media (max-width: 768px) {
+        .translateSelectLanguage{
+            right:5px;
+            width:100px;
+        }
+        .md-search{
+            margin-right: 270px;
+        }
+    }
+
+</style>
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              模组开发板等相关资料
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    <!-- 页眉中间的搜索 / AI 问答双框：必须是 inner 的直接子级。
+         不能放进 title 的 .md-ellipsis 里——滚动后 Material 隐藏站点名
+         topic，按钮会跟着消失；翻译脚本重建 DOM 还会把 JS 搬移的结果
+         打回去。ux.css 相对 .md-header__inner 定位这两个框。 -->
+    <button class="ux-hdr-search" type="button" data-rag-search-trigger aria-label="搜索文档">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"/></svg>
+      <span>搜索文档…</span>
+      <kbd>/</kbd>
+    </button>
+    <button class="ux-hdr-ai" id="ux-hdr-ai" type="button" aria-label="AI 问答">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 11H7V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2z"/></svg>
+      <span>AI 问答</span>
+    </button>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="切换到深色模式"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="切换到深色模式" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="切换到浅色模式"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="切换到浅色模式" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../.." class="md-tabs__link">
+          
+  
+    
+  
+  SoC芯片和4G模组
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../screenunit/8607/K8607/" class="md-tabs__link">
+          
+  
+    
+  
+  大屏主控
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../value/" class="md-tabs__link">
+          
+  
+    
+  
+  IoT/LBS/FOTA/iRTU/原理图评审
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../faq/" class="md-tabs__link">
+          
+  
+    
+  
+  群问答记录
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../hezhou_publish/" class="md-tabs__link">
+        
+  
+    
+  
+  合宙公告
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+    
+      
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../protocols/aircloud/" class="md-tabs__link">
+          
+  
+    
+  
+  LuatOS相关通讯协议和格式
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="https://www.openluat.com/" class="md-tabs__link">
+        
+  
+    
+  
+  合宙官网
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="合宙模组资料中心" class="md-nav__button md-logo" aria-label="合宙模组资料中心" data-md-component="logo">
+      
+  <img src="https://docs.openluat.com/image/luat-logo.png" alt="logo">
+
+    </a>
+    合宙模组资料中心
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+        
+        
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" checked>
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../.." class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    SoC芯片和4G模组
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_1" id="__nav_1_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            SoC芯片和4G模组
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../SelectionGuide/SelectionGuide/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    合宙产品选型(文字版)
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../osapi/luatos_framework/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    LuatOS学习与开发手册
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../common/module_intro/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    合宙全系产品通用资料
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../common/tools/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    LuatOS开发工具大全
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+      
+        
+          
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../ai/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    合宙 AI 专区
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../k8801/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    K8801:合宙串口屏整机
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+          
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air1603/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air1603智能大屏系统模组
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air8607c1/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8607C1:带触摸屏的插针模组
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air8607ws/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8607W/S底板:Air8607C1大板
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air8607/product/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8607:大屏UI音视频系统板
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air8607a/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8607A:大屏UI+USB HOST
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air8607w/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8607W:大屏UI+WiFi+485
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air8603/product/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8603:全功能交付大板
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air8605/product/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8605:大屏SIP联网控制板
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air8606/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8606:大屏SIP联网485/232/CAN
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air8601/product/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8601人脸识别智能柜板
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air8602/product/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8602大屏智能柜一体机
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air8300/product/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8300双网口双485工控板
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air8301/product/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8301 大屏全功能工控板
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air8380/product/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8380网口4G WiFi工业模组
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air8201/product/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8201超低功耗定位模组
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air8202/product/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8202超易用定位器方案
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air8203/product/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8203多功能工业定位器
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air8204/product/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8204录音定位工牌方案
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air8700/product/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8700系列工业模组
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air8701/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8701 SIP专用模组
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air8780/product/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8780系列工业模组
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air8781p/product/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8781P串口透传插针小板
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air8782p/product/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8782P串口485232带插针
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air8783/product/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8783 USB上网短信转发
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air8783h/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8783H SIP-CC PCM桥接通话
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    
+  
+  
+    <a href="../../air8784/product/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8784 SIP双工通话无回声
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air1780/product/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    1780P/H/HV_MCU模块
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air1601/product/from0to1/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air1601多媒体SoC
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air8101/product/air8101pins/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8101多媒体WiFi-SoC
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air8000/product/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air8000 4G/WiFi/BLE/GNSS
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    
+  
+  
+    <a href="../../air780epm/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air780Exx系列二开4G模组
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air700ech/product/shouce/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    700ECH/ECP超小4G模组
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../atmozu/product/shouce/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    780/700系列所有AT模组
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air780er2/product/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    780ER AirLink/RNDIS模组
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air6205/product/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air6205_WiFi模组(AirLink)
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air5101/product/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air5101_蓝牙BLE模组
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air510w/product/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air510W/530W_定位模组
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    
+  
+  
+    <a href="../../esp32/esp32c3/board/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    ESP32核心板专区
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../accessory/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    合宙标准配件板(搭配模组)
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_47" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_1_47" id="__nav_1_47_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    老型号模组(新项目无支持)
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_1_47_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_1_47">
+            <span class="md-nav__icon md-icon"></span>
+            老型号模组(新项目无支持)
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air780eq/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air780EQ
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air700ecq/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air700ECQ
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air700emq/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air700EMQ
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air700eaq/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air700EAQ
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air780ep/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air780EP
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air780eps/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air780EPS
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air780er/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air780ER
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air780e/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air780E
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air780ex/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air780EX
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1_47_10" checked>
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Air780EG
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_1_47_10" id="__nav_1_47_10_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_1_47_10_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_1_47_10">
+            <span class="md-nav__icon md-icon"></span>
+            Air780EG
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    模组开发板等相关资料
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  <span class="md-ellipsis">
+    模组开发板等相关资料
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#at" class="md-nav__link">
+    <span class="md-ellipsis">
+      AT指令手册
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      模块硬件资料
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      模块外形
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      模块固件版本
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      认证证书
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="认证证书">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ccc" class="md-nav__link">
+    <span class="md-ellipsis">
+      CCC 证书
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      入网许可证
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#srrc" class="md-nav__link">
+    <span class="md-ellipsis">
+      SRRC 证书
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rohs" class="md-nav__link">
+    <span class="md-ellipsis">
+      ROHS 证书
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      无线电发射设备销售备案信息
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      模组认证资料填写
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="https://docs.openluat.com/air780eg/luatos/hardware/design/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    LuatOS软硬件文档
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="https://docs.openluat.com/air780eg/at/hardware/design/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    AT应用软硬件文档
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air724ug/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air724UG
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air780een/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air780EEN
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air780eeu/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air780EEU
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air780eej/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air780EEJ
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air510u/product/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air510U
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air530z/product/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Air530Z
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air722ug/product/shouce/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    200W拍照Air722UG
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../air795ug/product/shouce/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    全球通Air795UG
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../embedded/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    嵌入式整体方案
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../screenunit/8607/K8607/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    大屏主控
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+          
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../value/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    IoT/LBS/FOTA/iRTU/原理图评审
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../faq/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    群问答记录
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../hezhou_publish/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    合宙公告
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    
+  
+  
+    <a href="../../protocols/aircloud/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    LuatOS相关通讯协议和格式
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://www.openluat.com/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    合宙官网
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#at" class="md-nav__link">
+    <span class="md-ellipsis">
+      AT指令手册
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      模块硬件资料
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      模块外形
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      模块固件版本
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      认证证书
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="认证证书">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ccc" class="md-nav__link">
+    <span class="md-ellipsis">
+      CCC 证书
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      入网许可证
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#srrc" class="md-nav__link">
+    <span class="md-ellipsis">
+      SRRC 证书
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rohs" class="md-nav__link">
+    <span class="md-ellipsis">
+      ROHS 证书
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      无线电发射设备销售备案信息
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      模组认证资料填写
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+
+                  
+
+
+<h1 id="air780eg">Air780EG产品手册</h1>
+<blockquote>
+<p>作者：陆相成　|　最后修改：2026-10-16</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>模块名称</th>
+<th>适用区域</th>
+<th>频段</th>
+<th>封装尺寸</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Air780EG</td>
+<td>中国</td>
+<td>TDD：B34/B38/B39/B40/B41 <br />FDD：B1/B3/B5/B8</td>
+<td>17.7*15.8*2.3mm</td>
+</tr>
+</tbody>
+</table>
+<h2 id="at">AT指令手册</h2>
+<table>
+<thead>
+<tr>
+<th>资料简介</th>
+<th>下载链接</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AT指令手册</td>
+<td><a href="https://docs.openluat.com/air780eg/at/app/at_command/" target="_blank">Air780EG模块AT指令手册</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="_1">模块硬件资料</h2>
+<table>
+<thead>
+<tr>
+<th>资料简介</th>
+<th>相关链接</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>重要提示!!!</td>
+<td>硬件设计手册 和 规格书 的内容相对较老，有些可能跟当下最新迭代的产品定义已不符合，如有冲突，请以"AT指令使用方式"和"LuatOS二次开发"中"硬件指南"部份的内容为准；</td>
+</tr>
+<tr>
+<td>必看必看!!!</td>
+<td><a href="https://docs.openluat.com/air780eg/at/hardware/design" target="_blank">Air780EG用于AT指令开发方式时的硬件指南说明</a> <br /> <a href="https://docs.openluat.com/air780eg/luatos/hardware/design" target="_blank">Air780EG用于LuatOS二次开发时的硬件指南说明</a> <br /></td>
+</tr>
+<tr>
+<td>低功耗</td>
+<td><a href="https://docs.openluat.com/air780eg/#air780eg_3" target="_blank">Air780EG低功耗特性相关数据</a> <br /> <a href="http://docs.openluat.com/common/airpower/" target="_blank">关于合宙4G Cat.1模组低功耗详细说明</a> <br /></td>
+</tr>
+<tr>
+<td>规格书</td>
+<td><a href="file/Air780EG%E7%A1%AC%E4%BB%B6%E6%89%8B%E5%86%8CV1.0.pdf">Air780EG硬件手册V1.0.pdf</a><br /> <a href="http://docs.openluat.com/common/4Gmodulepin/" target="_blank">合宙全系4G模组管脚图及管脚说明一览</a></td>
+</tr>
+<tr>
+<td>硬件手册</td>
+<td><a href="https://cdn.openluat-luatcommunity.openluat.com/attachment/20240819170805106_Air780EG_硬件设计手册_V1.1.2.pdf" target="_blank">Air780EG_硬件设计手册_V1.1.2.pdf</a><br /> <a href="../../air780e/product/file/Air780E%26Air780EG%26Air780EX_GPIO_table.pdf" title="Air780EG GPIO_table">Air780EG GPIO_table</a><br /></td>
+</tr>
+<tr>
+<td>原理图及PCB封装</td>
+<td><a href="file/Air780EG%E7%A1%AC%E4%BB%B6%E6%89%8B%E5%86%8CV1.0.pdf" target="_blank">Air780EG硬件手册V1.0.pdf</a> <br /><a href="file/Air780EG_LuatOS_PADS_Decal_V20241111.zip" target="_blank">Air780EG_LuatOS_PADS_Decal_V20241111</a></td>
+</tr>
+<tr>
+<td>参考设计原理图</td>
+<td><a href="file/Air780EG%E7%94%A8%E4%BA%8EAT%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F%E6%97%B6%E7%9A%84%E5%8F%82%E8%80%83%E8%AE%BE%E8%AE%A1V20241111.sch" target="_blank">Air780EG用于AT使用方式时的参考设计V20241111(PADS)</a><br /><a href="file/Air780EG%E7%94%A8%E4%BA%8EAT%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F%E6%97%B6%E7%9A%84%E5%8F%82%E8%80%83%E8%AE%BE%E8%AE%A1V20241111.pdf" target="_blank">Air780EG用于AT使用方式时的参考设计V20241111(PDF)</a><br /><a href="file/Air780EG%E7%94%A8%E4%BA%8ELuatOS%E4%BA%8C%E6%AC%A1%E5%BC%80%E5%8F%91%E6%97%B6%E7%9A%84%E5%8F%82%E8%80%83%E8%AE%BE%E8%AE%A1V2024111.sch" target="_blank">Air780EG用于LuatOS二次开发时的参考设计V2024111(PADS)</a><br /><a href="file/Air780EG%E7%94%A8%E4%BA%8ELuatOS%E4%BA%8C%E6%AC%A1%E5%BC%80%E5%8F%91%E6%97%B6%E7%9A%84%E5%8F%82%E8%80%83%E8%AE%BE%E8%AE%A1V2024111.pdf" target="_blank">Air780EG用于LuatOS二次开发时的参考设计V2024111(PDF)</a></td>
+</tr>
+<tr>
+<td>开发板相关资料</td>
+<td><a href="https://cdn.openluat-luatcommunity.openluat.com/attachment/20241025101734336_开发板Core_Air780EG使用说明V1.0.2.pdf" target="_blank">开发板Core_Air780EG使用说明V1.0.2.pdf</a><br /><a href="https://cdn.openluat-luatcommunity.openluat.com/attachment/20230329163731051_EVB_Air780X_V1.8.zip" target="_blank">EVB_Air780X_V1.8.zip</a>(兼容780E/780EG/780EX模块)</td>
+</tr>
+<tr>
+<td>轨迹展示小工具</td>
+<td><a href="https://doc.openluat.com/article/4980" target="_blank" title="DOC社区定位展示小工具使用介绍">定位展示小工具使用介绍</a></td>
+</tr>
+<tr>
+<td>GPS调试工具</td>
+<td><a href="https://cdn.openluat-luatcommunity.openluat.com/attachment/20240816143801749_iNavTool-V4020.7z" target="_blank">iNavTool-V4020.7z</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="_2">模块外形</h2>
+<table>
+<thead>
+<tr>
+<th>正面</th>
+<th>反面</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="" src="image/780EG.png" /></td>
+<td><img alt="" src="image/780E%E7%B3%BB%E5%88%97%E5%8F%8D%E9%9D%A2.png" /></td>
+</tr>
+</tbody>
+</table>
+<h2 id="_3">模块固件版本</h2>
+<p><a href="https://docs.openluat.com/air780eg/at/firmware/" target="_blank">AT固件版本</a></p>
+<p><a href="https://docs.openluat.com/air780eg/luatos/firmware/" target="_blank">LuatOS二次开发sdk和demo</a></p>
+<h2 id="_4">认证证书</h2>
+<h3 id="ccc">CCC 证书</h3>
+<ul>
+<li><a href="https://cdn.openluat-luatcommunity.openluat.com/attachment/20230601135402627_Air780E_CCC中文证书(2023).pdf" target="_blank">Air780E_CCC中文证书(2023).pdf</a></li>
+<li><a href="https://cdn.openluat-luatcommunity.openluat.com/attachment/20230601135417547_Air780E_CCC英文证书(2023).pdf" target="_blank">Air780E_CCC英文证书(2023).pdf</a></li>
+</ul>
+<h3 id="_5">入网许可证</h3>
+<ul>
+<li><a href="../../atmozu/product/file/Air780E%E5%85%A5%E7%BD%91%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6.pdf" target="_blank">Air780E入网许可证.pdf</a></li>
+</ul>
+<h3 id="srrc">SRRC 证书</h3>
+<ul>
+<li><a href="https://cdn.openluat-luatcommunity.openluat.com/attachment/20230221104159741_Air780E%E5%9E%8B%E5%8F%B7%E6%A0%B8%E5%87%86%E8%AF%81.pdf" target="_blank">Air780E型号核准证.pdf</a></li>
+</ul>
+<h3 id="rohs">ROHS 证书</h3>
+<ul>
+<li><a href="https://cdn.openluat-luatcommunity.openluat.com/attachment/20230313092434185_Air780E-ROHS%E8%AF%81%E4%B9%A6.pdf" target="_blank">Air780E-ROHS证书.pdf</a></li>
+</ul>
+<h2 id="_6">无线电发射设备销售备案信息</h2>
+<p>上海合宙模块备案查询二维码：</p>
+<p><img alt="img" src="image/rzinfo.png" /></p>
+<h2 id="_7">模组认证资料填写</h2>
+<ul>
+<li>调制方式:  QPSK/16QAM</li>
+<li>发射功率：23dBm±2.7dB</li>
+<li>占用带宽：</li>
+<li>TD LTE：≤20/15/10/5 MHz</li>
+<li>FDD LTE：≤20/15/10/5/3/1.4 MHz</li>
+<li>模组支持的频段：参考模组的规格书填写</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+<div id="luatos-comments"></div>
+
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="页脚" >
+        
+          
+          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="上一页: Air780EG简介">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                上一页
+              </span>
+              <div class="md-ellipsis">
+                Air780EG简介
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../../air724ug/" class="md-footer__link md-footer__link--next" aria-label="下一页: Air724UG简介">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                下一页
+              </span>
+              <div class="md-ellipsis">
+                Air724UG简介
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright (c) 2019-2026 openLuat & AirM2M
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+<div class="rag-search-overlay" id="rag-search-overlay" aria-hidden="true"></div>
+<div class="rag-search-panel" id="rag-search-panel" role="dialog" aria-label="搜索文档">
+  <div class="rag-search-header">
+    <svg class="rag-search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/>
+    </svg>
+    <span class="rag-search-title">搜索文档</span>
+    <div class="rag-search-close" id="rag-search-close" role="button" aria-label="关闭面板">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+      </svg>
+    </div>
+  </div><div class="rag-view active" id="rag-search-view">
+    <div class="rag-search-box">
+      <svg class="rag-search-box-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/>
+      </svg>
+      <input
+        class="rag-search-input"
+        id="rag-search-input"
+        type="text"
+        placeholder="搜索文档..."
+        autocomplete="off"
+        spellcheck="false"
+        aria-label="搜索关键词"
+      />
+    </div>
+    <div class="rag-search-status" id="rag-search-status"></div>
+    <div class="rag-search-results" id="rag-search-results"></div>
+  </div>
+</div><div class="rag-fab-group" id="rag-fab-group">
+  <div class="rag-search-fab" id="rag-search-fab" data-rag-search-trigger role="button" tabindex="0" aria-label="搜索文档">
+    <span class="rag-search-fab-ring"></span>
+    <svg class="rag-search-fab-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/>
+    </svg>
+    <span class="rag-search-fab-text">搜索</span>
+  </div>
+</div>
+
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    <script id="__config" type="application/json">{"base": "../..", "features": ["content.code.annotate", "content.code.copy", "content.code.select", "navigation.footer", "navigation.indexes", "navigation.prune", "navigation.tabs", "navigation.tabs.sticky", "navigation.top", "navigation.tracking", "toc.follow"], "search": "../../assets/javascripts/workers/search.07f07601.min.js", "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}}</script>
+    
+    
+
+      <script src="../../assets/javascripts/bundle.56dfad97.min.js"></script>
+      
+    
+<script src="../../assets/javascripts/rag-search.js?v=14" defer data-fab="0"></script>
+<script src="../../assets/javascripts/sidebar-resize.js?v=6" defer></script>
+<script src="../../assets/javascripts/ux.js?v=1" defer></script>
+<script src="../../assets/javascripts/chat-enhance.js?v=2" defer></script>
+<script src="https://xc.luatos.com/static/widget.js" defer
+        data-api="https://xc.luatos.com"
+        data-site="docs"
+        data-fab="0"
+        ></script>
+<script src="https://chat.ai.luatos.com/static/chat-embed.js" defer
+        data-chat-api="https://chat.ai.luatos.com"
+        data-identity-url="https://xc.luatos.com/api/auth/chat-identity"
+        data-site="docs"
+        data-fab="0"
+        ></script>
+
+  </body>
+</html>

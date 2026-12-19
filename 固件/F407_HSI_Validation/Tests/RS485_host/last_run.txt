@@ -1,0 +1,38 @@
+﻿Actual source: C:\Users\17922\Documents\STUDY\STM32\STM32_F407_VET6_Project\F407_HSI_Validation\Core\Src\rs485_probe_test.c
+SHA256: 4CBBD0436FB9D3CBF5C6B42F4C55F009D4C3AD5B634D7DBE55B93FC04F779D88
+Run time: 2026-11-24 18:13:03 +08:00
+rs485_probe_test.c
+rs485_host.c
+正在生成代码...
+PASS startup_and_request
+PASS manual_response_crc_and_values
+PASS negative_tenth
+PASS signed_minimum
+PASS zero_values_are_valid
+PASS bad_crc
+PASS wrong_address
+PASS wrong_function
+PASS wrong_byte_count
+PASS truncated_frame
+PASS extra_byte
+PASS modbus_exception
+PASS bad_exception_crc
+PASS timeout_and_retry
+PASS twelve_ms_frame_gap
+PASS poll_tick_behind_irq
+PASS late_response_rejected
+PASS idle_noise_discarded
+PASS local_echo_ignored
+PASS immediate_first_byte
+PASS tx_timeout_releases_direction
+PASS tx_error_releases_direction
+PASS uart_receive_error
+PASS rx_callback_defers_hal_error_rearm
+PASS receive_rearm_failure
+PASS rx_ring_overflow
+PASS oversize_frame
+PASS failed_sample_keeps_last_values_invalid
+PASS tick_wrap
+PASS uart_init_failure
+PASS other_uart_callbacks_ignored
+PASS: 31 independent process scenarios. No board/hardware validation performed.

@@ -1,0 +1,33 @@
+﻿Actual source: C:\Users\17922\Documents\STUDY\STM32\STM32_F407_VET6_Project\F407_HSI_Validation\Core\Src\i2c2_gpio_diag.c
+SHA256: E488EDF0148F5D5B9E2C7A3705714CDBFB7B6E6745C0AA030FAE6D5FBF706250
+Run time: 2026-11-24 18:12:48 +08:00
+i2c2_gpio_diag.c
+gpio_diag_host.c
+正在生成代码...
+PASS read_mid: status=0 stage=9 ack=7 bit=255 lines=1/1 value=5449 starts=2 stops=1 us=10710 maxPeriod=300us
+PASS read_did_2260: status=0 stage=9 ack=7 bit=255 lines=1/1 value=2260 starts=2 stops=1 us=10710 maxPeriod=300us
+PASS read_did_2261: status=0 stage=9 ack=7 bit=255 lines=1/1 value=2261 starts=2 stops=1 us=10710 maxPeriod=300us
+PASS read_zero: status=0 stage=9 ack=7 bit=255 lines=1/1 value=0000 starts=2 stops=1 us=10710 maxPeriod=300us
+PASS nack_addr_w: status=3 stage=2 ack=0 bit=8 lines=1/1 value=A55A starts=1 stops=1 us=3210 maxPeriod=200us
+PASS nack_reg: status=3 stage=3 ack=1 bit=8 lines=1/1 value=A55A starts=1 stops=1 us=5010 maxPeriod=200us
+PASS nack_addr_r: status=3 stage=5 ack=3 bit=8 lines=1/1 value=A55A starts=2 stops=1 us=7110 maxPeriod=300us
+PASS idle_scl_low: status=1 stage=0 ack=0 bit=255 lines=0/1 value=A55A starts=0 stops=0 us=1010 maxPeriod=0us
+PASS idle_sda_low: status=2 stage=0 ack=0 bit=255 lines=1/0 value=A55A starts=0 stops=0 us=1010 maxPeriod=0us
+PASS write_stretch: status=0 stage=9 ack=7 bit=255 lines=1/1 value=5449 starts=2 stops=1 us=11010 maxPeriod=500us
+PASS write_stretch_timeout: status=1 stage=2 ack=0 bit=4 lines=0/0 value=A55A starts=1 stops=1 us=12010 maxPeriod=10200us
+PASS read_stretch: status=0 stage=9 ack=7 bit=255 lines=1/1 value=5449 starts=2 stops=1 us=11010 maxPeriod=500us
+PASS read_stretch_timeout: status=1 stage=6 ack=7 bit=4 lines=0/1 value=A55A starts=2 stops=1 us=17710 maxPeriod=10200us
+PASS write_one_held_low: status=2 stage=2 ack=0 bit=7 lines=1/0 value=A55A starts=1 stops=0 us=6510 maxPeriod=200us
+PASS restart_sda_low: status=2 stage=4 ack=3 bit=255 lines=1/0 value=A55A starts=1 stops=0 us=10110 maxPeriod=200us
+PASS stop_scl_low: status=1 stage=8 ack=7 bit=255 lines=0/0 value=A55A starts=2 stops=0 us=20610 maxPeriod=300us
+PASS stop_sda_low: status=2 stage=8 ack=7 bit=255 lines=1/0 value=A55A starts=2 stops=0 us=20810 maxPeriod=5200us
+PASS post_stop_sda_low: status=2 stage=8 ack=7 bit=255 lines=1/0 value=A55A starts=3 stops=1 us=15910 maxPeriod=300us
+PASS bad_reg: status=4 stage=0 ack=0 bit=255 lines=0/0 value=A55A starts=0 stops=0 us=0 maxPeriod=0us
+PASS null_value: status=5 stage=0 ack=0 bit=255 lines=0/0 value=A55A starts=0 stops=0 us=0 maxPeriod=0us
+PASS null_diag: status=5 stage=0 ack=0 bit=0 lines=0/0 value=A55A starts=0 stops=0 us=0 maxPeriod=0us
+PASS mcu_held_sda: status=0 stage=9 ack=7 bit=255 lines=1/1 value=5449 starts=2 stops=1 us=10710 maxPeriod=300us
+PASS timer_initial_stuck: status=6 stage=0 ack=0 bit=255 lines=1/1 value=A55A starts=0 stops=0 us=1063 maxPeriod=0us
+PASS timer_mid_transfer: status=6 stage=2 ack=0 bit=4 lines=0/0 value=A55A starts=1 stops=0 us=1863 maxPeriod=253us
+PASS timer_bad_hclk: status=6 stage=0 ack=0 bit=255 lines=1/1 value=A55A starts=0 stops=0 us=1000 maxPeriod=0us
+PASS timer_wrap: status=0 stage=9 ack=7 bit=255 lines=1/1 value=5449 starts=2 stops=1 us=10710 maxPeriod=300us
+PASS: 26 independent process scenarios against actual i2c2_gpio_diag.c. No hardware validation performed.

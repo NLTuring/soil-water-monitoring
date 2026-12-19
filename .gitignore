@@ -1,0 +1,52 @@
+# 依赖与编译产物
+node_modules/
+__pycache__/
+*.pyc
+Objects*/
+Listings/
+*.axf
+*.o
+*.d
+*.crf
+*.lnp
+*.map
+*.hex
+*.bin
+*.dep
+*.scvd
+*.build_log.htm
+*.uvguix.*
+
+# 第三方 SDK、驱动库与参考文档
+resource/
+_temp/
+Drivers/
+References/
+
+# 密钥、私钥、数据库与运行态数据
+secrets/
+*.key
+*.pem
+*.pfx
+*.p12
+id_rsa*
+id_ed25519*
+*authority*.json
+*.sqlite
+*.sqlite3
+*.db
+Private/
+pki/
+.demo-state/
+.local-demo-state/
+.field-work/
+config/profile-production.json
+
+# 本地日志与 AI 代理工作目录
+logs/
+.zcode/
+.codex/
+
+# 暂不上传
+项目演示demo/
+水土监测视频制作/

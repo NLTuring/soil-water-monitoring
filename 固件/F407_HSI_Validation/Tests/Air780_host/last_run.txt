@@ -1,0 +1,65 @@
+﻿Actual source SHA256: F506C1D5FAA28ED3A1B7AD68E876E13C067472883FAFB47DA0B21FF97BC47F45
+Run time: 2026-11-24 18:12:45 +08:00
+air780_at_test.c
+air780_host.c
+正在生成代码...
+PASS full_no_sim
+PASS full_sim_ready
+PASS sim_pin_not_submitted
+PASS sim_other_error_separate
+PASS split_response
+PASS echo_and_noise_not_ok
+PASS missing_ati_payload
+PASS missing_cgmr_payload
+PASS timeout_retry_limit
+PASS late_reply_rejected
+PASS stale_ok_between_commands
+PASS ring_overflow
+PASS line_overflow
+PASS uart_error_rejected
+PASS error_rearm_deferred
+PASS tx_error
+PASS tx_completion_watchdog
+PASS rearm_failure
+PASS rdy_restarts_handshake
+PASS tick_wrap
+PASS poll_tick_before_irq
+PASS uart_init_failure
+PASS other_uart_callbacks_ignored
+PASS manual_controls
+PASS echo_exact_roundtrip
+PASS echo_fragmented_roundtrip
+PASS echo_numeric_cme_terminal
+PASS echo_text_cme_terminal
+PASS echo_missing_data
+PASS echo_mutated_data
+PASS echo_old_sequence_rejected
+PASS echo_ok_only_rejected
+PASS echo_echo_plus_ok_rejected
+PASS echo_without_terminal_times_out
+PASS echo_nonterminal_error_ignored
+PASS echo_empty_cme_rejected
+PASS echo_malformed_cme_rejected
+PASS echo_late_reply_rejected
+PASS echo_ring_overflow_rejected
+PASS echo_uart_fault_rejected
+PASS echo_line_overflow_rejected
+PASS echo_rearm_gap_fault_rejected
+PASS echo_tx_error_rejected
+PASS echo_tx_watchdog_rejected
+PASS echo_receives_before_tx_complete
+PASS echo_restore_ack_before_tx_complete
+PASS echo_restore_tx_watchdog_rejected
+PASS echo_restore_failure_rejected
+PASS echo_rdy_failure_preserved
+PASS echo_manual_busy_and_mailbox
+PASS echo_input_guards
+PASS echo_maximum_line_roundtrip
+PASS echo_not_ready_busy
+PASS echo_rdy_during_busy_tx
+PASS echo_gap_uart_fault_rejected
+PASS echo_nontext_rejected
+PASS echo_result_survives_later_restart
+PASS echo_repeat_new_token
+PASS echo_cme_without_data_rejected
+PASS: 59 independent-process host scenarios. Hardware and network not exercised.

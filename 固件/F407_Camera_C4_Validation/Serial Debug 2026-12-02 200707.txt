@@ -1,0 +1,168 @@
+« 
+[BOOT] F407_Camera_C4_Validation C4 real scene, test pattern off; v=C5 read-only verify
+[CLOCK] HSI PLL SYS=144MHz APB1=36MHz; PA8 MCO1=HSI/1 16MHz nominal
+[C4] UART4 PA0/TX PA1/RX 115200 8N1; PB8/PB9 I2C1 100kHz addr7=0x3C; PE7 RESET released
+[ID] n=1 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=2 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=3 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=4 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=5 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=6 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=7 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=8 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=9 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=10 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID_GATE] PASS ok=10/10 reg_errors=0 mismatch=0
+[RB] reg=3008 expect=02 actual=0x02 OK
+[RB] reg=3103 expect=03 actual=0x03 OK
+[RB] reg=3017 expect=7F actual=0x7F OK
+[RB] reg=3018 expect=F0 actual=0xF0 OK
+[RB] reg=300E expect=58 actual=0x58 OK
+[RB] reg=3034 expect=18 actual=0x18 OK
+[RB] reg=3035 expect=81 actual=0x81 OK
+[RB] reg=3036 expect=40 actual=0x40 OK
+[RB] reg=3037 expect=12 actual=0x12 OK
+[RB] reg=3108 expect=01 actual=0x01 OK
+[RB] reg=460C expect=23 actual=0x23 OK
+[RB] reg=3824 expect=04 actual=0x04 OK
+[RB] reg=4740 expect=22 actual=0x22 OK
+[RB] reg=3808 expect=00 actual=0x00 OK
+[RB] reg=3809 expect=A0 actual=0xA0 OK
+[RB] reg=380A expect=00 actual=0x00 OK
+[RB] reg=380B expect=78 actual=0x78 OK
+[RB] reg=380C expect=07 actual=0x07 OK
+[RB] reg=380D expect=68 actual=0x68 OK
+[RB] reg=380E expect=03 actual=0x03 OK
+[RB] reg=380F expect=D8 actual=0xD8 OK
+[RB] reg=4300 expect=6F actual=0x6F OK
+[RB] reg=501F expect=01 actual=0x01 OK
+[RB] reg=503D expect=00 actual=0x00 OK
+[RB] reg=3503 mask=03 expect=00 actual=0x00 AEC_AGC_auto OK
+[RB] reg=3406 mask=01 expect=00 actual=0x00 AWB_gain_auto OK
+[RB] reg=5001 mask=01 expect=01 actual=0xA3 AWB_enable OK
+[RB] reg=4741 mask=04 expect=00 actual=0x00 DVP_pattern_off OK
+[ORIENT] not written by C4; table 3820=00 3821=06 read 3820=0x00 3821=0x06 (3820[2:1] vflip, 3821[2:1] mirror); judge on PC
+[CONFIG_OK] 160x120 RGB565 test pattern OFF; AEC/AGC/AWB auto; PCLK rising; VBLANK=high HBLANK=high
+[DMA] SRAM addr=0x20000064 words=9600 DMA2 S1 CH1 normal snapshot
+[SETTLE] stream_on_to_ready_ms=3002 min=3000; sensor streaming, AE/AWB free-running
+[READY] c=one snapshot+new BMP (0/30 used); v=read-only verify CAM*.BMP
+» c
+« [SHOT] n=1/30 start since_stream_ms=57796
+[MOUNT] SDIO 1-bit 4MHz FR=0
+[AE] n=1 exposure=0x03750 gain=0x080 read-only diagnostic
+[CAP] n=1 160x120 bytes=38400 ndtr=0 frame=1 tc=1 dc=0x19 dm=0x0C00 fifo_nonempty=0 capture=0 dma_stopped=1 guards=OK ms=235 timeout=0 raw_crc=20334F87 OK
+[STAT] n=1 mean/min/max R=129/16/255 G=118/24/255 B=128/24/255 Y=123/25/255 diagnostic_only
+[BMP] n=1 file=CAM00005.BMP read_bytes=57654 expected_crc=C19894B6 read_crc=C19894B6 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[SHOT] n=1/30 file=CAM00005.BMP raw_crc=20334F87 file_crc=C19894B6 stage=verified unmount_FR=0 io_errors=0 hal=0x00000000 write_refused=0 RESULT=OK
+[READY] c=one snapshot+new BMP (1/30 used); v=read-only verify CAM*.BMP
+» c
+« [SHOT] n=2/30 start since_stream_ms=86492
+[MOUNT] SDIO 1-bit 4MHz FR=0
+[AE] n=2 exposure=0x03750 gain=0x074 read-only diagnostic
+[CAP] n=2 160x120 bytes=38400 ndtr=0 frame=1 tc=1 dc=0x19 dm=0x0C00 fifo_nonempty=0 capture=0 dma_stopped=1 guards=OK ms=245 timeout=0 raw_crc=FD88E10F OK
+[STAT] n=2 mean/min/max R=127/33/255 G=114/36/255 B=123/41/255 Y=119/37/255 diagnostic_only
+[BMP] n=2 file=CAM00006.BMP read_bytes=57654 expected_crc=C5729E84 read_crc=C5729E84 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[SHOT] n=2/30 file=CAM00006.BMP raw_crc=FD88E10F file_crc=C5729E84 stage=verified unmount_FR=0 io_errors=0 hal=0x00000000 write_refused=0 RESULT=OK
+[READY] c=one snapshot+new BMP (2/30 used); v=read-only verify CAM*.BMP
+» c
+« [SHOT] n=3/30 start since_stream_ms=115221
+[MOUNT] SDIO 1-bit 4MHz FR=0
+[AE] n=3 exposure=0x03750 gain=0x070 read-only diagnostic
+[CAP] n=3 160x120 bytes=38400 ndtr=0 frame=1 tc=1 dc=0x19 dm=0x0C00 fifo_nonempty=0 capture=0 dma_stopped=1 guards=OK ms=433 timeout=0 raw_crc=544D05E8 OK
+[STAT] n=3 mean/min/max R=130/16/198 G=112/24/178 B=121/24/206 Y=118/25/183 diagnostic_only
+[BMP] n=3 file=CAM00007.BMP read_bytes=57654 expected_crc=72370335 read_crc=72370335 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[SHOT] n=3/30 file=CAM00007.BMP raw_crc=544D05E8 file_crc=72370335 stage=verified unmount_FR=0 io_errors=0 hal=0x00000000 write_refused=0 RESULT=OK
+[READY] c=one snapshot+new BMP (3/30 used); v=read-only verify CAM*.BMP
+» c
+« [SHOT] n=4/30 start since_stream_ms=126624
+[MOUNT] SDIO 1-bit 4MHz FR=0
+[AE] n=4 exposure=0x03750 gain=0x080 read-only diagnostic
+[CAP] n=4 160x120 bytes=38400 ndtr=0 frame=1 tc=1 dc=0x19 dm=0x0C00 fifo_nonempty=0 capture=0 dma_stopped=1 guards=OK ms=458 timeout=0 raw_crc=B9BEB972 OK
+[STAT] n=4 mean/min/max R=162/24/206 G=143/32/186 B=159/33/222 Y=151/33/194 diagnostic_only
+[BMP] n=4 file=CAM00008.BMP read_bytes=57654 expected_crc=11A1C760 read_crc=11A1C760 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[SHOT] n=4/30 file=CAM00008.BMP raw_crc=B9BEB972 file_crc=11A1C760 stage=verified unmount_FR=0 io_errors=0 hal=0x00000000 write_refused=0 RESULT=OK
+[READY] c=one snapshot+new BMP (4/30 used); v=read-only verify CAM*.BMP
+» c
+« [SHOT] n=5/30 start since_stream_ms=130543
+[MOUNT] SDIO 1-bit 4MHz FR=0
+[AE] n=5 exposure=0x03750 gain=0x064 read-only diagnostic
+[CAP] n=5 160x120 bytes=38400 ndtr=0 frame=1 tc=1 dc=0x19 dm=0x0C00 fifo_nonempty=0 capture=0 dma_stopped=1 guards=OK ms=271 timeout=0 raw_crc=024BCE87 OK
+[STAT] n=5 mean/min/max R=141/33/255 G=119/32/255 B=127/24/255 Y=126/33/255 diagnostic_only
+[BMP] n=5 file=CAM00009.BMP read_bytes=57654 expected_crc=8DFF1251 read_crc=8DFF1251 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[SHOT] n=5/30 file=CAM00009.BMP raw_crc=024BCE87 file_crc=8DFF1251 stage=verified unmount_FR=0 io_errors=0 hal=0x00000000 write_refused=0 RESULT=OK
+[READY] c=one snapshot+new BMP (5/30 used); v=read-only verify CAM*.BMP
+» c
+« [SHOT] n=6/30 start since_stream_ms=139334
+[MOUNT] SDIO 1-bit 4MHz FR=0
+[AE] n=6 exposure=0x03750 gain=0x0F8 read-only diagnostic
+[CAP] n=6 160x120 bytes=38400 ndtr=0 frame=1 tc=1 dc=0x19 dm=0x0C00 fifo_nonempty=0 capture=0 dma_stopped=1 guards=OK ms=341 timeout=0 raw_crc=B0C4C832 OK
+[STAT] n=6 mean/min/max R=109/74/140 G=79/52/113 B=90/49/123 Y=89/59/120 diagnostic_only
+[BMP] n=6 file=CAM00010.BMP read_bytes=57654 expected_crc=D6AA8C6C read_crc=D6AA8C6C stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[SHOT] n=6/30 file=CAM00010.BMP raw_crc=B0C4C832 file_crc=D6AA8C6C stage=verified unmount_FR=0 io_errors=0 hal=0x00000000 write_refused=0 RESULT=OK
+[READY] c=one snapshot+new BMP (6/30 used); v=read-only verify CAM*.BMP
+» c
+« [SHOT] n=7/30 start since_stream_ms=158137
+[MOUNT] SDIO 1-bit 4MHz FR=0
+[AE] n=7 exposure=0x03750 gain=0x0F8 read-only diagnostic
+[CAP] n=7 160x120 bytes=38400 ndtr=0 frame=1 tc=1 dc=0x19 dm=0x0C00 fifo_nonempty=0 capture=0 dma_stopped=1 guards=OK ms=428 timeout=0 raw_crc=986FE9CC OK
+[STAT] n=7 mean/min/max R=124/24/255 G=106/28/251 B=109/24/255 Y=112/27/253 diagnostic_only
+[BMP] n=7 file=CAM00011.BMP read_bytes=57654 expected_crc=46E1E6EB read_crc=46E1E6EB stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[SHOT] n=7/30 file=CAM00011.BMP raw_crc=986FE9CC file_crc=46E1E6EB stage=verified unmount_FR=0 io_errors=0 hal=0x00000000 write_refused=0 RESULT=OK
+[READY] c=one snapshot+new BMP (7/30 used); v=read-only verify CAM*.BMP
+» c
+« [SHOT] n=8/30 start since_stream_ms=172351
+[MOUNT] SDIO 1-bit 4MHz FR=0
+[AE] n=8 exposure=0x03750 gain=0x0F8 read-only diagnostic
+[CAP] n=8 160x120 bytes=38400 ndtr=0 frame=1 tc=1 dc=0x19 dm=0x0C00 fifo_nonempty=0 capture=0 dma_stopped=1 guards=OK ms=440 timeout=0 raw_crc=2C21A06D OK
+[STAT] n=8 mean/min/max R=113/16/255 G=95/24/239 B=98/16/255 Y=101/22/246 diagnostic_only
+[BMP] n=8 file=CAM00012.BMP read_bytes=57654 expected_crc=745D67B0 read_crc=745D67B0 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[SHOT] n=8/30 file=CAM00012.BMP raw_crc=2C21A06D file_crc=745D67B0 stage=verified unmount_FR=0 io_errors=0 hal=0x00000000 write_refused=0 RESULT=OK
+[READY] c=one snapshot+new BMP (8/30 used); v=read-only verify CAM*.BMP
+» c
+« [SHOT] n=9/30 start since_stream_ms=180189
+[MOUNT] SDIO 1-bit 4MHz FR=0
+[AE] n=9 exposure=0x03750 gain=0x0F8 read-only diagnostic
+[CAP] n=9 160x120 bytes=38400 ndtr=0 frame=1 tc=1 dc=0x19 dm=0x0C00 fifo_nonempty=0 capture=0 dma_stopped=1 guards=OK ms=297 timeout=0 raw_crc=9F956DF6 OK
+[STAT] n=9 mean/min/max R=120/24/255 G=98/24/247 B=102/24/255 Y=105/24/250 diagnostic_only
+[BMP] n=9 file=CAM00013.BMP read_bytes=57654 expected_crc=1C653662 read_crc=1C653662 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[SHOT] n=9/30 file=CAM00013.BMP raw_crc=9F956DF6 file_crc=1C653662 stage=verified unmount_FR=0 io_errors=0 hal=0x00000000 write_refused=0 RESULT=OK
+[READY] c=one snapshot+new BMP (9/30 used); v=read-only verify CAM*.BMP
+» c
+« [SHOT] n=10/30 start since_stream_ms=198361
+[MOUNT] SDIO 1-bit 4MHz FR=0
+[AE] n=10 exposure=0x01270 gain=0x019 read-only diagnostic
+[CAP] n=10 160x120 bytes=38400 ndtr=0 frame=1 tc=1 dc=0x19 dm=0x0C00 fifo_nonempty=0 capture=0 dma_stopped=1 guards=OK ms=316 timeout=0 raw_crc=272B8835 OK
+[STAT] n=10 mean/min/max R=120/24/255 G=97/20/231 B=119/24/255 Y=107/22/241 diagnostic_only
+[BMP] n=10 file=CAM00014.BMP read_bytes=57654 expected_crc=61431547 read_crc=61431547 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[SHOT] n=10/30 file=CAM00014.BMP raw_crc=272B8835 file_crc=61431547 stage=verified unmount_FR=0 io_errors=0 hal=0x00000000 write_refused=0 RESULT=OK
+[READY] c=one snapshot+new BMP (10/30 used); v=read-only verify CAM*.BMP
+» c
+« [SHOT] n=11/30 start since_stream_ms=213721
+[MOUNT] SDIO 1-bit 4MHz FR=0
+[AE] n=11 exposure=0x03750 gain=0x0F8 read-only diagnostic
+[CAP] n=11 160x120 bytes=38400 ndtr=0 frame=1 tc=1 dc=0x19 dm=0x0C00 fifo_nonempty=0 capture=0 dma_stopped=1 guards=OK ms=347 timeout=0 raw_crc=0410DE03 OK
+[STAT] n=11 mean/min/max R=85/24/255 G=80/32/255 B=82/33/255 Y=82/32/255 diagnostic_only
+[BMP] n=11 file=CAM00015.BMP read_bytes=57654 expected_crc=9A65A061 read_crc=9A65A061 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[SHOT] n=11/30 file=CAM00015.BMP raw_crc=0410DE03 file_crc=9A65A061 stage=verified unmount_FR=0 io_errors=0 hal=0x00000000 write_refused=0 RESULT=OK
+[READY] c=one snapshot+new BMP (11/30 used); v=read-only verify CAM*.BMP
+» v
+« [VERIFY] start read-only: write_lock=ON pattern=CAM*.BMP expect_bytes=57654; no create/write/delete/format
+[MOUNT] SDIO 1-bit 4MHz FR=0
+[VFILE] k=1 file=CAM00005.BMP size=57654 read_bytes=57654 length=OK header=OK file_crc=C19894B6 ms=189 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=2 file=CAM00006.BMP size=57654 read_bytes=57654 length=OK header=OK file_crc=C5729E84 ms=189 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=3 file=CAM00007.BMP size=57654 read_bytes=57654 length=OK header=OK file_crc=72370335 ms=189 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=4 file=CAM00008.BMP size=57654 read_bytes=57654 length=OK header=OK file_crc=11A1C760 ms=189 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=5 file=CAM00009.BMP size=57654 read_bytes=57654 length=OK header=OK file_crc=8DFF1251 ms=189 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=6 file=CAM00010.BMP size=57654 read_bytes=57654 length=OK header=OK file_crc=D6AA8C6C ms=189 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=7 file=CAM00000.BMP size=57654 read_bytes=57654 length=OK header=OK file_crc=862CC930 ms=193 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=8 file=CAM00001.BMP size=57654 read_bytes=57654 length=OK header=OK file_crc=862CC930 ms=193 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=9 file=CAM00002.BMP size=57654 read_bytes=57654 length=OK header=OK file_crc=862CC930 ms=192 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=10 file=CAM00003.BMP size=57654 read_bytes=57654 length=OK header=OK file_crc=862CC930 ms=192 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=11 file=CAM00004.BMP size=57654 read_bytes=57654 length=OK header=OK file_crc=862CC930 ms=189 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=12 file=CAM00011.BMP size=57654 read_bytes=57654 length=OK header=OK file_crc=46E1E6EB ms=190 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=13 file=CAM00012.BMP size=57654 read_bytes=57654 length=OK header=OK file_crc=745D67B0 ms=192 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=14 file=CAM00013.BMP size=57654 read_bytes=57654 length=OK header=OK file_crc=1C653662 ms=192 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=15 file=CAM00014.BMP size=57654 read_bytes=57654 length=OK header=OK file_crc=61431547 ms=192 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VFILE] k=16 file=CAM00015.BMP size=57654 read_bytes=57654 length=OK header=OK file_crc=9A65A061 ms=192 stage=verified FR=0 cleanup_FR=0 io_errors=0 hal=0x00000000 OK
+[VERIFY] RESULT=OK files=16 ok=16 bad=0 truncated=0 stage=listed FR=0 closedir_FR=0 unmount_FR=0 io_errors=0 hal=0x00000000 write_refused=0
+[READY] c=one snapshot+new BMP (11/30 used); v=read-only verify CAM*.BMP

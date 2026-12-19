@@ -1,0 +1,5 @@
+node_modules/
+secrets/
+*.db
+*.db-wal
+*.db-shm

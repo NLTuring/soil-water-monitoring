@@ -1,0 +1,42 @@
+» S
+» S
+» R
+
+« 
+[A2] CN4 4800 8N1 | 30 s / 20 min | S | R | U | TIME YYYYMMDDhhmmss (UTC+8)
+[SEAL] pending=1 full=0
+[PREV] 4BC7EAED/5 ms=123992 utc=0 ---------- --:--:-- temp_x10=171 water_x10=0 ec=0 ph_x10=90
+[STATUS] boot=6D2FA508 time=---------- --:--:-- UNSET tf=OK saved=0 queued=0 dropped=0 missed=0 skip=0
+[A2] air=BOOT stage=BOOT pending=1 last=ACK -- done=0 low_quality=0 ignored=0 timeouts=0 store=OK
+[SAVED] 6D2FA508/1 total=1
+[SAMPLE] 6D2FA508/1 ms=3992 utc=0 ---------- --:--:-- temp_x10=171 water_x10=0 ec=0 ph_x10=90
+[S1] no capability reply, retaining local data
+[SAVED] 6D2FA508/2 total=2
+[SAMPLE] 6D2FA508/2 ms=33992 utc=0 ---------- --:--:-- temp_x10=171 water_x10=0 ec=0 ph_x10=90
+[S1] no capability reply, retaining local data
+[SAVED] 6D2FA508/3 total=3
+[SAMPLE] 6D2FA508/3 ms=63992 utc=0 ---------- --:--:-- temp_x10=170 water_x10=0 ec=0 ph_x10=90
+» S
+« [STATUS] boot=6D2FA508 time=---------- --:--:-- UNSET tf=OK saved=3 queued=0 dropped=0 missed=0 skip=0
+[A2] air=ONLINE stage=CAP? pending=1 last=ACK -- done=0 low_quality=0 ignored=0 timeouts=2 store=OK
+[S1] no capability reply, retaining local data
+[SAVED] 6D2FA508/4 total=4
+[SAMPLE] 6D2FA508/4 ms=93992 utc=0 ---------- --:--:-- temp_x10=172 water_x10=0 ec=0 ph_x10=90
+» R
+« [READ] 6D2FA508/4 ms=93992 utc=0 ---------- --:--:-- temp_x10=172 water_x10=0 ec=0 ph_x10=90
+» U
+« [SEAL] pending=2 full=0
+[SAVED] 6D2FA508/5 total=5
+[SAMPLE] 6D2FA508/5 ms=123992 utc=0 ---------- --:--:-- temp_x10=172 water_x10=0 ec=0 ph_x10=90
+[SAVED] 6D2FA508/6 total=6
+[SAMPLE] 6D2FA508/6 ms=153992 utc=0 ---------- --:--:-- temp_x10=171 water_x10=0 ec=0 ph_x10=90
+[S1] no capability reply, retaining local data
+» TIME 20261214225644
+« [STATUS] boot=6D2FA508 time=2026-12-14 22:56:44 RTC tf=OK saved=6 queued=0 dropped=0 missed=0 skip=0
+[A2] air=ONLINE stage=NO CAP pending=2 last=ACK -- done=0 low_quality=0 ignored=0 timeouts=4 store=OK
+[SAVED] 6D2FA508/7 total=7
+[SAMPLE] 6D2FA508/7 ms=183992 utc=1797260230 2026-12-14 22:57:10 temp_x10=171 water_x10=0 ec=0 ph_x10=90
+[SAVED] 6D2FA508/8 total=8
+[SAMPLE] 6D2FA508/8 ms=213992 utc=1797260260 2026-12-14 22:57:40 temp_x10=172 water_x10=0 ec=0 ph_x10=90
+[SAVED] 6D2FA508/9 total=9
+[SAMPLE] 6D2FA508/9 ms=243992 utc=1797260290 2026-12-14 22:58:10 temp_x10=172 water_x10=0 ec=0 ph_x10=90

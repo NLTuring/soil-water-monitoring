@@ -1,0 +1,30 @@
+{
+  "calculation_test": "assembly count changed / recalculated / restored",
+  "reconciled_inventory_groups": 123,
+  "order_rows": 124,
+  "errors": {
+    "recordCount": 1,
+    "truncated": false,
+    "metadata": {
+      "revision": "4o4kea",
+      "target": {
+        "id": "wb/r8m8ik",
+        "beforeLines": 0,
+        "afterLines": 0
+      },
+      "kind": {
+        "requested": "match",
+        "tokens": [
+          "match"
+        ]
+      },
+      "include": {
+        "tokens": []
+      },
+      "exclude": {
+        "tokens": []
+      },
+      "notices": []
+    }
+  }
+}

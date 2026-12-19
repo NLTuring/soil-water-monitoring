@@ -1,0 +1,18 @@
+test_broker_ack_alone_is_insufficient (__main__.CaptureTests.test_broker_ack_alone_is_insufficient) ... ok
+test_disconnect_preserves_partial_file (__main__.CaptureTests.test_disconnect_preserves_partial_file) ... ok
+test_empty_capture (__main__.CaptureTests.test_empty_capture) ... ok
+test_output_exclusive (__main__.CaptureTests.test_output_exclusive) ... ok
+test_passive_capture_fragmented_and_flushed_before_ack (__main__.CaptureTests.test_passive_capture_fragmented_and_flushed_before_ack) ... ok
+test_ping_puback_and_board_pong (__main__.CaptureTests.test_ping_puback_and_board_pong) ... ok
+test_session_rejections (__main__.CaptureTests.test_session_rejections) ... ok
+test_drop_and_fail_counters (__main__.ReconcileTests.test_drop_and_fail_counters) ... ok
+test_filters_and_conflict (__main__.ReconcileTests.test_filters_and_conflict) ... ok
+test_gaps_reboots_and_invalid_break_runs (__main__.ReconcileTests.test_gaps_reboots_and_invalid_break_runs) ... ok
+test_independent_probe_and_puback_required (__main__.ReconcileTests.test_independent_probe_and_puback_required) ... ok
+test_one_hundred_pairs_with_duplicate (__main__.ReconcileTests.test_one_hundred_pairs_with_duplicate) ... ok
+test_receiver_only_and_one_repeated_id (__main__.ReconcileTests.test_receiver_only_and_one_repeated_id) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 3.210s
+
+OK

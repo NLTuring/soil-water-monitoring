@@ -1,0 +1,61 @@
+« 
+[BOOT] F407_Camera_Validation C1
+[CLOCK] HSI PLL M10 N180 P2 Q8 SYS=144MHz APB1=36MHz APB2=72MHz; PA8 MCO1=HSI/1 16MHz nominal
+[C1] UART4 PA0/TX PA1/RX 115200 8N1; I2C1 PB8/SCL PB9/SDA 100kHz addr7=0x3C W=0x78 R=0x79
+[C1] PE7 RESET released; PB6/PB7 input; DCMI/DMA/TF off; auto 10 pairs; i=repeat
+[ID] n=1 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=2 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=3 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=4 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=5 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=6 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=7 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=8 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=9 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=10 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[C1] PASS ok=10/10 reg_errors=0 mismatch=0
+
+[BOOT] F407_Camera_C2_Validation C2
+[CLOCK] HSI PLL SYS=144MHz APB1=36MHz; PA8 MCO1=HSI/1 16MHz nominal
+[C2] UART4 PA0/TX PA1/RX 115200 8N1; PB8/PB9 I2C1 100kHz addr7=0x3C; PE7 RESET released
+[C2] DVP 160x120 RGB565 internal 8 bars; PB6 input; USART1/DCMI/DMA/TF off; no image
+[ID] n=1 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=2 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=3 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=4 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=5 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=6 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=7 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=8 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=9 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID] n=10 addr7=0x3C 300A=0x56 300B=0x40 ID=0x5640 OK
+[ID_GATE] PASS ok=10/10 reg_errors=0 mismatch=0
+[RB] reg=3008 expect=02 actual=0x02 OK
+[RB] reg=3103 expect=03 actual=0x03 OK
+[RB] reg=3017 expect=7F actual=0x7F OK
+[RB] reg=3018 expect=F0 actual=0xF0 OK
+[RB] reg=300E expect=58 actual=0x58 OK
+[RB] reg=3034 expect=18 actual=0x18 OK
+[RB] reg=3035 expect=81 actual=0x81 OK
+[RB] reg=3036 expect=40 actual=0x40 OK
+[RB] reg=3037 expect=12 actual=0x12 OK
+[RB] reg=3108 expect=01 actual=0x01 OK
+[RB] reg=460C expect=23 actual=0x23 OK
+[RB] reg=3824 expect=04 actual=0x04 OK
+[RB] reg=4740 expect=22 actual=0x22 OK
+[RB] reg=3808 expect=00 actual=0x00 OK
+[RB] reg=3809 expect=A0 actual=0xA0 OK
+[RB] reg=380A expect=00 actual=0x00 OK
+[RB] reg=380B expect=78 actual=0x78 OK
+[RB] reg=380C expect=07 actual=0x07 OK
+[RB] reg=380D expect=68 actual=0x68 OK
+[RB] reg=380E expect=03 actual=0x03 OK
+[RB] reg=380F expect=D8 actual=0xD8 OK
+[RB] reg=4300 expect=6F actual=0x6F OK
+[RB] reg=501F expect=01 actual=0x01 OK
+[RB] reg=503D expect=80 actual=0x80 OK
+[C2] CONFIG_OK; PA6 TIM3 PCLK rising; PA4 HREF rising; PB7 VSYNC falling; 3 x 2000ms
+[SYNC] n=1 ms=2000 pclk_edges=8000000 avg_Hz=3999999 href_rise=1028 vsync_fall=9 full_intervals=8 lines_min/max=120/120 period_us_min/max=233207/233208 max_poll_gap_us=0 irq_limit=0 OK
+[SYNC] n=2 ms=2000 pclk_edges=8000000 avg_Hz=3999999 href_rise=1030 vsync_fall=8 full_intervals=7 lines_min/max=120/120 period_us_min/max=233207/233208 max_poll_gap_us=0 irq_limit=0 OK
+[SYNC] n=3 ms=2000 pclk_edges=8000000 avg_Hz=3999999 href_rise=1028 vsync_fall=9 full_intervals=8 lines_min/max=120/120 period_us_min/max=233207/233208 max_poll_gap_us=0 irq_limit=0 OK
+[C2] MCU_ACTIVITY_OK windows_ok=3/3 scope_needed; output left running; no image captured

@@ -1,0 +1,35 @@
+site_mount.c
+store.c
+gps.c
+invariants.c
+flash_anchor.c
+site_camera.c
+jpeg_find.c
+a3_codec.c
+monocypher.c
+tf_logic.c
+ff.c
+正在生成代码...
+PASS explicit one-time blank-sector and virgin-card enrollment; repeat check is read-only
+PASS config readback, local display unchanged, lost K and duplicate after reboot
+PASS four slots, power cut before index, reconnect, lost terminal K, album contains four only
+PASS single, cut after shutter does not re-expose, missing sensor reports failure
+PASS scheduled four once per minute across reboot, local shot and album after remote tasks
+PASS non-virgin TF remains untouched and anchor blank
+PASS mismatched enrollment rejected before control
+PASS mismatched enrollment rejected before control
+PASS mismatched enrollment rejected before control
+a3_gps_air.c
+a3_gps.c
+site_tls.c
+正在生成代码...
+PASS CA file upload, TLS fail-closed case 0; attempts=2
+PASS CA file upload, TLS fail-closed case 1; attempts=2
+PASS CA file upload, TLS fail-closed case 2; attempts=5
+PASS CA file upload, TLS fail-closed case 3; attempts=5
+PASS CA file upload, TLS fail-closed case 4; attempts=5
+PASS CA file upload, TLS fail-closed case 5; attempts=5
+PASS CA file upload, TLS fail-closed case 6; attempts=5
+PASS CA file upload, TLS fail-closed case 7; attempts=5
+PASS CA file upload, TLS fail-closed case 8; attempts=5
+PASS CA file upload, TLS fail-closed case 9; attempts=3

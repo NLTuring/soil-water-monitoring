@@ -1,0 +1,54 @@
+[STATUS] ready=1 mount=1 mode=4 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=4 bad=0 worst_chunk=49ms endure_rounds=0 endure_fail=0 scan_ok=0 scan_bad=0
+
+[BOOT] F407_TF_Validation T2 / USART1 PB6 TX PB7 RX / 115200 8N1
+[CLOCK] HSI PLL M10 N180 P2 Q8: SYS144 APB1=36 APB2=72 SDIO=36MHz nominal
+[PINS] PC8=D0 PC9=D1 PC10=D2 PC11=D3 PC12=CLK PD2=CMD PD3=CD(diagnostic)
+[HELP] i=init+mount  m=next bus mode then i  w=T1 16KiB test  r=re-check T1 file
+[HELP] b=4MiB speed test  v=verify all T2/TK files (after power cycle)  e=endurance loop (key stops)
+[HELP] c=capacity: fill with TK files until 512MiB free, then re-read all (hours; key stops a phase)  s=status  h=help
+[SAFE] Only new T2nnnnnn/TKnnnnnn/TFVnnnnn files. No formatting, raw-sector writes, overwriting or deletion.
+[CARD] FAT16/FAT32 supported; exFAT is not enabled. Power off before card changes, then i.
+[INIT] mode=1 1-bit 4MHz single-block (T1 baseline); SDIO_CK=4000000Hz nominal; identification ~281kHz. No card writes.
+[CARD] type=1 version=1 class=1461 sectors=61067264 sector_bytes=512 capacity_MiB=29818 RCA=1
+[CID] MID=FE OEM=3432 NAME_HEX=5344000000 REV=20 SN=000003A1 DATE=0177
+[MOUNT] FR=0 (0=OK,13=no supported filesystem); formatting disabled
+[ROOT] FILE TFV00000.BIN size=16421
+[ROOT] DIR  SYSTEM~1 size=0
+[ROOT] FILE T2000000.BIN size=4194304
+[ROOT] FILE T2000001.BIN size=4194304
+[ROOT] FILE T2000002.BIN size=4194304
+[ROOT] FILE T2000003.BIN size=4194304
+[ROOT] read-only listing shown=6 total=6 FR=0
+[FREE] free_MiB=29794 total_MiB=29810 cluster_KiB=32 FR=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=0 scan_bad=0
+» v
+
+« [SCAN] OK file=T2000000.BIN bytes=4194304 read=384KiB/s
+[SCAN] OK file=T2000001.BIN bytes=4194304 read=386KiB/s
+[SCAN] OK file=T2000002.BIN bytes=4194304 read=380KiB/s
+[SCAN] OK file=T2000003.BIN bytes=4194304 read=389KiB/s
+[SCAN] PASS files_ok=4 files_bad=0 verified_MiB=16 FR=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
+[STATUS] ready=1 mount=1 mode=1 CD_PD3=0 HALerr=00000000 ioerr=0 uarterr=0 drops=0 T1file=NONE T1pass=0
+[STATUS] T2 ok=0 bad=0 worst_chunk=0ms endure_rounds=0 endure_fail=0 scan_ok=4 scan_bad=0
